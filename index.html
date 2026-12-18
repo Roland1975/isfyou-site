@@ -1,6 +1,239 @@
-<html>
-  <head></head>
-  <body>
-    <h1>Welcome</h1>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iSolutions For You! — Geospatial Data & H3 Spatial Intelligence</title>
+  <meta name="description" content="Street-level H3 Res 12 & Res 9 multimodal accessibility, building density, and POI data across Benelux and border regions. 100% open data, 0 PII, GDPR-safe.">
+  <style>
+    :root {
+      --bg: #0B1120;
+      --card: #0F172A;
+      --border: #1E293B;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --accent: #22D3EE;
+      --accent-soft: rgba(34, 211, 238, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header {
+      padding: 40px 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .brand { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 48px; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 32px;
+    }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--accent); color: #0B1120; }
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      margin: 40px 0 56px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .kpi strong {
+      display: block;
+      font-size: 1.65rem;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .kpi span { font-size: 0.88rem; color: var(--muted); }
+    section { padding: 36px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.5rem; margin-bottom: 18px; letter-spacing: -0.02em; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .card .meta {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 48px;
+      padding: 28px 0 48px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">iSolutions For You<span>!</span></div>
+      <nav>
+        <a href="#products">Datasets</a>
+        <a href="#compliance">Privacy &amp; Tech</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="badge">B2B Geospatial Data &amp; Consulting · Brussels, Belgium</div>
+        <h1>Street-level multimodal mobility &amp; urban morphology on H3</h1>
+        <p class="lead">
+          Real-network travel times, not straight-line distance. Precomputed for every ~10&nbsp;m cell across 4 modes — walk, bike, official GTFS public transit, and car — ready to join with buildings, livability, and retail gravity across Benelux and border regions.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Request Free Samples / Info</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <strong>14.97M</strong>
+          <span>H3 Res 12 street cells (~10&nbsp;m)</span>
+        </div>
+        <div class="kpi">
+          <strong>476.2k</strong>
+          <span>H3 Res 9 blocks (~175&nbsp;m)</span>
+        </div>
+        <div class="kpi">
+          <strong>13 GTFS</strong>
+          <span>Official transit schedules (5 countries)</span>
+        </div>
+        <div class="kpi">
+          <strong>0 PII</strong>
+          <span>100% open data · GDPR-safe · No DPA</span>
+        </div>
+      </div>
+
+      <section id="products">
+        <h2>Commercial Editions</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Benelux &amp; Border Regions</h3>
+            <p>Full 5-country footprint spanning Belgium, Luxembourg, northern France, southern Netherlands, and western Germany (BBOX 1.80E–6.95E, 49.30N–51.80N).</p>
+            <div class="meta">14.97M Res 12 cells · Quarterly updates</div>
+          </div>
+          <div class="card">
+            <h3>Belgium National</h3>
+            <p>Complete national coverage across Brussels-Capital, Flanders, and Wallonia harmonized across French, Dutch, and German language zones.</p>
+            <div class="meta">6.65M Res 12 cells · Quarterly updates</div>
+          </div>
+          <div class="card">
+            <h3>Luxembourg &amp; Greater Region</h3>
+            <p>Seamless cross-border commuter basin covering Luxembourg, Arlon (BE), Thionville, Longwy, Trier, and West Saarland.</p>
+            <div class="meta">1.55M Res 12 cells · Quarterly updates</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="compliance">
+        <h2>Built for Analytics, ML &amp; GIS</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Standard Open Formats</h3>
+            <p>Delivered in Parquet (H3 Res 12 tabular) and GeoParquet 1.1, GeoPackage, and CSV.gz (H3 Res 9 polygons) using strict OGC:CRS84 and INT32/INT64 types.</p>
+          </div>
+          <div class="card">
+            <h3>Privacy-Native (0 PII)</h3>
+            <p>Derived exclusively from public infrastructure sources: Overture Maps (CDLA-2.0), OpenStreetMap (ODbL-1.0), and 13 official GTFS feeds. Zero mobile device tracking.</p>
+          </div>
+          <div class="card">
+            <h3>Tailored Vertical Packs</h3>
+            <p>Custom sub-regions and vertical cuts available for PropTech/AVM, Retail, Mobility/GTFS, Insurance/ESG, Logistics, and Cross-Border analysis.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact &amp; Legal</h2>
+        <p style="color: var(--muted); max-width: 680px;">
+          For custom territory extracts, free evaluation samples (Brussels Uccle/Ixelles and Arlon–Luxembourg border), or geospatial data engineering consulting, reach out directly at
+          <a href="mailto:roland@isfyou.com" style="color: var(--accent);">roland@isfyou.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium</div>
+      <div>
+        <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
+        <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+</body>
 </html>
