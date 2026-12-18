@@ -1,1 +1,37 @@
+================================================================================
+ATTRIBUTION, OPEN DATA LICENSES & SOURCE INVENTORY — RELEASE v1.0
+================================================================================
+Catalog Version      : v1.0 (Schema 1.0.0)
+Overture Release     : 2026-11-18.0 (benelux_border_corridor)
+OSM / GTFS Drop Date : 2026-12-09 | Coverage: 5 countries, 10 territories
+Spatial Reference    : OGC:CRS84
+
+1. OVERTURE MAPS FOUNDATION (CDLA-Permissive-2.0)
+   - Divisions, building density & morphology, addresses, places, land use, and road
+     metadata derived from Overture Maps Foundation (CDLA-Permissive-2.0).
+   - Attribution: "Data derived from Overture Maps Foundation (CDLA-2.0)."
+
+2. OPENSTREETMAP & VALHALLA MULTIMODAL ROUTING (ODbL-1.0)
+   - Travel-time metrics, reachability, and barrier ratios are Produced Works over
+     OpenStreetMap road networks (0 raw OSM geometries redistributed on H3 Res 12).
+   - Attribution: "(c) OpenStreetMap contributors (ODbL-1.0)."
+
+3. PUBLIC TRANSIT GTFS OPERATORS (13 OFFICIAL TRANSIT SCHEDULES)
+   Integrated feeds across 5 countries (see config/csv/gtfs_sources_cfg.csv):
+   - STIB (BE) | prefix=STIB_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
+   - TEC (BE) | prefix=TEC_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
+   - De Lijn (BE) | prefix=De Lijn_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
+   - SNCB (BE) | prefix=SNCB_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
+   - Mobiliteit_LU (LU) | prefix=MOBILITEIT_LU_ | release=2026-12-09 | validity=2026-12-02..2027-07-02
+   - SNCF_OpenData (FR) | prefix=SNCF_OPENDATA_ | release=2026-12-09 | validity=2026-12-08..2027-05-31
+   - Grand_Est (FR) | prefix=GRAND_EST_ | release=2026-12-09 | validity=2026-12-09..2028-11-18
+   - Ilevia (FR) | prefix=ILEVIA_ | release=2026-12-09 | validity=2026-12-09..2027-08-29
+   - DKBUS (FR) | prefix=DKBUS_ | release=2026-12-09 | validity=2026-01-01..2026-12-31
+   - STIBUS (FR) | prefix=STIBUS_ | release=2026-12-09 | validity=2026-09-01..2027-08-31
+   - Transvilles (FR) | prefix=TRANSVILLES_ | release=2026-12-09 | validity=2026-10-29..2027-08-31
+   - OVapi_NL (NL) | prefix=OVAPI_NL_ | release=2026-12-09 | validity=2026-12-08..2027-12-11
+   - DELFI_DE (DE) | prefix=DELFI_DE_ | release=2026-12-09 | validity=2026-12-05..2027-01-04
+
+4. COLUMN-LEVEL TRACEABILITY
+   Every column in docs/DATA_DICTIONARY.csv carries a license_tag (CDLA_2_0, ODBL_1_0, GTFS).
 
