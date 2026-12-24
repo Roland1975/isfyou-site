@@ -1,0 +1,82 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (FREE_SAMPLE | sample_arlon_lux_border) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+-------------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                     |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| File                        | sample_01_address_grid_res12.parquet                                                      |
+| Relative Path               | data/free_sample/sample_arlon_lux_border/FREE_SAMPLE/sample_01_address_grid_res12.parquet |
+| Route / SKU / Category      | dr_sample_arlon_lux_border | FREE_SAMPLE | free_sample                                    |
+| Territory                   | sample_arlon_lux_border                                                                   |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                     |
+| Size                        | 300,118 bytes (0.286 MB)                                                                  |
+| Rows / Columns / Row Groups | 25,903 | 21 | 1                                                                           |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                    |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                         |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS                                   |
++-----------------------------+-------------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-----------------------+--------+-------+-------+----------+--------------------+--------------------+--------------------+
+| Column                | Type   | Nulls | Null% | Distinct | Min                | P50                | Max                |
++-----------------------+--------+-------+-------+----------+--------------------+--------------------+--------------------+
+| h3_res12              | INT64  | 0     | 0.0%  | 25903    | 631060452199535615 | 631060561388316672 | 631060565373709823 |
+| h3_res12_hex          | STRING | 0     | 0.0%  | 25903    | 8c1fa23452693ff    | N/A                | 8c1fa3d9edb6dff    |
+| h3_res9               | INT64  | 0     | 0.0%  | 898      | 617549653317517311 | 617549762506260480 | 617549766491635711 |
+| h3_res8               | INT64  | 0     | 0.0%  | 225      | 613046053691719679 | 613046162879938560 | 613046166864527359 |
+| lat                   | FLOAT  | 0     | 0.0%  | 16154    | 49.6               | 49.67              | 49.72              |
+| lon                   | FLOAT  | 0     | 0.0%  | 25200    | 5.685              | 5.826              | 6.059              |
+| country_iso2          | STRING | 0     | 0.0%  | 2        | BE                 | N/A                | LU                 |
+| language_zone         | STRING | 0     | 0.0%  | 2        | FR                 | N/A                | FR_DE_LB           |
+| region_scope          | STRING | 0     | 0.0%  | 2        | BE-WAL             | N/A                | LU-CA              |
+| region_name           | STRING | 0     | 0.0%  | 2        | Kanton Kapellen    | N/A                | Wallonie           |
+| admin_province_name   | STRING | 6818  | 26.3% | 1        | Luxembourg         | N/A                | Luxembourg         |
+| municipality_name     | STRING | 0     | 0.0%  | 3        | Arlon              | N/A                | Steinfort          |
+| district_name         | STRING | 3854  | 14.9% | 34       | Autelbas           | N/A                | Wolberg            |
+| postcode              | STRING | 2033  | 7.8%  | 136      | 6700               | N/A                | 8538               |
+| street_name           | STRING | 1442  | 5.6%  | 593      | A Gillen           | N/A                | rue Yolande        |
+| is_xborder_local      | BOOL   | 0     | 0.0%  | 2        | false              | N/A                | true               |
+| is_xborder_rail_hub   | BOOL   | 0     | 0.0%  | 1        | false              | N/A                | false              |
+| data_confidence_score | FLOAT  | 0     | 0.0%  | 891      | 0.1167             | 0.4585             | 0.9592             |
+| conf_3d_morpho        | FLOAT  | 0     | 0.0%  | 234      | 0.35               | 0.35               | 1                  |
+| conf_road_attrs       | FLOAT  | 0     | 0.0%  | 178      | 0                  | 0.7307             | 1                  |
+| qa_status_code        | STRING | 0     | 0.0%  | 2        | ENCLAVE_BARRIER    | N/A                | OK                 |
++-----------------------+--------+-------+-------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-----------------------+--------------------+--------------------+--------------------+---------------------+---------------------+
+| Column                | Row_1              | Row_2              | Row_3              | Row_4               | Row_5               |
++-----------------------+--------------------+--------------------+--------------------+---------------------+---------------------+
+| h3_res12              | 631060452199535615 | 631060452199536639 | 631060452199537663 | 631060452205442047  | 631060452205443071  |
+| h3_res12_hex          | 8c1fa23452693ff    | 8c1fa23452697ff    | 8c1fa2345269bff    | 8c1fa234580b3ff     | 8c1fa234580b7ff     |
+| h3_res9               | 617549653317517311 | 617549653317517311 | 617549653317517311 | 617549653323546623  | 617549653323546623  |
+| h3_res8               | 613046053691719679 | 613046053691719679 | 613046053691719679 | 613046053698011135  | 613046053698011135  |
+| lat                   | 49.62              | 49.62              | 49.62              | 49.63               | 49.63               |
+| lon                   | 5.768              | 5.767              | 5.768              | 5.748               | 5.747               |
+| country_iso2          | BE                 | BE                 | BE                 | BE                  | BE                  |
+| language_zone         | FR                 | FR                 | FR                 | FR                  | FR                  |
+| region_scope          | BE-WAL             | BE-WAL             | BE-WAL             | BE-WAL              | BE-WAL              |
+| region_name           | Wallonie           | Wallonie           | Wallonie           | Wallonie            | Wallonie            |
+| admin_province_name   | Luxembourg         | Luxembourg         | Luxembourg         | Luxembourg          | Luxembourg          |
+| municipality_name     | Arlon              | Arlon              | Arlon              | Arlon               | Arlon               |
+| district_name         | Toernich           | Toernich           | Toernich           | Toernich            | Toernich            |
+| postcode              | 6700               | 6700               | 6700               | 6700                | 6700                |
+| street_name           | Rue de Habergy     | Rue de Habergy     | Rue de Habergy     | Rue de Meix-le-Tige | Rue de Meix-le-Tige |
+| is_xborder_local      | false              | false              | false              | true                | true                |
+| is_xborder_rail_hub   | false              | false              | false              | false               | false               |
+| data_confidence_score | 0.2833             | 0.2833             | 0.2833             | 0.2833              | 0.2833              |
+| conf_3d_morpho        | 0.35               | 0.35               | 0.35               | 0.35                | 0.35                |
+| conf_road_attrs       | 0.5                | 0.5                | 0.5                | 0.5                 | 0.5                 |
+| qa_status_code        | OK                 | OK                 | OK                 | OK                  | OK                  |
++-----------------------+--------------------+--------------------+--------------------+---------------------+---------------------+

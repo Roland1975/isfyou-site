@@ -1,0 +1,92 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (FREE_SAMPLE | sample_brussels_uccle) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+-----------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                   |
++-----------------------------+-----------------------------------------------------------------------------------------+
+| File                        | sample_03_commerce_poi_res12.parquet                                                    |
+| Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_03_commerce_poi_res12.parquet |
+| Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                     |
+| Territory                   | sample_brussels_uccle                                                                   |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                   |
+| Size                        | 426,457 bytes (0.407 MB)                                                                |
+| Rows / Columns / Row Groups | 18,908 | 26 | 1                                                                         |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                  |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                       |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                        |
++-----------------------------+-----------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-------------------------------------+--------+-------+-------+----------+----------------------+--------------------+--------------------+
+| Column                              | Type   | Nulls | Null% | Distinct | Min                  | P50                | Max                |
++-------------------------------------+--------+-------+-------+----------+----------------------+--------------------+--------------------+
+| h3_res12                            | INT64  | 0     | 0.0%  | 18908    | 631060593182815231   | 631060596834980608 | 631060596914834431 |
+| country_iso2                        | STRING | 0     | 0.0%  | 1        | BE                   | N/A                | BE                 |
+| municipality_name                   | STRING | 0     | 0.0%  | 2        | Ixelles - Elsene     | N/A                | Uccle - Ukkel      |
+| street_name                         | STRING | 444   | 2.3%  | 697      | Allée Edgard Pier... | N/A                | Vieux Chemin       |
+| local_poi_cnt                       | INT32  | 0     | 0.0%  | 17       | 0                    | 0                  | 36                 |
+| poi_shannon_entropy                 | FLOAT  | 0     | 0.0%  | 1451     | -0                   | 3                  | 3.581              |
+| independent_poi_ratio               | FLOAT  | 0     | 0.0%  | 785      | 0                    | 0.8955             | 1                  |
+| brand_affluence_score               | FLOAT  | 0     | 0.0%  | 341      | 48.33                | 50.33              | 85                 |
+| day_vs_night_poi_ratio              | FLOAT  | 0     | 0.0%  | 254      | 0                    | 0.7647             | 1                  |
+| medical_specialist_ratio            | FLOAT  | 0     | 0.0%  | 490      | 0                    | 0.5614             | 1                  |
+| affluence_gradient_k3               | FLOAT  | 0     | 0.0%  | 194      | -3.7                 | -0.14              | 5.81               |
+| food_walk_gravity_index             | FLOAT  | 0     | 0.0%  | 8703     | 0                    | 3.563              | 25.15              |
+| cat_education_10m_ped_cnt           | INT32  | 0     | 0.0%  | 130      | 0                    | 25                 | 135                |
+| cat_education_15m_tc_cnt            | INT32  | 0     | 0.0%  | 383      | 0                    | 71                 | 533                |
+| cat_grocery_10m_ped_cnt             | INT32  | 0     | 0.0%  | 83       | 0                    | 15                 | 83                 |
+| cat_grocery_15m_tc_cnt              | INT32  | 0     | 0.0%  | 281      | 0                    | 35                 | 396                |
+| cat_healthcare_10m_ped_cnt          | INT32  | 0     | 0.0%  | 373      | 0                    | 103                | 386                |
+| cat_healthcare_15m_tc_cnt           | INT32  | 0     | 0.0%  | 929      | 0                    | 272                | 1077               |
+| cat_park_10m_ped_cnt                | INT32  | 0     | 0.0%  | 188      | 0                    | 24                 | 210                |
+| cat_park_15m_tc_cnt                 | INT32  | 0     | 0.0%  | 684      | 0                    | 73                 | 1217               |
+| cat_quarter_commercial_10m_ped_cnt  | INT32  | 0     | 0.0%  | 658      | 0                    | 78                 | 802                |
+| cat_quarter_commercial_10m_bike_cnt | INT32  | 0     | 0.0%  | 3005     | 21                   | 814                | 3497               |
+| cat_restaurant_10m_ped_cnt          | INT32  | 0     | 0.0%  | 442      | 0                    | 37.5               | 484                |
+| cat_restaurant_10m_bike_cnt         | INT32  | 0     | 0.0%  | 2461     | 7                    | 371                | 3038               |
+| cat_highway_access_10m_auto_cnt     | INT32  | 0     | 0.0%  | 1760     | 324                  | 1182               | 2395               |
+| cat_highway_access_30m_auto_cnt     | INT32  | 0     | 0.0%  | 15       | 8543                 | 9605               | 10952              |
++-------------------------------------+--------+-------+-------+----------+----------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-------------------------------------+--------------------------+--------------------+--------------------+-----------------------+--------------------+
+| Column                              | Row_1                    | Row_2              | Row_3              | Row_4                 | Row_5              |
++-------------------------------------+--------------------------+--------------------+--------------------+-----------------------+--------------------+
+| h3_res12                            | 631060593182815231       | 631060593182873599 | 631060593182876671 | 631060593182877695    | 631060593183035903 |
+| country_iso2                        | BE                       | BE                 | BE                 | BE                    | BE                 |
+| municipality_name                   | Ixelles - Elsene         | Ixelles - Elsene   | Ixelles - Elsene   | Ixelles - Elsene      | Ixelles - Elsene   |
+| street_name                         | Avenue de la Toison d'Or | Rue des Chevaliers | Rue des Drapiers   | Rue Capitaine Crespel | NULL               |
+| local_poi_cnt                       | 3                        | 1                  | 0                  | 0                     | 0                  |
+| poi_shannon_entropy                 | 2.955                    | 2.879              | 2.879              | 2.879                 | 2.986              |
+| independent_poi_ratio               | 0.6787                   | 0.6624             | 0.6624             | 0.6624                | 0.712              |
+| brand_affluence_score               | 51.2                     | 51.29              | 51.29              | 51.29                 | 50.8               |
+| day_vs_night_poi_ratio              | 0.7551                   | 0.7778             | 0.7778             | 0.7778                | 0.7627             |
+| medical_specialist_ratio            | 0.5135                   | 0.6364             | 0.6364             | 0.6364                | 0.5758             |
+| affluence_gradient_k3               | 0.56                     | 0.56               | 0.56               | 0.56                  | -0.21              |
+| food_walk_gravity_index             | 8.449                    | 8.388              | 8.339              | 8.243                 | 11.08              |
+| cat_education_10m_ped_cnt           | 44                       | 46                 | 48                 | 52                    | 81                 |
+| cat_education_15m_tc_cnt            | 251                      | 264                | 256                | 262                   | 395                |
+| cat_grocery_10m_ped_cnt             | 35                       | 38                 | 39                 | 44                    | 59                 |
+| cat_grocery_15m_tc_cnt              | 192                      | 208                | 195                | 199                   | 280                |
+| cat_healthcare_10m_ped_cnt          | 81                       | 98                 | 98                 | 104                   | 137                |
+| cat_healthcare_15m_tc_cnt           | 649                      | 687                | 660                | 661                   | 800                |
+| cat_park_10m_ped_cnt                | 161                      | 166                | 167                | 183                   | 192                |
+| cat_park_15m_tc_cnt                 | 651                      | 672                | 633                | 636                   | 844                |
+| cat_quarter_commercial_10m_ped_cnt  | 664                      | 676                | 664                | 679                   | 767                |
+| cat_quarter_commercial_10m_bike_cnt | 3043                     | 3141               | 3151               | 3151                  | 3331               |
+| cat_restaurant_10m_ped_cnt          | 302                      | 298                | 307                | 335                   | 426                |
+| cat_restaurant_10m_bike_cnt         | 2681                     | 2704               | 2710               | 2710                  | 2962               |
+| cat_highway_access_10m_auto_cnt     | 1674                     | 1628               | 1577               | 1574                  | 1847               |
+| cat_highway_access_30m_auto_cnt     | 9989                     | 9989               | 9989               | 9989                  | 9989               |
++-------------------------------------+--------------------------+--------------------+--------------------+-----------------------+--------------------+

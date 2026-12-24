@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://isfyou.com/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/benelux-fr-de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/belgium-national/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/luxembourg-greater-region/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/samples/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/legal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/legal/attribution/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/legal/eula/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/legal/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/benelux-fr-de/portal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/belgium-national/portal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/datasets/luxembourg-greater-region/portal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/samples/brussels-uccle/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://isfyou.com/samples/arlon-lux-border/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

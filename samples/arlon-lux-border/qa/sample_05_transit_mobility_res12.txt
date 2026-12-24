@@ -1,0 +1,112 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (FREE_SAMPLE | sample_arlon_lux_border) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+-----------------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                         |
++-----------------------------+-----------------------------------------------------------------------------------------------+
+| File                        | sample_05_transit_mobility_res12.parquet                                                      |
+| Relative Path               | data/free_sample/sample_arlon_lux_border/FREE_SAMPLE/sample_05_transit_mobility_res12.parquet |
+| Route / SKU / Category      | dr_sample_arlon_lux_border | FREE_SAMPLE | free_sample                                        |
+| Territory                   | sample_arlon_lux_border                                                                       |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                         |
+| Size                        | 669,366 bytes (0.638 MB)                                                                      |
+| Rows / Columns / Row Groups | 25,903 | 36 | 1                                                                               |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                        |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                             |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                              |
++-----------------------------+-----------------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++--------------------------------------+--------+-------+--------+----------+--------------------+--------------------+--------------------+
+| Column                               | Type   | Nulls | Null%  | Distinct | Min                | P50                | Max                |
++--------------------------------------+--------+-------+--------+----------+--------------------+--------------------+--------------------+
+| h3_res12                             | INT64  | 0     | 0.0%   | 25903    | 631060452199535615 | 631060561388316672 | 631060565373709823 |
+| country_iso2                         | STRING | 0     | 0.0%   | 2        | BE                 | N/A                | LU                 |
+| municipality_name                    | STRING | 0     | 0.0%   | 3        | Arlon              | N/A                | Steinfort          |
+| street_name                          | STRING | 1442  | 5.6%   | 593      | A Gillen           | N/A                | rue Yolande        |
+| local_transit_stop_cnt               | INT32  | 0     | 0.0%   | 5        | 0                  | 0                  | 4                  |
+| local_transit_route_cnt              | INT32  | 0     | 0.0%   | 95       | 0                  | 0                  | 116                |
+| has_local_tram_route                 | BOOL   | 0     | 0.0%   | 1        | false              | N/A                | false              |
+| has_local_bus_route                  | BOOL   | 0     | 0.0%   | 2        | false              | N/A                | true               |
+| cat_public_transit_10m_ped_cnt       | INT32  | 0     | 0.0%   | 79       | 0                  | 7                  | 80                 |
+| cat_public_transit_30m_tc_cnt        | INT32  | 0     | 0.0%   | 285      | 0                  | 60                 | 375                |
+| gtfs_metro_stops_10m_ped_cnt         | INT32  | 0     | 0.0%   | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_10m_ped_cnt          | INT32  | 0     | 0.0%   | 1        | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_15m_ped_cnt          | INT32  | 0     | 0.0%   | 8        | 0                  | 0                  | 9                  |
+| gtfs_rail_stops_30m_auto_cnt         | INT32  | 0     | 0.0%   | 36       | 14                 | 147                | 174                |
+| gtfs_bus_stops_10m_ped_cnt           | INT32  | 0     | 0.0%   | 73       | 0                  | 7                  | 73                 |
+| gtfs_distinct_operators_10m_walk_cnt | INT32  | 0     | 0.0%   | 5        | 0                  | 1                  | 4                  |
+| gtfs_distinct_countries_tc_cnt       | INT32  | 0     | 0.0%   | 4        | 0                  | 2                  | 3                  |
+| tt1_bus_stop_walk_s                  | INT32  | 36    | 0.1%   | 2167     | 0                  | 360                | 5808               |
+| tt1_tram_stop_walk_s                 | INT32  | 21652 | 83.6%  | 2552     | 4206               | 6030               | 9127               |
+| tt1_metro_stop_walk_s                | INT32  | 25903 | 100.0% | 0        | NULL               | NULL               | NULL               |
+| tt1_rail_station_walk_s              | INT32  | 924   | 3.6%   | 4893     | 0                  | 1520               | 7353               |
+| tt1_rail_station_bike_s              | INT32  | 262   | 1.0%   | 1841     | 0                  | 500                | 7353               |
+| tt1_rail_station_transit_s           | INT32  | 924   | 3.6%   | 3453     | 0                  | 976                | 5444               |
+| tt1_rail_station_auto_s              | INT32  | 89    | 0.3%   | 662      | 0                  | 186                | 1370               |
+| tt2_rail_station_auto_s              | INT32  | 89    | 0.3%   | 696      | 0                  | 210                | 1370               |
+| tt1_park_and_ride_auto_s             | INT32  | 25903 | 100.0% | 0        | NULL               | NULL               | NULL               |
+| tt1_ev_charging_walk_s               | INT32  | 0     | 0.0%   | 4937     | 3                  | 1698               | 6555               |
+| tt1_ev_charging_auto_s               | INT32  | 0     | 0.0%   | 648      | 0                  | 193                | 1357               |
+| tt1_gas_station_auto_s               | INT32  | 40    | 0.2%   | 596      | 0                  | 190                | 699                |
+| tt1_motorway_onramp_auto_s           | INT32  | 24    | 0.1%   | 490      | 0                  | 156                | 530                |
+| tt1_primary_road_auto_s              | INT32  | 24    | 0.1%   | 359      | 0                  | 73                 | 422                |
+| tt1_secondary_road_auto_s            | INT32  | 24    | 0.1%   | 452      | 0                  | 66                 | 513                |
+| quiet_tram_access_ratio              | FLOAT  | 0     | 0.0%   | 22       | 0.16               | 5                  | 5                  |
+| disp_ratio_rail_station_auto         | FLOAT  | 0     | 0.0%   | 387      | 1                  | 1                  | 11.03              |
+| modal_tc_vs_auto_rail_station        | FLOAT  | 0     | 0.0%   | 1196     | 0.1                | 5.48               | 17.57              |
+| regional_tc_vs_car_ratio             | FLOAT  | 0     | 0.0%   | 194      | 1.69               | 6.16               | 17.79              |
++--------------------------------------+--------+-------+--------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++--------------------------------------+--------------------+--------------------+--------------------+---------------------+---------------------+
+| Column                               | Row_1              | Row_2              | Row_3              | Row_4               | Row_5               |
++--------------------------------------+--------------------+--------------------+--------------------+---------------------+---------------------+
+| h3_res12                             | 631060452199535615 | 631060452199536639 | 631060452199537663 | 631060452205442047  | 631060452205443071  |
+| country_iso2                         | BE                 | BE                 | BE                 | BE                  | BE                  |
+| municipality_name                    | Arlon              | Arlon              | Arlon              | Arlon               | Arlon               |
+| street_name                          | Rue de Habergy     | Rue de Habergy     | Rue de Habergy     | Rue de Meix-le-Tige | Rue de Meix-le-Tige |
+| local_transit_stop_cnt               | 0                  | 0                  | 0                  | 0                   | 0                   |
+| local_transit_route_cnt              | 4                  | 4                  | 4                  | 0                   | 0                   |
+| has_local_tram_route                 | false              | false              | false              | false               | false               |
+| has_local_bus_route                  | true               | true               | true               | false               | false               |
+| cat_public_transit_10m_ped_cnt       | 3                  | 3                  | 3                  | 0                   | 0                   |
+| cat_public_transit_30m_tc_cnt        | 47                 | 47                 | 47                 | 14                  | 14                  |
+| gtfs_metro_stops_10m_ped_cnt         | 0                  | 0                  | 0                  | 0                   | 0                   |
+| gtfs_tram_stops_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                   | 0                   |
+| gtfs_rail_stops_15m_ped_cnt          | 0                  | 0                  | 0                  | 0                   | 0                   |
+| gtfs_rail_stops_30m_auto_cnt         | 146                | 146                | 146                | 146                 | 146                 |
+| gtfs_bus_stops_10m_ped_cnt           | 3                  | 3                  | 3                  | 0                   | 0                   |
+| gtfs_distinct_operators_10m_walk_cnt | 1                  | 1                  | 1                  | 0                   | 0                   |
+| gtfs_distinct_countries_tc_cnt       | 1                  | 1                  | 1                  | 0                   | 0                   |
+| tt1_bus_stop_walk_s                  | 481                | 492                | 493                | 1291                | 1276                |
+| tt1_tram_stop_walk_s                 | NULL               | NULL               | NULL               | NULL                | NULL                |
+| tt1_metro_stop_walk_s                | NULL               | NULL               | NULL               | NULL                | NULL                |
+| tt1_rail_station_walk_s              | 5385               | 5396               | 5397               | 6882                | 6868                |
+| tt1_rail_station_bike_s              | 1736               | 1739               | 1740               | 6882                | 6868                |
+| tt1_rail_station_transit_s           | 2227               | 2241               | 2242               | 3501                | 3482                |
+| tt1_rail_station_auto_s              | 413                | 415                | 415                | 446                 | 444                 |
+| tt2_rail_station_auto_s              | 413                | 415                | 415                | 446                 | 444                 |
+| tt1_park_and_ride_auto_s             | NULL               | NULL               | NULL               | NULL                | NULL                |
+| tt1_ev_charging_walk_s               | 3925               | 3936               | 3937               | 5105                | 5091                |
+| tt1_ev_charging_auto_s               | 391                | 392                | 392                | 445                 | 443                 |
+| tt1_gas_station_auto_s               | 410                | 411                | 411                | 448                 | 446                 |
+| tt1_motorway_onramp_auto_s           | 292                | 294                | 294                | 327                 | 325                 |
+| tt1_primary_road_auto_s              | 305                | 307                | 307                | 251                 | 249                 |
+| tt1_secondary_road_auto_s            | 31                 | 33                 | 33                 | 100                 | 98                  |
+| quiet_tram_access_ratio              | 5                  | 5                  | 5                  | 5                   | 5                   |
+| disp_ratio_rail_station_auto         | 1                  | 1                  | 1                  | 1                   | 1                   |
+| modal_tc_vs_auto_rail_station        | 5.39               | 5.4                | 5.4                | 7.85                | 7.84                |
+| regional_tc_vs_car_ratio             | 4.72               | 4.72               | 4.72               | 6.78                | 6.78                |
++--------------------------------------+--------------------+--------------------+--------------------+---------------------+---------------------+

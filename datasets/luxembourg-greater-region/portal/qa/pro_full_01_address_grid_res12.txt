@@ -1,0 +1,82 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (PRO_FULL | lu_crossborder_basin) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+----------------------------------------------------------------------------------+
+| Property                    | Value                                                                            |
++-----------------------------+----------------------------------------------------------------------------------+
+| File                        | pro_full_01_address_grid_res12.parquet                                           |
+| Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_01_address_grid_res12.parquet |
+| Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                              |
+| Territory                   | lu_crossborder_basin                                                             |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                            |
+| Size                        | 17,072,581 bytes (16.282 MB)                                                     |
+| Rows / Columns / Row Groups | 1,545,948 | 21 | 16                                                              |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                           |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS                          |
++-----------------------------+----------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-----------------------+--------+--------+-------+----------+----------------------+--------------------+----------------------+
+| Column                | Type   | Nulls  | Null% | Distinct | Min                  | P50                | Max                  |
++-----------------------+--------+--------+-------+----------+----------------------+--------------------+----------------------+
+| h3_res12              | INT64  | 0      | 0.0%  | 1647960  | 631060302867272703   | 631060487989958656 | 631060565775996927   |
+| h3_res12_hex          | STRING | 0      | 0.0%  | 1887398  | 8c1fa00804113ff      | N/A                | 8c1fa3db6d5d7ff      |
+| h3_res9               | INT64  | 0      | 0.0%  | 49102    | 617549503985352703   | 617549689108037632 | 617549766894026751   |
+| h3_res8               | INT64  | 0      | 0.0%  | 18184    | 613045904359817215   | 613046089481715712 | 613046167267180543   |
+| lat                   | FLOAT  | 0      | 0.0%  | 261758   | 49.3                 | 49.81              | 50.43                |
+| lon                   | FLOAT  | 0      | 0.0%  | 1118269  | 4.969                | 5.99               | 6.954                |
+| country_iso2          | STRING | 0      | 0.0%  | 4        | BE                   | N/A                | LU                   |
+| language_zone         | STRING | 0      | 0.0%  | 3        | DE                   | N/A                | FR_DE_LB             |
+| region_scope          | STRING | 0      | 0.0%  | 17       | BE-WAL               | N/A                | LU-WI                |
+| region_name           | STRING | 0      | 0.0%  | 17       | Grand Est            | N/A                | Wallonie             |
+| admin_province_name   | STRING | 382035 | 24.7% | 10       | Eifelkreis Bitbur... | N/A                | Trier                |
+| municipality_name     | STRING | 0      | 0.0%  | 402      | Aincreville          | N/A                | Évrange              |
+| district_name         | STRING | 852378 | 55.1% | 1475     | Aansebuerg           | N/A                | Ënsber               |
+| postcode              | STRING | 574128 | 37.1% | 3763     | 08110                | N/A                | 9999                 |
+| street_name           | STRING | 246173 | 15.9% | 13951    | 2e Avenue            | N/A                | Üxheimer Straße      |
+| is_xborder_local      | BOOL   | 0      | 0.0%  | 2        | false                | N/A                | true                 |
+| is_xborder_rail_hub   | BOOL   | 0      | 0.0%  | 2        | false                | N/A                | true                 |
+| data_confidence_score | FLOAT  | 0      | 0.0%  | 7176     | 0.1167               | 0.3944             | 0.9996               |
+| conf_3d_morpho        | FLOAT  | 0      | 0.0%  | 5557     | 0.35                 | 0.3682             | 1                    |
+| conf_road_attrs       | FLOAT  | 0      | 0.0%  | 4432     | 0                    | 0.5                | 1                    |
+| qa_status_code        | STRING | 0      | 0.0%  | 4        | ENCLAVE_BARRIER      | N/A                | QA_ROUTING_ORPHAN... |
++-----------------------+--------+--------+-------+----------+----------------------+--------------------+----------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res12              | 631060564424678399 | 631060564424689151 | 631060564424696319 | 631060564424696831 | 631060564424697343 |
+| h3_res12_hex          | 8c1fa3d664a5bff    | 8c1fa3d664a85ff    | 8c1fa3d664aa1ff    | 8c1fa3d664aa3ff    | 8c1fa3d664aa5ff    |
+| h3_res9               | 617549765542674431 | 617549765542674431 | 617549765542674431 | 617549765542674431 | 617549765542674431 |
+| h3_res8               | 613046165916614655 | 613046165916614655 | 613046165916614655 | 613046165916614655 | 613046165916614655 |
+| lat                   | 49.94              | 49.94              | 49.94              | 49.94              | 49.94              |
+| lon                   | 6.079              | 6.081              | 6.08               | 6.081              | 6.08               |
+| country_iso2          | LU                 | LU                 | LU                 | LU                 | LU                 |
+| language_zone         | FR_DE_LB           | FR_DE_LB           | FR_DE_LB           | FR_DE_LB           | FR_DE_LB           |
+| region_scope          | LU-CL              | LU-CL              | LU-CL              | LU-CL              | LU-CL              |
+| region_name           | Kanton Clierf      | Kanton Clierf      | Kanton Clierf      | Kanton Clierf      | Kanton Clierf      |
+| admin_province_name   | NULL               | NULL               | NULL               | NULL               | NULL               |
+| municipality_name     | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      |
+| district_name         | Houschent          | Houschent          | Houschent          | Houschent          | Houschent          |
+| postcode              | 9377               | 9377               | 9377               | 9377               | 9377               |
+| street_name           | Burewee            | Burewee            | Burewee            | Burewee            | Burewee            |
+| is_xborder_local      | true               | true               | true               | true               | true               |
+| is_xborder_rail_hub   | false              | false              | false              | false              | false              |
+| data_confidence_score | 0.3697             | 0.3697             | 0.3697             | 0.3697             | 0.3697             |
+| conf_3d_morpho        | 0.35               | 0.35               | 0.35               | 0.35               | 0.35               |
+| conf_road_attrs       | 0.5                | 0.5                | 0.5                | 0.5                | 0.5                |
+| qa_status_code        | OK                 | OK                 | OK                 | OK                 | OK                 |
++-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

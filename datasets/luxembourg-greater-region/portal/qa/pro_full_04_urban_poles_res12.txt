@@ -1,0 +1,116 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (PRO_FULL | lu_crossborder_basin) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+---------------------------------------------------------------------------------+
+| Property                    | Value                                                                           |
++-----------------------------+---------------------------------------------------------------------------------+
+| File                        | pro_full_04_urban_poles_res12.parquet                                           |
+| Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_04_urban_poles_res12.parquet |
+| Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                             |
+| Territory                   | lu_crossborder_basin                                                            |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                           |
+| Size                        | 32,910,322 bytes (31.386 MB)                                                    |
+| Rows / Columns / Row Groups | 1,545,948 | 38 | 16                                                             |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                          |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                               |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                |
++-----------------------------+---------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++---------------------------------+--------+--------+-------+----------+--------------------+--------------------+--------------------+
+| Column                          | Type   | Nulls  | Null% | Distinct | Min                | P50                | Max                |
++---------------------------------+--------+--------+-------+----------+--------------------+--------------------+--------------------+
+| h3_res12                        | INT64  | 0      | 0.0%  | 1647960  | 631060302867272703 | 631060487989958656 | 631060565775996927 |
+| country_iso2                    | STRING | 0      | 0.0%  | 4        | BE                 | N/A                | LU                 |
+| municipality_name               | STRING | 0      | 0.0%  | 402      | Aincreville        | N/A                | Évrange            |
+| street_name                     | STRING | 246173 | 15.9% | 13951    | 2e Avenue          | N/A                | Üxheimer Straße    |
+| gravity_n1_retail_score         | FLOAT  | 0      | 0.0%  | 921      | 0                  | 0                  | 20.5               |
+| gravity_n1_transit_score        | FLOAT  | 0      | 0.0%  | 195      | 0                  | 0                  | 12.4               |
+| gravity_n2_commercial_score     | FLOAT  | 0      | 0.0%  | 2932     | 0                  | 0                  | 249.7              |
+| gravity_n2_health_score         | FLOAT  | 0      | 0.0%  | 644      | 0                  | 0                  | 42.7               |
+| gravity_n2_leisure_score        | FLOAT  | 0      | 0.0%  | 603      | 0                  | 0                  | 39.6               |
+| gravity_n3_urban_core_score     | FLOAT  | 0      | 0.0%  | 5783     | 0                  | 5.3                | 946.9              |
+| gravity_scale_n1_n2_ratio       | FLOAT  | 0      | 0.0%  | 7230     | 0                  | 0                  | 7.4                |
+| gravity_scale_n2_n3_ratio       | FLOAT  | 0      | 0.0%  | 4194     | 0                  | 0                  | 1                  |
+| tt1_n1_retail_daily_walk_s      | INT32  | 846923 | 54.8% | 11912    | 0                  | 5974               | 17453              |
+| tt1_n1_transit_hub_walk_s       | INT32  | 409684 | 26.5% | 11912    | 0                  | 1917               | 13961              |
+| tt1_n2_quarter_comm_walk_s      | INT32  | 181110 | 11.7% | 11912    | 0                  | 4426               | 17547              |
+| tt1_n2_quarter_comm_bike_s      | INT32  | 176989 | 11.4% | 5906     | 0                  | 1443               | 12384              |
+| tt1_n2_quarter_comm_auto_s      | INT32  | 116406 | 7.5%  | 4202     | 0                  | 436                | 12384              |
+| tt1_n2_health_local_walk_s      | INT32  | 724137 | 46.8% | 11042    | 0                  | 5482               | 13419              |
+| tt1_n2_leisure_green_walk_s     | INT32  | 798241 | 51.6% | 11289    | 0                  | 5813               | 14518              |
+| tt1_n3_urban_core_auto_s        | INT32  | 24868  | 1.6%  | 2419     | 0                  | 498                | 5856               |
+| tt1_n3_urban_core_bike_s        | INT32  | 22310  | 1.4%  | 5496     | 0                  | 847                | 4985               |
+| tt1_n3_urban_core_transit_s     | INT32  | 23234  | 1.5%  | 7286     | 0                  | 823                | 9253               |
+| barrier_n1_retail_walk_ratio    | FLOAT  | 0      | 0.0%  | 560      | 1                  | 1                  | 39.22              |
+| barrier_n2_quarter_walk_ratio   | FLOAT  | 0      | 0.0%  | 989      | 1                  | 1.22               | 40.62              |
+| modal_tc_vs_auto_n3_ratio       | FLOAT  | 0      | 0.0%  | 2374     | 0.1                | 3.74               | 29.2               |
+| modal_bike_vs_auto_n3_ratio     | FLOAT  | 0      | 0.0%  | 1114     | 0.1                | 2.88               | 15.14              |
+| has_cat_urban_core_30m_tc       | BOOL   | 0      | 0.0%  | 2        | false              | N/A                | true               |
+| cat_urban_core_30m_tc_cnt       | INT32  | 0      | 0.0%  | 197      | 0                  | 2                  | 189                |
+| cat_urban_core_15m_auto_cnt     | INT32  | 0      | 0.0%  | 523      | 0                  | 66                 | 500                |
+| pole_n1_retail_10m_ped_cnt      | INT32  | 0      | 0.0%  | 12       | 0                  | 0                  | 31                 |
+| pole_n2_commercial_10m_bike_cnt | INT32  | 0      | 0.0%  | 208      | 0                  | 0                  | 968                |
+| pole_n3_urban_core_30m_tc_cnt   | INT32  | 0      | 0.0%  | 145      | 0                  | 0                  | 2369               |
+| score_n1_retail_raw             | FLOAT  | 0      | 0.0%  | 146      | 0                  | 0                  | 18.4               |
+| score_n1_retail_aff             | FLOAT  | 0      | 0.0%  | 847      | 0                  | 0                  | 19.68              |
+| score_n2_commercial_raw         | FLOAT  | 0      | 0.0%  | 655      | 0                  | 0                  | 240.8              |
+| score_n2_commercial_aff         | FLOAT  | 0      | 0.0%  | 2757     | 0                  | 0                  | 244.9              |
+| score_n3_core_raw               | FLOAT  | 0      | 0.0%  | 1367     | 0                  | 5.3                | 928.9              |
+| score_n3_core_aff               | FLOAT  | 0      | 0.0%  | 5214     | 0                  | 5.3                | 932.8              |
++---------------------------------+--------+--------+-------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                          | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res12                        | 631060564424678399 | 631060564424689151 | 631060564424696319 | 631060564424696831 | 631060564424697343 |
+| country_iso2                    | LU                 | LU                 | LU                 | LU                 | LU                 |
+| municipality_name               | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      |
+| street_name                     | Burewee            | Burewee            | Burewee            | Burewee            | Burewee            |
+| gravity_n1_retail_score         | 0                  | 0.2                | 0.2                | 0.2                | 0.2                |
+| gravity_n1_transit_score        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gravity_n2_commercial_score     | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gravity_n2_health_score         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gravity_n2_leisure_score        | 0.4                | 0.4                | 0.4                | 0.4                | 0.4                |
+| gravity_n3_urban_core_score     | 4.1                | 4.1                | 4.1                | 4.1                | 4.1                |
+| gravity_scale_n1_n2_ratio       | 0                  | 0.2                | 0.2                | 0.2                | 0.2                |
+| gravity_scale_n2_n3_ratio       | 0.0976             | 0.0976             | 0.0976             | 0.0976             | 0.0976             |
+| tt1_n1_retail_daily_walk_s      | NULL               | NULL               | NULL               | NULL               | NULL               |
+| tt1_n1_transit_hub_walk_s       | 10010              | 10093              | 10123              | 10133              | 10136              |
+| tt1_n2_quarter_comm_walk_s      | 9652               | 9735               | 9764               | 9774               | 9777               |
+| tt1_n2_quarter_comm_bike_s      | 2595               | 2619               | 2630               | 2633               | 2634               |
+| tt1_n2_quarter_comm_auto_s      | 553                | 565                | 575                | 576                | 577                |
+| tt1_n2_health_local_walk_s      | NULL               | NULL               | NULL               | NULL               | NULL               |
+| tt1_n2_leisure_green_walk_s     | 10985              | 11068              | 11097              | 11107              | 11110              |
+| tt1_n3_urban_core_auto_s        | 809                | 809                | 809                | 810                | 811                |
+| tt1_n3_urban_core_bike_s        | 809                | 809                | 809                | 810                | 811                |
+| tt1_n3_urban_core_transit_s     | 809                | 809                | 809                | 810                | 811                |
+| barrier_n1_retail_walk_ratio    | 1                  | 1                  | 1                  | 1                  | 1                  |
+| barrier_n2_quarter_walk_ratio   | 1.41               | 1.43               | 1.43               | 1.43               | 1.44               |
+| modal_tc_vs_auto_n3_ratio       | 2.22               | 2.22               | 2.22               | 2.22               | 2.22               |
+| modal_bike_vs_auto_n3_ratio     | 2.22               | 2.22               | 2.22               | 2.22               | 2.22               |
+| has_cat_urban_core_30m_tc       | true               | true               | true               | true               | true               |
+| cat_urban_core_30m_tc_cnt       | 4                  | 4                  | 4                  | 4                  | 4                  |
+| cat_urban_core_15m_auto_cnt     | 100                | 93                 | 94                 | 94                 | 93                 |
+| pole_n1_retail_10m_ped_cnt      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| pole_n2_commercial_10m_bike_cnt | 0                  | 0                  | 0                  | 0                  | 0                  |
+| pole_n3_urban_core_30m_tc_cnt   | 0                  | 0                  | 0                  | 0                  | 0                  |
+| score_n1_retail_raw             | 0                  | 0.2                | 0.2                | 0.2                | 0.2                |
+| score_n1_retail_aff             | 0                  | 0.2                | 0.2                | 0.2                | 0.2                |
+| score_n2_commercial_raw         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| score_n2_commercial_aff         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| score_n3_core_raw               | 4.1                | 4.1                | 4.1                | 4.1                | 4.1                |
+| score_n3_core_aff               | 4.1                | 4.1                | 4.1                | 4.1                | 4.1                |
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

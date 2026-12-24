@@ -1,0 +1,82 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (FREE_SAMPLE | sample_brussels_uccle) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+-----------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                   |
++-----------------------------+-----------------------------------------------------------------------------------------+
+| File                        | sample_01_address_grid_res12.parquet                                                    |
+| Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_01_address_grid_res12.parquet |
+| Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                     |
+| Territory                   | sample_brussels_uccle                                                                   |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                   |
+| Size                        | 213,485 bytes (0.204 MB)                                                                |
+| Rows / Columns / Row Groups | 18,908 | 21 | 1                                                                         |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                  |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                       |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS                                 |
++-----------------------------+-----------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-----------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+| Column                | Type   | Nulls | Null% | Distinct | Min                  | P50                | Max                  |
++-----------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+| h3_res12              | INT64  | 0     | 0.0%  | 18908    | 631060593182815231   | 631060596834980608 | 631060596914834431   |
+| h3_res12_hex          | STRING | 0     | 0.0%  | 18908    | 8c1fa441868b3ff      | N/A                | 8c1fa44f6dacbff      |
+| h3_res9               | INT64  | 0     | 0.0%  | 344      | 617549794300919807   | 617549797953110016 | 617549798032801791   |
+| h3_res8               | INT64  | 0     | 0.0%  | 69       | 613046194674860031   | 613046198326001664 | 613046198405693439   |
+| lat                   | FLOAT  | 0     | 0.0%  | 12052    | 50.76                | 50.8               | 50.84                |
+| lon                   | FLOAT  | 0     | 0.0%  | 18092    | 4.313                | 4.362              | 4.406                |
+| country_iso2          | STRING | 0     | 0.0%  | 1        | BE                   | N/A                | BE                   |
+| language_zone         | STRING | 0     | 0.0%  | 2        | FR_NL                | N/A                | NL                   |
+| region_scope          | STRING | 0     | 0.0%  | 1        | BE-BRU               | N/A                | BE-BRU               |
+| region_name           | STRING | 0     | 0.0%  | 1        | Région de Bruxell... | N/A                | Région de Bruxell... |
+| admin_province_name   | STRING | 0     | 0.0%  | 1        | Brussel-Hoofdstad... | N/A                | Brussel-Hoofdstad... |
+| municipality_name     | STRING | 0     | 0.0%  | 2        | Ixelles - Elsene     | N/A                | Uccle - Ukkel        |
+| district_name         | STRING | 17192 | 90.9% | 41       | Bascule              | N/A                | Vivier d'Oie - Di... |
+| postcode              | STRING | 119   | 0.6%  | 13       | 1000                 | N/A                | 1640                 |
+| street_name           | STRING | 444   | 2.3%  | 697      | Allée Edgard Pier... | N/A                | Vieux Chemin         |
+| is_xborder_local      | BOOL   | 0     | 0.0%  | 2        | false                | N/A                | true                 |
+| is_xborder_rail_hub   | BOOL   | 0     | 0.0%  | 2        | false                | N/A                | true                 |
+| data_confidence_score | FLOAT  | 0     | 0.0%  | 840      | 0.2833               | 0.8731             | 0.9969               |
+| conf_3d_morpho        | FLOAT  | 0     | 0.0%  | 321      | 0.35                 | 0.7206             | 1                    |
+| conf_road_attrs       | FLOAT  | 0     | 0.0%  | 156      | 0.1639               | 0.9919             | 1                    |
+| qa_status_code        | STRING | 0     | 0.0%  | 2        | ENCLAVE_BARRIER      | N/A                | OK                   |
++-----------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-----------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+
+| Column                | Row_1                            | Row_2                            | Row_3                            | Row_4                            | Row_5                            |
++-----------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+
+| h3_res12              | 631060593182815231               | 631060593182873599               | 631060593182876671               | 631060593182877695               | 631060593183035903               |
+| h3_res12_hex          | 8c1fa441868b3ff                  | 8c1fa44186997ff                  | 8c1fa441869a3ff                  | 8c1fa441869a7ff                  | 8c1fa44186c11ff                  |
+| h3_res9               | 617549794300919807               | 617549794300919807               | 617549794300919807               | 617549794300919807               | 617549794301181951               |
+| h3_res8               | 613046194674860031               | 613046194674860031               | 613046194674860031               | 613046194674860031               | 613046194674860031               |
+| lat                   | 50.84                            | 50.84                            | 50.84                            | 50.84                            | 50.84                            |
+| lon                   | 4.36                             | 4.359                            | 4.358                            | 4.358                            | 4.363                            |
+| country_iso2          | BE                               | BE                               | BE                               | BE                               | BE                               |
+| language_zone         | FR_NL                            | FR_NL                            | FR_NL                            | FR_NL                            | FR_NL                            |
+| region_scope          | BE-BRU                           | BE-BRU                           | BE-BRU                           | BE-BRU                           | BE-BRU                           |
+| region_name           | Région de Bruxelles-Capitale ... | Région de Bruxelles-Capitale ... | Région de Bruxelles-Capitale ... | Région de Bruxelles-Capitale ... | Région de Bruxelles-Capitale ... |
+| admin_province_name   | Brussel-Hoofdstad - Bruxelles... | Brussel-Hoofdstad - Bruxelles... | Brussel-Hoofdstad - Bruxelles... | Brussel-Hoofdstad - Bruxelles... | Brussel-Hoofdstad - Bruxelles... |
+| municipality_name     | Ixelles - Elsene                 | Ixelles - Elsene                 | Ixelles - Elsene                 | Ixelles - Elsene                 | Ixelles - Elsene                 |
+| district_name         | NULL                             | NULL                             | NULL                             | NULL                             | Matongé                          |
+| postcode              | 1050                             | 1050                             | 1050                             | 1050                             | 1000                             |
+| street_name           | Avenue de la Toison d'Or         | Rue des Chevaliers               | Rue des Drapiers                 | Rue Capitaine Crespel            | NULL                             |
+| is_xborder_local      | true                             | true                             | true                             | true                             | true                             |
+| is_xborder_rail_hub   | false                            | false                            | false                            | false                            | false                            |
+| data_confidence_score | 0.8368                           | 0.8368                           | 0.8368                           | 0.8368                           | 0.8915                           |
+| conf_3d_morpho        | 0.6201                           | 0.6201                           | 0.6201                           | 0.6201                           | 0.7134                           |
+| conf_road_attrs       | 0.8904                           | 0.8904                           | 0.8904                           | 0.8904                           | 0.961                            |
+| qa_status_code        | OK                               | OK                               | OK                               | OK                               | OK                               |
++-----------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+

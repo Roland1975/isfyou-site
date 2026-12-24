@@ -1,0 +1,72 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (FREE_SAMPLE | sample_brussels_uccle) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+--------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                |
++-----------------------------+--------------------------------------------------------------------------------------+
+| File                        | sample_04_urban_poles_ref.parquet                                                    |
+| Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_04_urban_poles_ref.parquet |
+| Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                  |
+| Territory                   | sample_brussels_uccle                                                                |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                |
+| Size                        | 16,903 bytes (0.016 MB)                                                              |
+| Rows / Columns / Row Groups | 507 | 16 | 1                                                                         |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                               |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                    |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0                                   |
++-----------------------------+--------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-------------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+| Column                  | Type   | Nulls | Null% | Distinct | Min                  | P50                | Max                  |
++-------------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+| pole_id                 | STRING | 0     | 0.0%  | 507      | nms_n1_retail_dai... | N/A                | nms_n3_urban_core... |
+| country_iso2            | STRING | 0     | 0.0%  | 1        | BE                   | N/A                | BE                   |
+| municipality_name       | STRING | 0     | 0.0%  | 57       | Anderlecht           | N/A                | Zaventem             |
+| pole_stratum_slug       | STRING | 0     | 0.0%  | 6        | nms_n1_retail_daily  | N/A                | nms_n3_urban_core... |
+| pole_level_id           | STRING | 0     | 0.0%  | 3        | LEVEL_1_RES11_RING3  | N/A                | LEVEL_3_RES9_RING3   |
+| pole_elected_h3         | INT64  | 0     | 0.0%  | 491      | 617549793908752383   | 622053397550825472 | 626557162642751487   |
+| pole_elected_h3_res     | INT32  | 0     | 0.0%  | 3        | 9                    | 10                 | 11                   |
+| pole_selection_regime   | STRING | 0     | 0.0%  | 2        | RURAL_REL_RES8       | N/A                | URBAN_ABS            |
+| pole_gravity_loco_score | DOUBLE | 0     | 0.0%  | 309      | 2.7                  | 12.88              | 1790                 |
+| pole_entity_ring3_cnt   | INT32  | 0     | 0.0%  | 140      | 3                    | 23                 | 3671                 |
+| pole_target_res11       | INT64  | 0     | 0.0%  | 479      | 626556993146732543   | 626556995892736000 | 626557162642751487   |
+| pole_target_res9        | INT64  | 0     | 0.0%  | 420      | 617549793892237311   | 617549796638195712 | 617549963388256255   |
+| pole_target_res8        | INT64  | 0     | 0.0%  | 320      | 613046194265915391   | 613046197011087360 | 613046363761934335   |
+| pole_lat                | FLOAT  | 0     | 0.0%  | 478      | 50.64                | 50.83              | 50.97                |
+| pole_lon                | FLOAT  | 0     | 0.0%  | 479      | 4.109                | 4.369              | 4.613                |
+| is_external_halo_pole   | BOOL   | 0     | 0.0%  | 2        | false                | N/A                | true                 |
++-------------------------+--------+-------+-------+----------+----------------------+--------------------+----------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+---------------------------+
+| Check                      | Status                    |
++----------------------------+---------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict) |
+| Primary Key Non-Null       | PASS (pole_id: 0 nulls)   |
+| Z-Order Monotonicity       | N/A (no H3 Z-Order key)   |
+| Forbidden Internal Columns | PASS (0 internal columns) |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)  |
++----------------------------+---------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+
+| Column                  | Row_1                            | Row_2                            | Row_3                            | Row_4                            | Row_5                            |
++-------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+
+| pole_id                 | nms_n1_retail_daily__8b1fa440... | nms_n1_retail_daily__8b1fa441... | nms_n1_retail_daily__8b1fa441... | nms_n1_retail_daily__8b1fa441... | nms_n1_retail_daily__8b1fa441... |
+| country_iso2            | BE                               | BE                               | BE                               | BE                               | BE                               |
+| municipality_name       | Ganshoren                        | Bruxelles - Brussel              | Bruxelles - Brussel              | Bruxelles - Brussel              | Saint-Gilles - Sint-Gillis       |
+| pole_stratum_slug       | nms_n1_retail_daily              | nms_n1_retail_daily              | nms_n1_retail_daily              | nms_n1_retail_daily              | nms_n1_retail_daily              |
+| pole_level_id           | LEVEL_1_RES11_RING3              | LEVEL_1_RES11_RING3              | LEVEL_1_RES11_RING3              | LEVEL_1_RES11_RING3              | LEVEL_1_RES11_RING3              |
+| pole_elected_h3         | 626556993187135487               | 626556993550335999               | 626556993553084415               | 626556993557340159               | 626556993583464447               |
+| pole_elected_h3_res     | 11                               | 11                               | 11                               | 11                               | 11                               |
+| pole_selection_regime   | URBAN_ABS                        | URBAN_ABS                        | URBAN_ABS                        | URBAN_ABS                        | URBAN_ABS                        |
+| pole_gravity_loco_score | 13.15                            | 24.33                            | 15.31                            | 15.45                            | 12.74                            |
+| pole_entity_ring3_cnt   | 20                               | 56                               | 20                               | 18                               | 24                               |
+| pole_target_res11       | 626556993187135487               | 626556993550335999               | 626556993553084415               | 626556993557340159               | 626556993583464447               |
+| pole_target_res9        | 617549793932607487               | 617549794295676927               | 617549794298560511               | 617549794302754815               | 617549794328969215               |
+| pole_target_res8        | 613046194305761279               | 613046194668568575               | 613046194672762879               | 613046194676957183               | 613046194702123007               |
+| pole_lat                | 50.87                            | 50.85                            | 50.84                            | 50.85                            | 50.83                            |
+| pole_lon                | 4.324                            | 4.353                            | 4.353                            | 4.358                            | 4.345                            |
+| is_external_halo_pole   | true                             | true                             | true                             | true                             | true                             |
++-------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+

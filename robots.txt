@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isfyou.com/sitemap.xml

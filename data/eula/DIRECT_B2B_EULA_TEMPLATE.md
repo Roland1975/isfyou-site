@@ -1,6 +1,6 @@
-# Direct B2B & Datarade Commercial Data License Agreement (v1.0)
+# Direct B2B & Datarade Commercial Data License Agreement (v1.03.01)
 
-1. **Delivery**: Pre-signed AWS S3 (`s3://geo-etl-commercial-eu-west-1`, `eu-west-1`) dual-format bundles
+1. **Delivery**: Pre-signed AWS S3 (`s3://isfyou-geo-etl-commercial-eu-central-1`, `eu-central-1`) dual-format bundles
    (`parquet_res12`, `geoparquet_res9`, `gpkg_res9`, `csv_res9`) for Datarade & direct B2B.
 2. **License Grant**: Non-exclusive, non-transferable license for internal analytics, AVM,
    underwriting, site selection, and BI across licensed territory partitions.

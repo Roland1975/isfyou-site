@@ -1,0 +1,104 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (PRO_FULL | be_national) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+---------------------------------------------------------------------------+
+| Property                    | Value                                                                     |
++-----------------------------+---------------------------------------------------------------------------+
+| File                        | pro_full_06_neighborhood_res9.geoparquet                                  |
+| Relative Path               | data/public/be_national/PRO_FULL/pro_full_06_neighborhood_res9.geoparquet |
+| Route / SKU / Category      | dr_be_public | PRO_FULL | public                                          |
+| Territory                   | be_national                                                               |
+| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                     |
+| Size                        | 25,832,497 bytes (24.636 MB)                                              |
+| Rows / Columns / Row Groups | 212,385 | 32 | 3                                                          |
+| Compression / GeoParquet    | ZSTD | GeoParquet 1.1                                                     |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                         |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0          |
++-----------------------------+---------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++---------------------------------+----------------------------------------------------------------+-------+-------+----------+--------------------+--------------------+--------------------+
+| Column                          | Type                                                           | Nulls | Null% | Distinct | Min                | P50                | Max                |
++---------------------------------+----------------------------------------------------------------+-------+-------+----------+--------------------+--------------------+--------------------+
+| h3_res9                         | INT64                                                          | 0     | 0.0%  | 212385   | 617438245001101311 | 617549682844106752 | 617549971842400255 |
+| h3_res9_hex                     | STRING                                                         | 0     | 0.0%  | 212385   | 89194d00007ffff    | N/A                | 891fa6d6eb7ffff    |
+| lat                             | FLOAT                                                          | 0     | 0.0%  | 162941   | 49.5               | 50.77              | 51.51              |
+| lon                             | FLOAT                                                          | 0     | 0.0%  | 210321   | 2.554              | 4.598              | 6.409              |
+| country_iso2_dominant           | STRING                                                         | 0     | 0.0%  | 1        | BE                 | N/A                | BE                 |
+| is_border_hex                   | BOOL                                                           | 0     | 0.0%  | 2        | false              | N/A                | true               |
+| active_cells_res12_cnt          | INT32                                                          | 0     | 0.0%  | 184      | 1                  | 25                 | 232                |
+| excluded_orphan_cells_cnt       | INT32                                                          | 0     | 0.0%  | 17       | 0                  | 0                  | 28                 |
+| enclave_barrier_cells_cnt       | INT32                                                          | 0     | 0.0%  | 74       | 0                  | 0                  | 99                 |
+| cell_coverage_ratio             | FLOAT                                                          | 0     | 0.0%  | 485      | 0.009091           | 1                  | 1                  |
+| is_partial_border_hex           | BOOL                                                           | 0     | 0.0%  | 2        | false              | N/A                | true               |
+| n_buildings_sum                 | INT32                                                          | 0     | 0.0%  | 2027     | 0                  | 21                 | 4347               |
+| n_addresses_sum                 | INT32                                                          | 0     | 0.0%  | 1366     | 0                  | 4                  | 4519               |
+| n_bosa_units_sum                | INT32                                                          | 0     | 0.0%  | 1124     | 0                  | 0                  | 4006               |
+| local_poi_cnt_sum               | INT32                                                          | 0     | 0.0%  | 166      | 0                  | 0                  | 272                |
+| local_transit_stop_cnt_sum      | INT32                                                          | 0     | 0.0%  | 25       | 0                  | 0                  | 25                 |
+| data_confidence_score_avg       | FLOAT                                                          | 0     | 0.0%  | 99364    | 0.1167             | 0.4417             | 0.9994             |
+| built_coverage_2d_avg           | FLOAT                                                          | 0     | 0.0%  | 5602     | 0                  | 0.0195             | 1                  |
+| floor_area_ratio_3d_avg         | FLOAT                                                          | 0     | 0.0%  | 10547    | 0                  | 0.0321             | 6.215              |
+| calm_street_ratio_avg           | FLOAT                                                          | 0     | 0.0%  | 9207     | 0.0013             | 0.5                | 1                  |
+| true_canopy_ratio_avg           | FLOAT                                                          | 0     | 0.0%  | 5965     | 0                  | 0                  | 1                  |
+| brand_affluence_score_avg       | FLOAT                                                          | 0     | 0.0%  | 26568    | 20                 | 50                 | 85                 |
+| gravity_n3_urban_core_score_avg | FLOAT                                                          | 0     | 0.0%  | 18775    | 0                  | 8.2                | 1790               |
+| tt1_rail_station_walk_s_med     | INT32                                                          | 44783 | 21.1% | 11122    | 0                  | 3228               | 14431              |
+| tt1_rail_station_transit_s_med  | INT32                                                          | 44783 | 21.1% | 5877     | 0                  | 1762               | 10918              |
+| tt1_n3_urban_core_transit_s_med | INT32                                                          | 416   | 0.2%  | 4831     | 0                  | 799                | 10956              |
+| tt1_n3_urban_core_auto_s_med    | INT32                                                          | 798   | 0.4%  | 1550     | 0                  | 334                | 2693               |
+| dist_park_perim_m_med           | INT32                                                          | 0     | 0.0%  | 1501     | 0                  | 386                | 1500               |
+| xborder_local_share_pct         | FLOAT                                                          | 0     | 0.0%  | 846      | 0                  | 0                  | 100                |
+| xborder_rail_hub_share_pct      | FLOAT                                                          | 0     | 0.0%  | 192      | 0                  | 0                  | 100                |
+| geometry                        | GEOMETRY                                                       | 0     | 0.0%  | N/A      | N/A                | N/A                | N/A                |
+| bbox                            | STRUCT<XMIN: DOUBLE, YMIN: DOUBLE, XMAX: DOUBLE, YMAX: DOUBLE> | 0     | 0.0%  | N/A      | N/A                | N/A                | N/A                |
++---------------------------------+----------------------------------------------------------------+-------+-------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+-------------------------------+
+| Check                      | Status                        |
++----------------------------+-------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)     |
+| Primary Key Non-Null       | PASS (h3_res9: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res9: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)     |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)      |
++----------------------------+-------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                          | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res9                         | 617549957189337087 | 617549957189599231 | 617549957190385663 | 617549957190647807 | 617549957191172095 |
+| h3_res9_hex                     | 891fa6a0553ffff    | 891fa6a0557ffff    | 891fa6a0563ffff    | 891fa6a0567ffff    | 891fa6a056fffff    |
+| lat                             | 50.57              | 50.57              | 50.57              | 50.57              | 50.56              |
+| lon                             | 4.516              | 4.52               | 4.531              | 4.535              | 4.533              |
+| country_iso2_dominant           | BE                 | BE                 | BE                 | BE                 | BE                 |
+| is_border_hex                   | false              | false              | false              | false              | false              |
+| active_cells_res12_cnt          | 17                 | 37                 | 46                 | 24                 | 34                 |
+| excluded_orphan_cells_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| enclave_barrier_cells_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cell_coverage_ratio             | 1                  | 1                  | 1                  | 1                  | 1                  |
+| is_partial_border_hex           | false              | false              | false              | false              | false              |
+| n_buildings_sum                 | 0                  | 10                 | 73                 | 2                  | 56                 |
+| n_addresses_sum                 | 0                  | 1                  | 18                 | 0                  | 14                 |
+| n_bosa_units_sum                | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_poi_cnt_sum               | 0                  | 1                  | 1                  | 0                  | 1                  |
+| local_transit_stop_cnt_sum      | 0                  | 0                  | 0                  | 1                  | 1                  |
+| data_confidence_score_avg       | 0.3438             | 0.3236             | 0.4022             | 0.7103             | 0.373              |
+| built_coverage_2d_avg           | 0                  | 0.0076             | 0.0574             | 0.0091             | 0.0315             |
+| floor_area_ratio_3d_avg         | 0                  | 0.0159             | 0.0818             | 0.0183             | 0.0532             |
+| calm_street_ratio_avg           | 0.5                | 1                  | 1                  | 0.5                | 1                  |
+| true_canopy_ratio_avg           | 0                  | 0.0125             | 0.0089             | 0                  | 0.0089             |
+| brand_affluence_score_avg       | 50                 | 50                 | 50                 | 50                 | 50                 |
+| gravity_n3_urban_core_score_avg | 1.7                | 6.38               | 9.46               | 11.36              | 9.18               |
+| tt1_rail_station_walk_s_med     | 2493               | 2304               | 1505               | 1420               | 1343               |
+| tt1_rail_station_transit_s_med  | 1474               | 1316               | 1028               | 728                | 803                |
+| tt1_n3_urban_core_transit_s_med | 600                | 619                | 704                | 645                | 682                |
+| tt1_n3_urban_core_auto_s_med    | 600                | 619                | 704                | 645                | 682                |
+| dist_park_perim_m_med           | 941                | 770                | 163                | 308                | 8                  |
+| xborder_local_share_pct         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| xborder_rail_hub_share_pct      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| geometry                        | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         |
+| bbox                            | <STRUCT>           | <STRUCT>           | <STRUCT>           | <STRUCT>           | <STRUCT>           |
++---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
