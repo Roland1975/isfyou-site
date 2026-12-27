@@ -8,7 +8,7 @@
 | Relative Path               | data/free_sample/sample_arlon_lux_border/FREE_SAMPLE/sample_03_commerce_poi_res12.parquet |
 | Route / SKU / Category      | dr_sample_arlon_lux_border | FREE_SAMPLE | free_sample                                    |
 | Territory                   | sample_arlon_lux_border                                                                   |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                     |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                     |
 | Size                        | 219,427 bytes (0.209 MB)                                                                  |
 | Rows / Columns / Row Groups | 25,903 | 26 | 1                                                                           |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                    |

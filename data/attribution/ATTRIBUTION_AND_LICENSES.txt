@@ -1,7 +1,7 @@
 ================================================================================
-ATTRIBUTION, OPEN DATA LICENSES & SOURCE INVENTORY — RELEASE v1.03.01
+ATTRIBUTION, OPEN DATA LICENSES & SOURCE INVENTORY — RELEASE v1.03.02
 ================================================================================
-Catalog Version      : v1.03.01 (Schema 1.0.0)
+Catalog Version      : v1.03.02 (Schema 1.0.0)
 Overture Release     : 2026-11-18.0 (benelux_border_corridor)
 OSM / GTFS Drop Date : 2026-12-09 | Coverage: 5 countries, 10 territories
 Spatial Reference    : OGC:CRS84

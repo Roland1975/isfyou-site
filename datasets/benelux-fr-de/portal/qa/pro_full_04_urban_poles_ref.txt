@@ -8,7 +8,7 @@
 | Relative Path               | data/public/benelux_fr_de_corridor/PRO_FULL/pro_full_04_urban_poles_ref.parquet |
 | Route / SKU / Category      | dr_corridor_public | PRO_FULL | public                                          |
 | Territory                   | benelux_fr_de_corridor                                                          |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                           |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                           |
 | Size                        | 287,816 bytes (0.274 MB)                                                        |
 | Rows / Columns / Row Groups | 11,270 | 16 | 1                                                                 |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                          |

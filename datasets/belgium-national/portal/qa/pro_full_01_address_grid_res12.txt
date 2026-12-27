@@ -8,7 +8,7 @@
 | Relative Path               | data/public/be_national/PRO_FULL/pro_full_01_address_grid_res12.parquet |
 | Route / SKU / Category      | dr_be_public | PRO_FULL | public                                        |
 | Territory                   | be_national                                                             |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                   |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                   |
 | Size                        | 73,590,523 bytes (70.181 MB)                                            |
 | Rows / Columns / Row Groups | 6,654,073 | 21 | 67                                                     |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                  |
@@ -58,25 +58,25 @@
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 | Column                | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
-| h3_res12              | 630949057631212543 | 630949057631213567 | 630949057631214591 | 630949057631218175 | 630949057631218687 |
-| h3_res12_hex          | 8c194d33379d3ff    | 8c194d33379d7ff    | 8c194d33379dbff    | 8c194d33379e9ff    | 8c194d33379ebff    |
-| h3_res9               | 617438258749243391 | 617438258749243391 | 617438258749243391 | 617438258749243391 | 617438258749243391 |
-| h3_res8               | 612934659122135039 | 612934659122135039 | 612934659122135039 | 612934659122135039 | 612934659122135039 |
-| lat                   | 50.83              | 50.83              | 50.83              | 50.83              | 50.83              |
-| lon                   | 3.386              | 3.386              | 3.386              | 3.385              | 3.385              |
+| h3_res12              | 630949048598057471 | 630949048598059007 | 630949048598060543 | 630949048598077951 | 630949048598078463 |
+| h3_res12_hex          | 8c194d1190ed1ff    | 8c194d1190ed7ff    | 8c194d1190eddff    | 8c194d1190f21ff    | 8c194d1190f23ff    |
+| h3_res9               | 617438249716023295 | 617438249716023295 | 617438249716023295 | 617438249716023295 | 617438249716023295 |
+| h3_res8               | 612934650089701375 | 612934650089701375 | 612934650089701375 | 612934650089701375 | 612934650089701375 |
+| lat                   | 51.12              | 51.12              | 51.12              | 51.12              | 51.12              |
+| lon                   | 3.22               | 3.22               | 3.22               | 3.217              | 3.217              |
 | country_iso2          | BE                 | BE                 | BE                 | BE                 | BE                 |
 | language_zone         | NL                 | NL                 | NL                 | NL                 | NL                 |
 | region_scope          | BE-VLG             | BE-VLG             | BE-VLG             | BE-VLG             | BE-VLG             |
 | region_name           | Vlaanderen         | Vlaanderen         | Vlaanderen         | Vlaanderen         | Vlaanderen         |
 | admin_province_name   | West-Vlaanderen    | West-Vlaanderen    | West-Vlaanderen    | West-Vlaanderen    | West-Vlaanderen    |
-| municipality_name     | Anzegem            | Anzegem            | Anzegem            | Anzegem            | Anzegem            |
-| district_name         | Vichte             | Vichte             | Vichte             | Vichte             | Vichte             |
-| postcode              | 8570               | 8570               | 8570               | 8570               | 8570               |
-| street_name           | Beukenhofstraat    | Beukenhofstraat    | Beukenhofstraat    | Olekenbosstraat    | Olekenbosstraat    |
+| municipality_name     | Oostkamp           | Oostkamp           | Oostkamp           | Oostkamp           | Oostkamp           |
+| district_name         | Waardamme          | Waardamme          | Waardamme          | Waardamme          | Waardamme          |
+| postcode              | 8020               | 8020               | 8020               | 8020               | 8020               |
+| street_name           | Kortrijksestraat   | Kortrijksestraat   | Kortrijksestraat   | Lijsterbessendreef | Lijsterbessendreef |
 | is_xborder_local      | false              | false              | false              | false              | false              |
 | is_xborder_rail_hub   | false              | false              | false              | false              | false              |
-| data_confidence_score | 0.4221             | 0.4221             | 0.4221             | 0.4221             | 0.4221             |
-| conf_3d_morpho        | 0.8129             | 0.8129             | 0.8129             | 0.8129             | 0.8129             |
-| conf_road_attrs       | 0.3583             | 0.3583             | 0.3583             | 0.3583             | 0.3583             |
+| data_confidence_score | 0.6462             | 0.6462             | 0.6462             | 0.6462             | 0.6462             |
+| conf_3d_morpho        | 0.9563             | 0.9563             | 0.9563             | 0.9563             | 0.9563             |
+| conf_road_attrs       | 0.5888             | 0.5888             | 0.5888             | 0.5888             | 0.5888             |
 | qa_status_code        | OK                 | OK                 | OK                 | OK                 | OK                 |
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

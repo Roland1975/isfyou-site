@@ -17,20 +17,24 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="wrap">
-    <header class="site-header">
-  <a class="brand-link" href="../../index.html">
-    <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="isfyou — iSolutions For You! SRL" width="180" height="50">
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="../../index.html">Home</a>
-    <a href="../../datasets/index.html">Datasets</a>
-    <a href="../../samples/index.html">Free Samples</a>
-    <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
-    <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
-  </nav>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="../../index.html">
+      <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../coverage/index.html">Coverage</a>
+      <a href="../../datasets/index.html">Datasets</a>
+      <a href="../../samples/index.html">Free Samples</a>
+      <a href="../../methodology/index.html">Methodology</a>
+      <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
 </header>
 
+  <div class="wrap">
     
     <nav class="breadcrumb" aria-label="Breadcrumb">
       
@@ -48,7 +52,7 @@
     <main id="main-content">
       
 <div class="page-hero">
-  <div class="badge">Legal Document · Release v1.03.01</div>
+  <div class="badge">Legal Document · Release v1.03.02</div>
   <h1>Direct B2B End-User License Agreement (EULA)</h1>
   <p class="lead">Commercial licensing terms, internal analytics and ML usage rights, and redistribution boundaries for B2B buyers.</p>
   <div class="cta-row">
@@ -57,30 +61,18 @@
 </div>
 
 <section>
-  <div class="legal-doc">
-    <pre># Direct B2B &amp; Datarade Commercial Data License Agreement (v1.03.01)
-
-1. **Delivery**: Pre-signed AWS S3 (`s3://isfyou-geo-etl-commercial-eu-central-1`, `eu-central-1`) dual-format bundles
-   (`parquet_res12`, `geoparquet_res9`, `gpkg_res9`, `csv_res9`) for Datarade &amp; direct B2B.
-2. **License Grant**: Non-exclusive, non-transferable license for internal analytics, AVM,
-   underwriting, site selection, and BI across licensed territory partitions.
-3. **Free Samples**: `sample_brussels_uccle` and `sample_arlon_lux_border` for evaluation only.
-4. **Attribution &amp; Privacy**: 0 PII (no mobile tracking, GDPR-safe; `PRIVACY_GDPR_STATEMENT.md`).
-   Upstream attributions (`CDLA-2.0`, `ODbL-1.0`, 13 GTFS) apply in full.
-5. **Territory Scope**: Licensed per `territory` partition in `manifests/territory_boundaries.geojson`
-   (`OGC:CRS84`). Bounds (`49.30N`/`6.95E`/`51.80N`) exclude Metz, Nancy, Saarbruecken, Bonn,
-   and Rotterdam/Randstad.
-</pre>
-  </div>
+  <article class="legal-doc">
+    <ol><li><strong>Delivery</strong>: Pre-signed AWS S3 (<code>s3://isfyou-geo-etl-commercial-eu-central-1</code>, <code>eu-central-1</code>) dual-format bundles (<code>parquet_res12</code>, <code>geoparquet_res9</code>, <code>gpkg_res9</code>, <code>csv_res9</code>) for Datarade &amp; direct B2B.</li><li><strong>License Grant</strong>: Non-exclusive, non-transferable license for internal analytics, AVM, underwriting, site selection, and BI across licensed territory partitions.</li><li><strong>Free Samples</strong>: <code>sample_brussels_uccle</code> and <code>sample_arlon_lux_border</code> for evaluation only.</li><li><strong>Attribution &amp; Privacy</strong>: 0 PII (no mobile tracking, GDPR-safe; <code>PRIVACY_GDPR_STATEMENT.md</code>). Upstream attributions (<code>CDLA-2.0</code>, <code>ODbL-1.0</code>, 13 GTFS) apply in full.</li><li><strong>Territory Scope</strong>: Licensed per <code>territory</code> partition in <code>manifests/territory_boundaries.geojson</code> (<code>OGC:CRS84</code>). Bounds (<code>49.30N</code>/<code>6.95E</code>/<code>51.80N</code>) exclude Metz, Nancy, Saarbruecken, Bonn, and Rotterdam/Randstad.</li></ol>
+  </article>
 </section>
 
     </main>
     <footer class="site-footer">
-  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.01 · OGC:CRS84 · 0 PII</div>
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
   <div>
     <a href="../../legal/attribution/index.html">Attribution</a> ·
-    <a href="../../legal/eula/index.html">EULA</a> ·
-    <a href="../../legal/privacy/index.html">Privacy</a> ·
+    <a href="../../legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="../../legal/privacy/index.html">Privacy (0 PII)</a> ·
     <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
     <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
   </div>
@@ -88,5 +80,6 @@
 
   </div>
   <script src="../../assets/js/site.js" defer></script>
+  
 </body>
 </html>

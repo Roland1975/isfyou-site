@@ -8,7 +8,7 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_03_commerce_poi_res12.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                     |
 | Territory                   | sample_brussels_uccle                                                                   |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                   |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                   |
 | Size                        | 426,457 bytes (0.407 MB)                                                                |
 | Rows / Columns / Row Groups | 18,908 | 26 | 1                                                                         |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                  |

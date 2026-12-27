@@ -8,7 +8,7 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_04_urban_poles_ref.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                  |
 | Territory                   | sample_brussels_uccle                                                                |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                |
 | Size                        | 16,903 bytes (0.016 MB)                                                              |
 | Rows / Columns / Row Groups | 507 | 16 | 1                                                                         |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                               |

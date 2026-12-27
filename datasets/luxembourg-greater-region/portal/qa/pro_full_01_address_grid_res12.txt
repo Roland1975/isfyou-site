@@ -8,7 +8,7 @@
 | Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_01_address_grid_res12.parquet |
 | Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                              |
 | Territory                   | lu_crossborder_basin                                                             |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                            |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                            |
 | Size                        | 17,072,581 bytes (16.282 MB)                                                     |
 | Rows / Columns / Row Groups | 1,545,948 | 21 | 16                                                              |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                           |

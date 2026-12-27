@@ -8,7 +8,7 @@
 | Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_03_commerce_poi_res12.parquet |
 | Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                              |
 | Territory                   | lu_crossborder_basin                                                             |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                            |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                            |
 | Size                        | 8,308,884 bytes (7.924 MB)                                                       |
 | Rows / Columns / Row Groups | 1,545,948 | 26 | 16                                                              |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                           |
@@ -63,30 +63,30 @@
 +-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 | Column                              | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
 +-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
-| h3_res12                            | 631060333383490559 | 631060333383492095 | 631060333383493631 | 631060333383494143 | 631060333383495167 |
-| country_iso2                        | BE                 | BE                 | BE                 | BE                 | BE                 |
-| municipality_name                   | Bastogne           | Bastogne           | Bastogne           | Bastogne           | Bastogne           |
-| street_name                         | Savy               | Savy               | Savy               | Savy               | NULL               |
+| h3_res12                            | 631060564424678399 | 631060564424689151 | 631060564424696319 | 631060564424696831 | 631060564424697343 |
+| country_iso2                        | LU                 | LU                 | LU                 | LU                 | LU                 |
+| municipality_name                   | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      | Parc Hosingen      |
+| street_name                         | Burewee            | Burewee            | Burewee            | Burewee            | Burewee            |
 | local_poi_cnt                       | 0                  | 0                  | 0                  | 0                  | 0                  |
-| poi_shannon_entropy                 | 0.6931             | 0.6931             | 0.6931             | 0.6931             | 0.6931             |
-| independent_poi_ratio               | 1                  | 1                  | 1                  | 1                  | 1                  |
+| poi_shannon_entropy                 | 1.099              | 1.099              | 1.099              | 1.099              | 1.099              |
+| independent_poi_ratio               | 0.6667             | 0.6667             | 0.6667             | 0.6667             | 0.6667             |
 | brand_affluence_score               | 50                 | 50                 | 50                 | 50                 | 50                 |
 | day_vs_night_poi_ratio              | 1                  | 1                  | 1                  | 1                  | 1                  |
 | medical_specialist_ratio            | 0                  | 0                  | 0                  | 0                  | 0                  |
-| affluence_gradient_k3               | -0.6               | -0.6               | -0.6               | -0.6               | -0.6               |
+| affluence_gradient_k3               | 0                  | 0                  | 0                  | 0                  | 0                  |
 | food_walk_gravity_index             | 0                  | 0                  | 0                  | 0                  | 0                  |
 | cat_education_10m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
 | cat_education_15m_tc_cnt            | 0                  | 0                  | 0                  | 0                  | 0                  |
-| cat_grocery_10m_ped_cnt             | 0                  | 0                  | 0                  | 0                  | 0                  |
-| cat_grocery_15m_tc_cnt              | 0                  | 0                  | 0                  | 0                  | 0                  |
-| cat_healthcare_10m_ped_cnt          | 1                  | 1                  | 1                  | 1                  | 1                  |
-| cat_healthcare_15m_tc_cnt           | 1                  | 1                  | 1                  | 1                  | 1                  |
-| cat_park_10m_ped_cnt                | 0                  | 0                  | 0                  | 0                  | 0                  |
-| cat_park_15m_tc_cnt                 | 0                  | 0                  | 0                  | 0                  | 0                  |
-| cat_quarter_commercial_10m_ped_cnt  | 1                  | 1                  | 1                  | 1                  | 1                  |
-| cat_quarter_commercial_10m_bike_cnt | 121                | 121                | 121                | 121                | 121                |
-| cat_restaurant_10m_ped_cnt          | 2                  | 2                  | 2                  | 2                  | 2                  |
-| cat_restaurant_10m_bike_cnt         | 69                 | 69                 | 69                 | 69                 | 69                 |
-| cat_highway_access_10m_auto_cnt     | 508                | 514                | 514                | 520                | 520                |
-| cat_highway_access_30m_auto_cnt     | 4149               | 4149               | 4149               | 4149               | 4149               |
+| cat_grocery_10m_ped_cnt             | 1                  | 1                  | 1                  | 1                  | 1                  |
+| cat_grocery_15m_tc_cnt              | 1                  | 1                  | 1                  | 1                  | 1                  |
+| cat_healthcare_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_healthcare_15m_tc_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_park_10m_ped_cnt                | 2                  | 2                  | 2                  | 2                  | 2                  |
+| cat_park_15m_tc_cnt                 | 2                  | 2                  | 2                  | 2                  | 2                  |
+| cat_quarter_commercial_10m_ped_cnt  | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_quarter_commercial_10m_bike_cnt | 1                  | 1                  | 1                  | 1                  | 1                  |
+| cat_restaurant_10m_ped_cnt          | 1                  | 1                  | 1                  | 1                  | 1                  |
+| cat_restaurant_10m_bike_cnt         | 1                  | 1                  | 1                  | 1                  | 1                  |
+| cat_highway_access_10m_auto_cnt     | 465                | 490                | 503                | 493                | 503                |
+| cat_highway_access_30m_auto_cnt     | 3557               | 3557               | 3557               | 3557               | 3557               |
 +-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

@@ -8,7 +8,7 @@
 | Relative Path               | data/public/be_national/PRO_FULL/pro_full_06_neighborhood_res9.geoparquet |
 | Route / SKU / Category      | dr_be_public | PRO_FULL | public                                          |
 | Territory                   | be_national                                                               |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                     |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                     |
 | Size                        | 25,832,497 bytes (24.636 MB)                                              |
 | Rows / Columns / Row Groups | 212,385 | 32 | 3                                                          |
 | Compression / GeoParquet    | ZSTD | GeoParquet 1.1                                                     |

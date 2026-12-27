@@ -8,7 +8,7 @@
 | Relative Path               | data/public/benelux_fr_de_corridor/PRO_FULL/pro_full_06_neighborhood_res9.geoparquet |
 | Route / SKU / Category      | dr_corridor_public | PRO_FULL | public                                               |
 | Territory                   | benelux_fr_de_corridor                                                               |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                |
 | Size                        | 58,107,233 bytes (55.415 MB)                                                         |
 | Rows / Columns / Row Groups | 476,231 | 32 | 5                                                                     |
 | Compression / GeoParquet    | ZSTD | GeoParquet 1.1                                                                |
@@ -69,34 +69,34 @@
 +---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 | Column                          | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
 +---------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
-| h3_res9                         | 617438280645083135 | 617438280645345279 | 617438280645607423 | 617438280646131711 | 617438280646393855 |
-| h3_res9_hex                     | 89194d84c93ffff    | 89194d84c97ffff    | 89194d84c9bffff    | 89194d84ca3ffff    | 89194d84ca7ffff    |
-| lat                             | 51.16              | 51.16              | 51.16              | 51.15              | 51.15              |
-| lon                             | 3.74               | 3.743              | 3.735              | 3.742              | 3.744              |
-| country_iso2_dominant           | BE                 | BE                 | BE                 | BE                 | BE                 |
+| h3_res9                         | 617437906906382335 | 617437906906644479 | 617437906906906623 | 617437906907168767 | 617437906907430911 |
+| h3_res9_hex                     | 89194814803ffff    | 89194814807ffff    | 8919481480bffff    | 8919481480fffff    | 89194814813ffff    |
+| lat                             | 50.96              | 50.96              | 50.96              | 50.96              | 50.96              |
+| lon                             | 1.882              | 1.885              | 1.877              | 1.88               | 1.883              |
+| country_iso2_dominant           | FR                 | FR                 | FR                 | FR                 | FR                 |
 | is_border_hex                   | false              | false              | false              | false              | false              |
-| active_cells_res12_cnt          | 7                  | 26                 | 85                 | 23                 | 46                 |
+| active_cells_res12_cnt          | 67                 | 74                 | 73                 | 53                 | 42                 |
 | excluded_orphan_cells_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
-| enclave_barrier_cells_cnt       | 0                  | 0                  | 0                  | 4                  | 1                  |
+| enclave_barrier_cells_cnt       | 0                  | 0                  | 26                 | 0                  | 0                  |
 | cell_coverage_ratio             | 1                  | 1                  | 1                  | 1                  | 1                  |
 | is_partial_border_hex           | false              | false              | false              | false              | false              |
-| n_buildings_sum                 | 8                  | 0                  | 360                | 2                  | 9                  |
-| n_addresses_sum                 | 0                  | 31                 | 86                 | 2                  | 1                  |
+| n_buildings_sum                 | 501                | 530                | 465                | 407                | 153                |
+| n_addresses_sum                 | 99                 | 88                 | 91                 | 100                | 46                 |
 | n_bosa_units_sum                | 0                  | 0                  | 0                  | 0                  | 0                  |
-| local_poi_cnt_sum               | 0                  | 0                  | 4                  | 0                  | 0                  |
+| local_poi_cnt_sum               | 0                  | 1                  | 3                  | 2                  | 1                  |
 | local_transit_stop_cnt_sum      | 0                  | 0                  | 0                  | 0                  | 0                  |
-| data_confidence_score_avg       | 0.6377             | 0.3566             | 0.4069             | 0.4333             | 0.432              |
-| built_coverage_2d_avg           | 0.0029             | 0.0001             | 0.1144             | 0.2542             | 0.2607             |
-| floor_area_ratio_3d_avg         | 0.0053             | 0.0001             | 0.203              | 0.5084             | 0.5185             |
-| calm_street_ratio_avg           | 0.5                | 1                  | 1                  | 0.5                | 0.5                |
-| true_canopy_ratio_avg           | 0                  | 0                  | 0.0181             | 0                  | 0.1268             |
+| data_confidence_score_avg       | 0.398              | 0.5545             | 0.6353             | 0.5467             | 0.4185             |
+| built_coverage_2d_avg           | 0.1588             | 0.1569             | 0.1192             | 0.1393             | 0.0785             |
+| floor_area_ratio_3d_avg         | 0.2865             | 0.3363             | 0.2077             | 0.244              | 0.1379             |
+| calm_street_ratio_avg           | 1                  | 0.6091             | 1                  | 0.5662             | 1                  |
+| true_canopy_ratio_avg           | 0.0558             | 0                  | 0.062              | 0                  | 0                  |
 | brand_affluence_score_avg       | 50                 | 50                 | 50                 | 50                 | 50                 |
-| gravity_n3_urban_core_score_avg | 11.84              | 10.74              | 17.48              | 8.84               | 4.2                |
-| tt1_rail_station_walk_s_med     | NULL               | NULL               | NULL               | 4383               | 5328               |
-| tt1_rail_station_transit_s_med  | NULL               | NULL               | NULL               | 2154               | 4330               |
-| tt1_n3_urban_core_transit_s_med | 790                | 1067               | 1040               | 1981               | 3929               |
-| tt1_n3_urban_core_auto_s_med    | 111                | 176                | 190                | 297                | 283                |
-| dist_park_perim_m_med           | 208                | 642                | 51                 | 409                | 68                 |
+| gravity_n3_urban_core_score_avg | 20.59              | 31.54              | 24.2               | 35.85              | 11.6               |
+| tt1_rail_station_walk_s_med     | 1744               | 1574               | 1619               | 1636               | 1952               |
+| tt1_rail_station_transit_s_med  | 1744               | 1574               | 1619               | 1636               | 1952               |
+| tt1_n3_urban_core_transit_s_med | 2290               | 2246               | 2097               | 2341               | 2437               |
+| tt1_n3_urban_core_auto_s_med    | 401                | 382                | 395                | 397                | 444                |
+| dist_park_perim_m_med           | 147                | 207                | 104                | 204                | 319                |
 | xborder_local_share_pct         | 0                  | 0                  | 0                  | 0                  | 0                  |
 | xborder_rail_hub_share_pct      | 0                  | 0                  | 0                  | 0                  | 0                  |
 | geometry                        | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         | <WKB:125B>         |

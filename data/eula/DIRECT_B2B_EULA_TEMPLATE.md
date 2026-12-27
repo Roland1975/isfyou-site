@@ -1,4 +1,4 @@
-# Direct B2B & Datarade Commercial Data License Agreement (v1.03.01)
+# Direct B2B & Datarade Commercial Data License Agreement (v1.03.02)
 
 1. **Delivery**: Pre-signed AWS S3 (`s3://isfyou-geo-etl-commercial-eu-central-1`, `eu-central-1`) dual-format bundles
    (`parquet_res12`, `geoparquet_res9`, `gpkg_res9`, `csv_res9`) for Datarade & direct B2B.

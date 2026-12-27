@@ -8,7 +8,7 @@
 | Relative Path               | data/public/be_national/PRO_FULL/pro_full_03_commerce_poi_res12.parquet |
 | Route / SKU / Category      | dr_be_public | PRO_FULL | public                                        |
 | Territory                   | be_national                                                             |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                   |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                   |
 | Size                        | 53,241,698 bytes (50.775 MB)                                            |
 | Rows / Columns / Row Groups | 6,654,073 | 26 | 67                                                     |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                  |
@@ -60,33 +60,33 @@
 +----------------------------+--------------------------------+
 
 [4] REAL DATA SAMPLE (5 ROWS)
-+-------------------------------------+--------------------+--------------------+--------------------+-------------------------+--------------------+
-| Column                              | Row_1              | Row_2              | Row_3              | Row_4                   | Row_5              |
-+-------------------------------------+--------------------+--------------------+--------------------+-------------------------+--------------------+
-| h3_res12                            | 630949066542452223 | 630949066542457343 | 630949066542457855 | 630949066542458367      | 630949066542458879 |
-| country_iso2                        | BE                 | BE                 | BE                 | BE                      | BE                 |
-| municipality_name                   | Middelkerke        | Middelkerke        | Middelkerke        | Middelkerke             | Middelkerke        |
-| street_name                         | Koninginnelaan     | Koninginnelaan     | IJzerlaan          | Alexandre Ponchonstraat | Koninginnelaan     |
-| local_poi_cnt                       | 0                  | 0                  | 0                  | 0                       | 0                  |
-| poi_shannon_entropy                 | 2.734              | 2.734              | 2.734              | 2.734                   | 2.734              |
-| independent_poi_ratio               | 0.8696             | 0.8696             | 0.8696             | 0.8696                  | 0.8696             |
-| brand_affluence_score               | 51.52              | 51.52              | 51.52              | 51.52                   | 51.52              |
-| day_vs_night_poi_ratio              | 0.75               | 0.75               | 0.75               | 0.75                    | 0.75               |
-| medical_specialist_ratio            | 0                  | 0                  | 0                  | 0                       | 0                  |
-| affluence_gradient_k3               | 0.69               | 0.69               | 0.69               | 0.69                    | 0.69               |
-| food_walk_gravity_index             | 0.952              | 0.991              | 0.989              | 0.992                   | 1.021              |
-| cat_education_10m_ped_cnt           | 16                 | 3                  | 3                  | 3                       | 3                  |
-| cat_education_15m_tc_cnt            | 18                 | 16                 | 16                 | 16                      | 16                 |
-| cat_grocery_10m_ped_cnt             | 17                 | 14                 | 14                 | 14                      | 14                 |
-| cat_grocery_15m_tc_cnt              | 19                 | 19                 | 19                 | 19                      | 19                 |
-| cat_healthcare_10m_ped_cnt          | 10                 | 9                  | 9                  | 9                       | 9                  |
-| cat_healthcare_15m_tc_cnt           | 12                 | 10                 | 10                 | 10                      | 10                 |
-| cat_park_10m_ped_cnt                | 20                 | 17                 | 17                 | 17                      | 17                 |
-| cat_park_15m_tc_cnt                 | 30                 | 27                 | 27                 | 27                      | 27                 |
-| cat_quarter_commercial_10m_ped_cnt  | 57                 | 46                 | 46                 | 46                      | 46                 |
-| cat_quarter_commercial_10m_bike_cnt | 120                | 120                | 120                | 120                     | 120                |
-| cat_restaurant_10m_ped_cnt          | 76                 | 69                 | 69                 | 69                      | 69                 |
-| cat_restaurant_10m_bike_cnt         | 154                | 154                | 154                | 154                     | 154                |
-| cat_highway_access_10m_auto_cnt     | 475                | 465                | 465                | 461                     | 463                |
-| cat_highway_access_30m_auto_cnt     | 3713               | 3713               | 3713               | 3713                    | 3713               |
-+-------------------------------------+--------------------+--------------------+--------------------+-------------------------+--------------------+
++-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                              | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res12                            | 630949045337469439 | 630949045337469951 | 630949045337470463 | 630949045337470975 | 630949045337472511 |
+| country_iso2                        | BE                 | BE                 | BE                 | BE                 | BE                 |
+| municipality_name                   | Ardooie            | Ardooie            | Ardooie            | Ardooie            | Ardooie            |
+| street_name                         | Bosstraat          | Bosstraat          | Bosstraat          | Bosstraat          | Bosstraat          |
+| local_poi_cnt                       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| poi_shannon_entropy                 | 0                  | 0                  | 0                  | 0                  | 0                  |
+| independent_poi_ratio               | 0                  | 0                  | 0                  | 0                  | 0                  |
+| brand_affluence_score               | 50                 | 50                 | 50                 | 50                 | 50                 |
+| day_vs_night_poi_ratio              | 0.5                | 0.5                | 0.5                | 0.5                | 0.5                |
+| medical_specialist_ratio            | 0                  | 0                  | 0                  | 0                  | 0                  |
+| affluence_gradient_k3               | 0                  | 0                  | 0                  | 0                  | 0                  |
+| food_walk_gravity_index             | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_education_10m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_education_15m_tc_cnt            | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_grocery_10m_ped_cnt             | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_grocery_15m_tc_cnt              | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_healthcare_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_healthcare_15m_tc_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_park_10m_ped_cnt                | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_park_15m_tc_cnt                 | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_quarter_commercial_10m_ped_cnt  | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_quarter_commercial_10m_bike_cnt | 35                 | 35                 | 35                 | 35                 | 35                 |
+| cat_restaurant_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_restaurant_10m_bike_cnt         | 20                 | 20                 | 20                 | 20                 | 20                 |
+| cat_highway_access_10m_auto_cnt     | 839                | 838                | 840                | 838                | 841                |
+| cat_highway_access_30m_auto_cnt     | 10765              | 10765              | 10765              | 10765              | 10765              |
++-------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

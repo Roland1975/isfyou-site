@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1120">
+  <title>Methodology &amp; Quickstart — iSolutions For You!</title>
+  <meta name="description" content="Technical architecture of H3 Res 12 and Res 9 multimodal routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
+  <link rel="canonical" href="https://isfyou.com/methodology/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iSolutions For You! SRL">
+  <meta property="og:title" content="Methodology &amp; Quickstart — iSolutions For You!">
+  <meta property="og:description" content="Technical architecture of H3 Res 12 and Res 9 multimodal routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
+  <meta property="og:url" content="https://isfyou.com/methodology/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="../index.html">
+      <img class="brand-logo" src="../assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html">Home</a>
+      <a href="../coverage/index.html">Coverage</a>
+      <a href="../datasets/index.html">Datasets</a>
+      <a href="../samples/index.html">Free Samples</a>
+      <a href="../methodology/index.html" class="is-active" aria-current="page">Methodology</a>
+      <a href="../legal/index.html">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <div class="wrap">
+    
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      
+        
+        <a href="../index.html">Home</a>
+      
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="crumb-current" aria-current="page">Methodology</span>
+      
+    </nav>
+    
+    <main id="main-content">
+      
+<div class="page-hero">
+  <div class="badge">Spatial Engineering · H3 Res 12 &amp; Res 9</div>
+  <h1>Methodology, H3 Architecture &amp; Quickstart</h1>
+  <p class="lead">Deterministic open-infrastructure processing built on Uber H3 spatial indexing, real-network multimodal routing, and strict OGC:CRS84 tabular and vector schemas.</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi">
+    <strong>14.97M</strong>
+    <span>H3 Res 12 street cells (~10 m)</span>
+  </div>
+  <div class="kpi">
+    <strong>476.2k</strong>
+    <span>H3 Res 9 blocks (~175 m)</span>
+  </div>
+  <div class="kpi">
+    <strong>13 GTFS</strong>
+    <span>Official transit schedules (5 countries)</span>
+  </div>
+  <div class="kpi">
+    <strong>0 PII</strong>
+    <span>100% open data · GDPR-safe · No DPA</span>
+  </div>
+</div>
+
+<section id="layers">
+  <h2>Five Analytical Layers on H3 Res 12 (~10 m)</h2>
+  <div class="grid">
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">01</div>
+        <h3>Address &amp; Administrative Grid</h3>
+        <p>Street-level H3 Res 12 cells (~10 m) normalized across trilingual municipalities (FR / NL / DE) with stable spatial join keys.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">02</div>
+        <h3>Building Morphology &amp; Urban Fabric</h3>
+        <p>Footprint density, height proxies, residential and mixed-use structure, and built-up ratios derived from Overture Maps (CDLA-2.0).</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">03</div>
+        <h3>Multimodal Accessibility &amp; Transit</h3>
+        <p>Real-network travel times across walk, bicycle, official GTFS peak transit, and car routing computed over OpenStreetMap road networks.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">04</div>
+        <h3>Urban Poles &amp; Cross-Border Gravity</h3>
+        <p>Continuous attraction scores and cross-border reach indicators linking local centers, rail hubs, and metropolitan employment basins.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">05</div>
+        <h3>Livability, Canopy &amp; Retail POIs</h3>
+        <p>Green canopy proxies, calm-street ratios, essential amenities, and retail gravity indices ready for PropTech, retail, and ESG modeling.</p>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section id="rollup">
+  <h2>Hierarchical Rollup: H3 Res 12 (~10 m) to H3 Res 9 (~175 m)</h2>
+  <p class="lead">Every commercial edition ships in dual resolution so data scientists and GIS analysts can combine precision point joins with lightweight thematic mapping.</p>
+  <ul class="spec-list">
+    
+    <li>Tabular Parquet on H3 Res 12 (~10 m) for address-level joins in DuckDB, Snowflake, Databricks, and Python.</li>
+    
+    <li>Polygon GeoParquet 1.1, GeoPackage (.gpkg), and CSV.gz on H3 Res 9 (~175 m) for fast GIS mapping and regional dashboards.</li>
+    
+    <li>Strict INT32/INT64 numeric encoding and OGC:CRS84 longitude/latitude coordinates across every delivery partition.</li>
+    
+  </ul>
+</section>
+
+<section id="routing">
+  <h2>Four-Mode Real-Network Routing &amp; Official GTFS</h2>
+  <div class="badge">13 GTFS · Official transit schedules (5 countries)</div>
+  <p class="lead">Travel-time metrics reflect true street connectivity, rail and bus schedules, and physical barriers rather than straight-line distance.</p>
+  <div class="grid">
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">walk</div>
+        <h3>Pedestrian Network</h3>
+        <p>Sidewalk, footpath, and crossing-aware walking travel times to daily amenities, parks, and transit stops.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">bike</div>
+        <h3>Bicycle Network</h3>
+        <p>Cycleway and low-stress street routing calibrated for urban and peri-urban commuter catchments.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">gtfs_transit</div>
+        <h3>Official GTFS Public Transit</h3>
+        <p>Harmonized peak-hour rail, metro, tram, and bus schedules integrated across 5 countries with seamless cross-border transfers.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div>
+        <div class="layer-code">car</div>
+        <h3>Road &amp; Car Network</h3>
+        <p>Directional road-network driving times capturing arterial access, motorway interchanges, and cross-border corridors.</p>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section id="governance">
+  <h2>Boundary Transparency &amp; Zero Border Cliff</h2>
+  <div class="caveat">
+    <p>Routing networks and GTFS schedules extend seamlessly across BE, LU, FR, NL, and DE national frontiers inside the active corridor envelope (49.30N-51.80N, 1.80E-6.95E; GTFS east limit 6.75E), eliminating artificial border drop-offs while explicitly documenting outer cut-offs.</p>
+  </div>
+  <h2>Privacy-by-Design (0 PII, GDPR-Safe)</h2>
+  <p class="lead">All indicators are deterministic aggregations of public open-infrastructure sources (Overture Maps CDLA-2.0, OpenStreetMap ODbL-1.0, and official GTFS transit timetables). Zero mobile device IDs, zero SDK tracking, and no GDPR Data Processing Agreement required.</p>
+  <div class="cta-row">
+    <a class="btn btn-secondary" href="../legal/privacy/index.html">Privacy (0 PII)</a>
+    <a class="btn btn-secondary" href="../legal/attribution/index.html">Attribution</a>
+  </div>
+</section>
+
+<section id="quickstart">
+  <h2>Developer &amp; GIS Quickstart</h2>
+  <div class="grid">
+    <article class="card">
+      <div>
+        <h3>DuckDB SQL (H3 Res 12 Tabular Join)</h3>
+        <p>Query street-level Parquet partitions directly without loading a heavy GIS stack:</p>
+        <pre class="code-block"><code>SELECT h3_res12, walk_min_nearest_rail, gtfs_peak_reach_30m
+FROM read_parquet(&#39;pro_full_03_multimodal_res12.parquet&#39;)
+WHERE walk_min_nearest_rail &lt;= 15
+ORDER BY gtfs_peak_reach_30m DESC
+LIMIT 20;
+</code></pre>
+      </div>
+    </article>
+    <article class="card">
+      <div>
+        <h3>QGIS (H3 Res 9 Vector Visualization)</h3>
+        <p>Open GeoParquet 1.1 or GeoPackage (.gpkg) hexagons in OGC:CRS84:</p>
+        <ol class="spec-list">
+          
+          <li>Drag and drop the H3 Res 9 GeoParquet or GeoPackage layer onto a QGIS project configured in OGC:CRS84.</li>
+          
+          <li>Apply a graduated color ramp on travel-time or urban-gravity columns over an OSM Positron XYZ basemap.</li>
+          
+          <li>Join external business tables directly on the integer or string h3_res9 index key.</li>
+          
+        </ol>
+      </div>
+    </article>
+  </div>
+</section>
+
+    </main>
+    <footer class="site-footer">
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
+  <div>
+    <a href="../legal/attribution/index.html">Attribution</a> ·
+    <a href="../legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="../legal/privacy/index.html">Privacy (0 PII)</a> ·
+    <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
+    <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
+  </div>
+</footer>
+
+  </div>
+  <script src="../assets/js/site.js" defer></script>
+  
+</body>
+</html>

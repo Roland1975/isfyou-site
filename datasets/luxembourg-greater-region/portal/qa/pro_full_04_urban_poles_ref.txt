@@ -8,7 +8,7 @@
 | Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_04_urban_poles_ref.parquet |
 | Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                           |
 | Territory                   | lu_crossborder_basin                                                          |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                         |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                         |
 | Size                        | 54,194 bytes (0.052 MB)                                                       |
 | Rows / Columns / Row Groups | 2,102 | 16 | 1                                                                |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                        |

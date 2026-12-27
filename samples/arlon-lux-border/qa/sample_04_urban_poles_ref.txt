@@ -8,7 +8,7 @@
 | Relative Path               | data/free_sample/sample_arlon_lux_border/FREE_SAMPLE/sample_04_urban_poles_ref.parquet |
 | Route / SKU / Category      | dr_sample_arlon_lux_border | FREE_SAMPLE | free_sample                                 |
 | Territory                   | sample_arlon_lux_border                                                                |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                  |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                  |
 | Size                        | 10,847 bytes (0.010 MB)                                                                |
 | Rows / Columns / Row Groups | 262 | 16 | 1                                                                           |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                 |

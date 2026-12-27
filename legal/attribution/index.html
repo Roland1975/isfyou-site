@@ -17,20 +17,24 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="wrap">
-    <header class="site-header">
-  <a class="brand-link" href="../../index.html">
-    <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="isfyou — iSolutions For You! SRL" width="180" height="50">
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="../../index.html">Home</a>
-    <a href="../../datasets/index.html">Datasets</a>
-    <a href="../../samples/index.html">Free Samples</a>
-    <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
-    <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
-  </nav>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="../../index.html">
+      <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../coverage/index.html">Coverage</a>
+      <a href="../../datasets/index.html">Datasets</a>
+      <a href="../../samples/index.html">Free Samples</a>
+      <a href="../../methodology/index.html">Methodology</a>
+      <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
 </header>
 
+  <div class="wrap">
     
     <nav class="breadcrumb" aria-label="Breadcrumb">
       
@@ -48,7 +52,7 @@
     <main id="main-content">
       
 <div class="page-hero">
-  <div class="badge">Legal Document · Release v1.03.01</div>
+  <div class="badge">Legal Document · Release v1.03.02</div>
   <h1>Attribution &amp; Open Data Licenses</h1>
   <p class="lead">Upstream open-data attributions and license provenance (Overture Maps CDLA-2.0, OpenStreetMap ODbL-1.0, and official GTFS transit operators).</p>
   <div class="cta-row">
@@ -57,54 +61,27 @@
 </div>
 
 <section>
-  <div class="legal-doc">
-    <pre>================================================================================
-ATTRIBUTION, OPEN DATA LICENSES &amp; SOURCE INVENTORY — RELEASE v1.03.01
-================================================================================
-Catalog Version      : v1.03.01 (Schema 1.0.0)
-Overture Release     : 2026-11-18.0 (benelux_border_corridor)
-OSM / GTFS Drop Date : 2026-12-09 | Coverage: 5 countries, 10 territories
-Spatial Reference    : OGC:CRS84
-
-1. OVERTURE MAPS FOUNDATION (CDLA-Permissive-2.0)
-   - Divisions, building density &amp; morphology, addresses, places, land use, and road
-     metadata derived from Overture Maps Foundation (CDLA-Permissive-2.0).
-   - Attribution: &#34;Data derived from Overture Maps Foundation (CDLA-2.0).&#34;
-
-2. OPENSTREETMAP &amp; VALHALLA MULTIMODAL ROUTING (ODbL-1.0)
-   - Travel-time metrics, reachability, and barrier ratios are Produced Works over
-     OpenStreetMap road networks (0 raw OSM geometries redistributed on H3 Res 12).
-   - Attribution: &#34;(c) OpenStreetMap contributors (ODbL-1.0).&#34;
-
-3. PUBLIC TRANSIT GTFS OPERATORS (13 OFFICIAL TRANSIT SCHEDULES)
-   Integrated feeds across 5 countries (see config/csv/gtfs_sources_cfg.csv):
-   - STIB (BE) | prefix=STIB_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
-   - TEC (BE) | prefix=TEC_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
-   - De Lijn (BE) | prefix=De Lijn_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
-   - SNCB (BE) | prefix=SNCB_ | release=2026-12-09 | validity=2026-12-01..2027-12-11
-   - Mobiliteit_LU (LU) | prefix=MOBILITEIT_LU_ | release=2026-12-09 | validity=2026-12-02..2027-07-02
-   - SNCF_OpenData (FR) | prefix=SNCF_OPENDATA_ | release=2026-12-09 | validity=2026-12-08..2027-05-31
-   - Grand_Est (FR) | prefix=GRAND_EST_ | release=2026-12-09 | validity=2026-12-09..2028-11-18
-   - Ilevia (FR) | prefix=ILEVIA_ | release=2026-12-09 | validity=2026-12-09..2027-08-29
-   - DKBUS (FR) | prefix=DKBUS_ | release=2026-12-09 | validity=2026-01-01..2026-12-31
-   - STIBUS (FR) | prefix=STIBUS_ | release=2026-12-09 | validity=2026-09-01..2027-08-31
-   - Transvilles (FR) | prefix=TRANSVILLES_ | release=2026-12-09 | validity=2026-10-29..2027-08-31
-   - OVapi_NL (NL) | prefix=OVAPI_NL_ | release=2026-12-09 | validity=2026-12-08..2027-12-11
-   - DELFI_DE (DE) | prefix=DELFI_DE_ | release=2026-12-09 | validity=2026-12-05..2027-01-04
-
-4. COLUMN-LEVEL TRACEABILITY
-   Every column in docs/DATA_DICTIONARY.csv carries a license_tag (CDLA_2_0, ODBL_1_0, GTFS).
-</pre>
-  </div>
+  <article class="legal-doc">
+    <dl class="legal-meta"><dt>Catalog Version</dt><dd>v1.03.02 (Schema 1.0.0)</dd><dt>Overture Release</dt><dd>2026-11-18.0 (benelux_border_corridor)</dd><dt>OSM / GTFS Drop Date</dt><dd>2026-12-09 | Coverage: 5 countries, 10 territories</dd><dt>Spatial Reference</dt><dd>OGC:CRS84</dd></dl>
+<ol><li>OVERTURE MAPS FOUNDATION (CDLA-Permissive-2.0)</li></ol>
+<ul><li>Divisions, building density &amp; morphology, addresses, places, land use, and road metadata derived from Overture Maps Foundation (CDLA-Permissive-2.0).</li><li>Attribution: &quot;Data derived from Overture Maps Foundation (CDLA-2.0).&quot;</li></ul>
+<ol><li>OPENSTREETMAP &amp; VALHALLA MULTIMODAL ROUTING (ODbL-1.0)</li></ol>
+<ul><li>Travel-time metrics, reachability, and barrier ratios are Produced Works over OpenStreetMap road networks (0 raw OSM geometries redistributed on H3 Res 12).</li><li>Attribution: &quot;(c) OpenStreetMap contributors (ODbL-1.0).&quot;</li></ul>
+<h2>3. PUBLIC TRANSIT GTFS OPERATORS (13 OFFICIAL TRANSIT SCHEDULES)</h2>
+<p>Integrated feeds across 5 countries (see config/csv/gtfs_sources_cfg.csv):</p>
+<div class="table-wrap"><table class="legal-table"><caption>Integrated Official Public Transit GTFS Operators</caption><thead><tr><th scope="col">Operator</th><th scope="col">Country</th><th scope="col">Prefix</th><th scope="col">Release</th><th scope="col">Validity</th></tr></thead><tbody><tr><td>STIB</td><td>BE</td><td><code>STIB_</code></td><td>2026-12-09</td><td>2026-12-01..2027-12-11</td></tr><tr><td>TEC</td><td>BE</td><td><code>TEC_</code></td><td>2026-12-09</td><td>2026-12-01..2027-12-11</td></tr><tr><td>De Lijn</td><td>BE</td><td><code>De Lijn_</code></td><td>2026-12-09</td><td>2026-12-01..2027-12-11</td></tr><tr><td>SNCB</td><td>BE</td><td><code>SNCB_</code></td><td>2026-12-09</td><td>2026-12-01..2027-12-11</td></tr><tr><td>Mobiliteit_LU</td><td>LU</td><td><code>MOBILITEIT_LU_</code></td><td>2026-12-09</td><td>2026-12-02..2027-07-02</td></tr><tr><td>SNCF_OpenData</td><td>FR</td><td><code>SNCF_OPENDATA_</code></td><td>2026-12-09</td><td>2026-12-08..2027-05-31</td></tr><tr><td>Grand_Est</td><td>FR</td><td><code>GRAND_EST_</code></td><td>2026-12-09</td><td>2026-12-09..2028-11-18</td></tr><tr><td>Ilevia</td><td>FR</td><td><code>ILEVIA_</code></td><td>2026-12-09</td><td>2026-12-09..2027-08-29</td></tr><tr><td>DKBUS</td><td>FR</td><td><code>DKBUS_</code></td><td>2026-12-09</td><td>2026-01-01..2026-12-31</td></tr><tr><td>STIBUS</td><td>FR</td><td><code>STIBUS_</code></td><td>2026-12-09</td><td>2026-09-01..2027-08-31</td></tr><tr><td>Transvilles</td><td>FR</td><td><code>TRANSVILLES_</code></td><td>2026-12-09</td><td>2026-10-29..2027-08-31</td></tr><tr><td>OVapi_NL</td><td>NL</td><td><code>OVAPI_NL_</code></td><td>2026-12-09</td><td>2026-12-08..2027-12-11</td></tr><tr><td>DELFI_DE</td><td>DE</td><td><code>DELFI_DE_</code></td><td>2026-12-09</td><td>2026-12-05..2027-01-04</td></tr></tbody></table></div>
+<h2>4. COLUMN-LEVEL TRACEABILITY</h2>
+<p>Every column in docs/DATA_DICTIONARY.csv carries a license_tag (CDLA_2_0, ODBL_1_0, GTFS).</p>
+  </article>
 </section>
 
     </main>
     <footer class="site-footer">
-  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.01 · OGC:CRS84 · 0 PII</div>
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
   <div>
     <a href="../../legal/attribution/index.html">Attribution</a> ·
-    <a href="../../legal/eula/index.html">EULA</a> ·
-    <a href="../../legal/privacy/index.html">Privacy</a> ·
+    <a href="../../legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="../../legal/privacy/index.html">Privacy (0 PII)</a> ·
     <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
     <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
   </div>
@@ -112,5 +89,6 @@ Spatial Reference    : OGC:CRS84
 
   </div>
   <script src="../../assets/js/site.js" defer></script>
+  
 </body>
 </html>

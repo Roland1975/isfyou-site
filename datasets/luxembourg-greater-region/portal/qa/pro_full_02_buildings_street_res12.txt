@@ -8,7 +8,7 @@
 | Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_02_buildings_street_res12.parquet |
 | Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                                  |
 | Territory                   | lu_crossborder_basin                                                                 |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                |
 | Size                        | 24,939,514 bytes (23.784 MB)                                                         |
 | Rows / Columns / Row Groups | 1,545,948 | 43 | 16                                                                  |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                               |

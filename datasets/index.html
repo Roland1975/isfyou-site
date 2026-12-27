@@ -17,20 +17,24 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="wrap">
-    <header class="site-header">
-  <a class="brand-link" href="../index.html">
-    <img class="brand-logo" src="../assets/img/logo.jpeg" alt="isfyou — iSolutions For You! SRL" width="180" height="50">
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="../index.html">Home</a>
-    <a href="../datasets/index.html" class="is-active" aria-current="page">Datasets</a>
-    <a href="../samples/index.html">Free Samples</a>
-    <a href="../legal/index.html">Legal &amp; Privacy</a>
-    <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
-  </nav>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="../index.html">
+      <img class="brand-logo" src="../assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html">Home</a>
+      <a href="../coverage/index.html">Coverage</a>
+      <a href="../datasets/index.html" class="is-active" aria-current="page">Datasets</a>
+      <a href="../samples/index.html">Free Samples</a>
+      <a href="../methodology/index.html">Methodology</a>
+      <a href="../legal/index.html">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
 </header>
 
+  <div class="wrap">
     
     <nav class="breadcrumb" aria-label="Breadcrumb">
       
@@ -45,16 +49,31 @@
     <main id="main-content">
       
 <div class="page-hero">
-  <div class="badge">Public Catalog · Release v1.03.01</div>
-  <h1>Commercial Geospatial Datasets</h1>
-  <p class="lead">Three flagship territorial editions precomputed on H3 Resolution 12 (~10&nbsp;m) and Resolution 9 (~175&nbsp;m) with strict <code>OGC:CRS84</code> and <code>INT32/INT64</code> schemas.</p>
+  <div class="badge">Commercial Catalog · PRO_FULL</div>
+  <h1>Commercial H3 Geospatial Datasets</h1>
+  <p class="lead">Three flagship territorial packs covering Benelux, Belgium, and the Luxembourg Greater Region with street-level H3 Res 12 and block-level H3 Res 9 indicators.</p>
 </div>
+
+
+<section>
+  <h2>Benelux &amp; Border Footprint Overview</h2>
+  <figure class="map-frame">
+    <img src="../assets/img/datasets--overview--benelux-belgium-luxembourg-h3-coverage.png" alt="Overview map comparing Benelux corridor, Belgium National, and Luxembourg Greater Region H3 coverage footprints on OSM Positron (OGC:CRS84)" width="1600" height="900" decoding="async">
+    <figcaption class="map-caption">Commercial dataset footprints across BE, LU, FR, NL, and DE · OGC:CRS84</figcaption>
+  </figure>
+</section>
+
 
 <section>
   <div class="grid">
     
     <article class="card">
       <div>
+        
+        <a href="../datasets/benelux-fr-de/index.html">
+          <img class="card-thumb" src="../assets/img/dataset--benelux-fr-de--multimodal-mobility-h3-coverage-map.png" alt="Benelux and border regions multimodal mobility H3 coverage map across BE, LU, FR, NL, and DE on OSM Positron (OGC:CRS84)" width="1600" height="900" loading="lazy" decoding="async">
+        </a>
+        
         <div class="badge">5-Country Corridor · PRO_FULL</div>
         <h3><a href="../datasets/benelux-fr-de/index.html">Benelux &amp; Border Regions</a></h3>
         <p>Full 5-country footprint spanning Belgium, Luxembourg, northern France, southern Netherlands, and western Germany (BBOX 1.80E-6.95E, 49.30N-51.80N).</p>
@@ -70,6 +89,11 @@
     
     <article class="card">
       <div>
+        
+        <a href="../datasets/belgium-national/index.html">
+          <img class="card-thumb" src="../assets/img/dataset--belgium-national--multimodal-mobility-h3-coverage-map.png" alt="Belgium National multimodal mobility H3 coverage map across Brussels-Capital, Flanders, and Wallonia on OSM Positron (OGC:CRS84)" width="1600" height="900" loading="lazy" decoding="async">
+        </a>
+        
         <div class="badge">Full National · PRO_FULL</div>
         <h3><a href="../datasets/belgium-national/index.html">Belgium National</a></h3>
         <p>Complete national coverage across Brussels-Capital, Flanders, and Wallonia harmonized across French, Dutch, and German language zones.</p>
@@ -85,6 +109,11 @@
     
     <article class="card">
       <div>
+        
+        <a href="../datasets/luxembourg-greater-region/index.html">
+          <img class="card-thumb" src="../assets/img/dataset--luxembourg-greater-region--crossborder-h3-coverage-map.png" alt="Luxembourg and Greater Region cross-border commuter basin H3 coverage map on OSM Positron (OGC:CRS84)" width="1600" height="900" loading="lazy" decoding="async">
+        </a>
+        
         <div class="badge">Cross-Border Basin · PRO_FULL</div>
         <h3><a href="../datasets/luxembourg-greater-region/index.html">Luxembourg &amp; Greater Region</a></h3>
         <p>Seamless cross-border commuter basin covering Luxembourg, Arlon (BE), Thionville, Longwy, Trier, and West Saarland.</p>
@@ -103,11 +132,11 @@
 
     </main>
     <footer class="site-footer">
-  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.01 · OGC:CRS84 · 0 PII</div>
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
   <div>
     <a href="../legal/attribution/index.html">Attribution</a> ·
-    <a href="../legal/eula/index.html">EULA</a> ·
-    <a href="../legal/privacy/index.html">Privacy</a> ·
+    <a href="../legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="../legal/privacy/index.html">Privacy (0 PII)</a> ·
     <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
     <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
   </div>
@@ -115,5 +144,6 @@
 
   </div>
   <script src="../assets/js/site.js" defer></script>
+  
 </body>
 </html>

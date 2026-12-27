@@ -17,20 +17,24 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="wrap">
-    <header class="site-header">
-  <a class="brand-link" href="../../index.html">
-    <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="isfyou — iSolutions For You! SRL" width="180" height="50">
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="../../index.html">Home</a>
-    <a href="../../datasets/index.html">Datasets</a>
-    <a href="../../samples/index.html">Free Samples</a>
-    <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
-    <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
-  </nav>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="../../index.html">
+      <img class="brand-logo" src="../../assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../coverage/index.html">Coverage</a>
+      <a href="../../datasets/index.html">Datasets</a>
+      <a href="../../samples/index.html">Free Samples</a>
+      <a href="../../methodology/index.html">Methodology</a>
+      <a href="../../legal/index.html" class="is-active" aria-current="page">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
 </header>
 
+  <div class="wrap">
     
     <nav class="breadcrumb" aria-label="Breadcrumb">
       
@@ -48,7 +52,7 @@
     <main id="main-content">
       
 <div class="page-hero">
-  <div class="badge">Legal Document · Release v1.03.01</div>
+  <div class="badge">Legal Document · Release v1.03.02</div>
   <h1>Privacy &amp; GDPR Compliance Statement</h1>
   <p class="lead">0 PII confirmation: strictly derived from public infrastructure, mapping, and transit schedules with zero mobile tracking and no DPA required.</p>
   <div class="cta-row">
@@ -57,33 +61,23 @@
 </div>
 
 <section>
-  <div class="legal-doc">
-    <pre># Privacy &amp; GDPR Compliance Statement — Release v1.03.01
-
-## 1. 0 PII (no mobile tracking, GDPR-safe)
-This dataset (`v1.03.01`) contains **0 PII**, zero mobile device IDs (MAIDs),
-zero SDK/bidstream traces, and zero behavioral tracking across all 10
-territories (5 countries).
-
-## 2. Public Open Infrastructure Sources Only
-Deterministic spatial aggregations on H3 Res 12 (~10 m street cells) and H3 Res 9 (~175 m
-blocks) built exclusively from Overture Maps (`CDLA-2.0`), OpenStreetMap (`ODbL-1.0`), and
-13 GTFS (official transit schedules).
-
-## 3. GDPR Applicability (Regulation EU 2016/679)
-No natural person is identifiable directly or indirectly (outside Art. 4(1) GDPR). No DPA or
-consent management proof is required for enterprise warehouse ingestion.
-</pre>
-  </div>
+  <article class="legal-doc">
+    <h2>1. 0 PII (no mobile tracking, GDPR-safe)</h2>
+<p>This dataset (<code>v1.03.02</code>) contains <strong>0 PII</strong>, zero mobile device IDs (MAIDs), zero SDK/bidstream traces, and zero behavioral tracking across all 10 territories (5 countries).</p>
+<h2>2. Public Open Infrastructure Sources Only</h2>
+<p>Deterministic spatial aggregations on H3 Res 12 (~10 m street cells) and H3 Res 9 (~175 m blocks) built exclusively from Overture Maps (<code>CDLA-2.0</code>), OpenStreetMap (<code>ODbL-1.0</code>), and 13 GTFS (official transit schedules).</p>
+<h2>3. GDPR Applicability (Regulation EU 2016/679)</h2>
+<p>No natural person is identifiable directly or indirectly (outside Art. 4(1) GDPR). No DPA or consent management proof is required for enterprise warehouse ingestion.</p>
+  </article>
 </section>
 
     </main>
     <footer class="site-footer">
-  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.01 · OGC:CRS84 · 0 PII</div>
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
   <div>
     <a href="../../legal/attribution/index.html">Attribution</a> ·
-    <a href="../../legal/eula/index.html">EULA</a> ·
-    <a href="../../legal/privacy/index.html">Privacy</a> ·
+    <a href="../../legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="../../legal/privacy/index.html">Privacy (0 PII)</a> ·
     <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
     <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
   </div>
@@ -91,5 +85,6 @@ consent management proof is required for enterprise warehouse ingestion.
 
   </div>
   <script src="../../assets/js/site.js" defer></script>
+  
 </body>
 </html>

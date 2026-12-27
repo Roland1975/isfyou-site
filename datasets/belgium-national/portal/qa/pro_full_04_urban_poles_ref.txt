@@ -8,7 +8,7 @@
 | Relative Path               | data/public/be_national/PRO_FULL/pro_full_04_urban_poles_ref.parquet |
 | Route / SKU / Category      | dr_be_public | PRO_FULL | public                                     |
 | Territory                   | be_national                                                          |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                |
 | Size                        | 215,316 bytes (0.205 MB)                                             |
 | Rows / Columns / Row Groups | 8,620 | 16 | 1                                                       |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                               |

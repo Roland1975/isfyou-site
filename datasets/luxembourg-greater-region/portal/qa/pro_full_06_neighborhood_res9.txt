@@ -8,7 +8,7 @@
 | Relative Path               | data/public/lu_crossborder_basin/PRO_FULL/pro_full_06_neighborhood_res9.geoparquet |
 | Route / SKU / Category      | dr_lu_cb_public | PRO_FULL | public                                                |
 | Territory                   | lu_crossborder_basin                                                               |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                              |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                              |
 | Size                        | 7,104,813 bytes (6.776 MB)                                                         |
 | Rows / Columns / Row Groups | 57,370 | 32 | 1                                                                    |
 | Compression / GeoParquet    | ZSTD | GeoParquet 1.1                                                              |

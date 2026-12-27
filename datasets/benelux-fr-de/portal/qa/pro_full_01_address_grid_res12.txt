@@ -8,7 +8,7 @@
 | Relative Path               | data/public/benelux_fr_de_corridor/PRO_FULL/pro_full_01_address_grid_res12.parquet |
 | Route / SKU / Category      | dr_corridor_public | PRO_FULL | public                                             |
 | Territory                   | benelux_fr_de_corridor                                                             |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                              |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                              |
 | Size                        | 167,325,898 bytes (159.574 MB)                                                     |
 | Rows / Columns / Row Groups | 14,968,592 | 21 | 150                                                              |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                             |
@@ -58,25 +58,25 @@
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 | Column                | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
-| h3_res12              | 630948771373818367 | 630948771373819903 | 630948771373820415 | 630948771373826559 | 630948771373827583 |
-| h3_res12_hex          | 8c194908d34a1ff    | 8c194908d34a7ff    | 8c194908d34a9ff    | 8c194908d34c1ff    | 8c194908d34c5ff    |
-| h3_res9               | 617437972491927551 | 617437972491927551 | 617437972491927551 | 617437972491927551 | 617437972491927551 |
-| h3_res8               | 612934372865081343 | 612934372865081343 | 612934372865081343 | 612934372865081343 | 612934372865081343 |
-| lat                   | 50.06              | 50.06              | 50.06              | 50.06              | 50.06              |
-| lon                   | 2.428              | 2.428              | 2.428              | 2.429              | 2.429              |
+| h3_res12              | 630948812115461119 | 630948812115462655 | 630948812115463679 | 630948812115465727 | 630948812115466239 |
+| h3_res12_hex          | 8c1949a0998c3ff    | 8c1949a0998c9ff    | 8c1949a0998cdff    | 8c1949a0998d5ff    | 8c1949a0998d7ff    |
+| h3_res9               | 617438013233561599 | 617438013233561599 | 617438013233561599 | 617438013233561599 | 617438013233561599 |
+| h3_res8               | 612934413606453247 | 612934413606453247 | 612934413606453247 | 612934413606453247 | 612934413606453247 |
+| lat                   | 49.95              | 49.95              | 49.95              | 49.95              | 49.95              |
+| lon                   | 3.19               | 3.19               | 3.19               | 3.19               | 3.191              |
 | country_iso2          | FR                 | FR                 | FR                 | FR                 | FR                 |
 | language_zone         | FR                 | FR                 | FR                 | FR                 | FR                 |
 | region_scope          | FR-HDF             | FR-HDF             | FR-HDF             | FR-HDF             | FR-HDF             |
 | region_name           | Hauts-de-France    | Hauts-de-France    | Hauts-de-France    | Hauts-de-France    | Hauts-de-France    |
-| admin_province_name   | Somme              | Somme              | Somme              | Somme              | Somme              |
-| municipality_name     | Puchevillers       | Puchevillers       | Puchevillers       | Puchevillers       | Puchevillers       |
+| admin_province_name   | Aisne              | Aisne              | Aisne              | Aisne              | Aisne              |
+| municipality_name     | Villeret           | Villeret           | Villeret           | Villeret           | Villeret           |
 | district_name         | NULL               | NULL               | NULL               | NULL               | NULL               |
-| postcode              | 80560              | 80560              | 80560              | 80560              | 80560              |
-| street_name           | Rue de Raincheval  | Rue de Raincheval  | Rue de Raincheval  | Rue de Raincheval  | Rue de Raincheval  |
+| postcode              | 02420              | 02420              | 02420              | 02420              | 02420              |
+| street_name           | Rue Neuve          | Rue d'en Bas       | Rue Neuve          | Rue Neuve          | Rue Neuve          |
 | is_xborder_local      | false              | false              | false              | false              | false              |
 | is_xborder_rail_hub   | false              | false              | false              | false              | false              |
-| data_confidence_score | 0.2833             | 0.2833             | 0.2833             | 0.2833             | 0.2833             |
-| conf_3d_morpho        | 0.35               | 0.35               | 0.35               | 0.35               | 0.35               |
-| conf_road_attrs       | 0.5                | 0.5                | 0.5                | 0.5                | 0.5                |
+| data_confidence_score | 0.23               | 0.23               | 0.23               | 0.23               | 0.23               |
+| conf_3d_morpho        | 0.3804             | 0.3804             | 0.3804             | 0.3804             | 0.3804             |
+| conf_road_attrs       | 0.2143             | 0.2143             | 0.2143             | 0.2143             | 0.2143             |
 | qa_status_code        | OK                 | OK                 | OK                 | OK                 | OK                 |
 +-----------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

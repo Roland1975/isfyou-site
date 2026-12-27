@@ -17,42 +17,54 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="wrap">
-    <header class="site-header">
-  <a class="brand-link" href="index.html">
-    <img class="brand-logo" src="assets/img/logo.jpeg" alt="isfyou — iSolutions For You! SRL" width="180" height="50">
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="index.html" class="is-active" aria-current="page">Home</a>
-    <a href="datasets/index.html">Datasets</a>
-    <a href="samples/index.html">Free Samples</a>
-    <a href="legal/index.html">Legal &amp; Privacy</a>
-    <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
-  </nav>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="index.html">
+      <img class="brand-logo" src="assets/img/logo.jpeg" alt="iSolutions For You! — Geospatial Data &amp; H3 Spatial Intelligence" width="180" height="50">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" class="is-active" aria-current="page">Home</a>
+      <a href="coverage/index.html">Coverage</a>
+      <a href="datasets/index.html">Datasets</a>
+      <a href="samples/index.html">Free Samples</a>
+      <a href="methodology/index.html">Methodology</a>
+      <a href="legal/index.html">Legal &amp; Privacy</a>
+      <a href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Contact</a>
+    </nav>
+  </div>
 </header>
 
+  <div class="wrap">
     
     <main id="main-content">
       
-<div class="hero">
-  <div class="badge">B2B Geospatial Data &amp; Consulting · Brussels, Belgium</div>
-  <h1>Street-level multimodal mobility &amp; urban morphology on H3</h1>
-  <p class="lead">Real-network travel times, not straight-line distance. Precomputed for every ~10 m cell across 4 modes — walk, bike, official GTFS public transit, and car — ready to join with buildings, livability, and retail gravity across Benelux and border regions.</p>
-  <div class="cta-row">
-    <a class="btn btn-primary" href="datasets/index.html">Explore Commercial Datasets</a>
-    <a class="btn btn-secondary" href="samples/index.html">Browse Free Samples</a>
-    <a class="btn btn-secondary" href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Request Info</a>
+<div class="hero hero-grid">
+  <div class="hero-copy">
+    <div class="badge">B2B Geospatial Data &amp; Consulting · Brussels, Belgium</div>
+    <h1>Street-level multimodal mobility &amp; urban morphology on H3</h1>
+    <p class="lead">Real-network travel times, not straight-line distance. Precomputed for every ~10 m cell across 4 modes — walk, bike, official GTFS public transit, and car — ready to join with buildings, livability, and retail gravity across Benelux and border regions.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="datasets/index.html">Explore Commercial Datasets</a>
+      <a class="btn btn-secondary" href="samples/index.html">Browse Free Samples</a>
+      <a class="btn btn-secondary" href="mailto:roland@isfyou.com?subject=Benelux%20H3%20Data%20Inquiry">Request Info</a>
+    </div>
   </div>
+  
+  <figure class="map-frame hero-map">
+    <img src="assets/img/datasets--overview--benelux-belgium-luxembourg-h3-coverage.png" alt="Benelux, Belgium, and Luxembourg H3 multimodal mobility coverage map on OSM Positron basemap (OGC:CRS84)" width="1600" height="900" decoding="async">
+    <figcaption class="map-caption">Benelux &amp; Border Regions commercial footprint (BE / LU / FR / NL / DE) · OGC:CRS84</figcaption>
+  </figure>
+  
 </div>
 
 <div class="kpis">
   <div class="kpi">
     <strong>14.97M</strong>
-    <span>H3 Res 12 street cells (~10&nbsp;m)</span>
+    <span>H3 Res 12 street cells (~10 m)</span>
   </div>
   <div class="kpi">
     <strong>476.2k</strong>
-    <span>H3 Res 9 blocks (~175&nbsp;m)</span>
+    <span>H3 Res 9 blocks (~175 m)</span>
   </div>
   <div class="kpi">
     <strong>13 GTFS</strong>
@@ -154,28 +166,32 @@
 <section id="compliance">
   <h2>Built for Analytics, ML &amp; GIS</h2>
   <div class="grid">
+    
     <article class="card">
       <h3>Standard Open Formats</h3>
-      <p>Delivered in Parquet (H3 Res 12 tabular) and GeoParquet 1.1, GeoPackage, and CSV.gz (H3 Res 9 polygons) using strict <code>OGC:CRS84</code> and <code>INT32/INT64</code> types.</p>
+      <p>Delivered in Parquet (H3 Res 12 tabular) and GeoParquet 1.1, GeoPackage, and CSV.gz (H3 Res 9 polygons) using strict OGC:CRS84 and INT32/INT64 types.</p>
     </article>
+    
     <article class="card">
       <h3>Privacy-Native (0 PII)</h3>
       <p>Derived exclusively from public infrastructure sources: Overture Maps (CDLA-2.0), OpenStreetMap (ODbL-1.0), and official GTFS feeds. Zero mobile device tracking.</p>
     </article>
+    
     <article class="card">
       <h3>Tailored Vertical Cuts</h3>
       <p>Private vertical cuts available on request for PropTech/AVM, Retail, Mobility/GTFS, Insurance/ESG, Logistics, and Cross-Border analysis.</p>
     </article>
+    
   </div>
 </section>
 
     </main>
     <footer class="site-footer">
-  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.01 · OGC:CRS84 · 0 PII</div>
+  <div>&copy; 2026 iSolutions For You! SRL — Uccle, Brussels, Belgium · Release v1.03.02 · OGC:CRS84 · 0 PII · GDPR-safe</div>
   <div>
     <a href="legal/attribution/index.html">Attribution</a> ·
-    <a href="legal/eula/index.html">EULA</a> ·
-    <a href="legal/privacy/index.html">Privacy</a> ·
+    <a href="legal/eula/index.html">Direct B2B EULA</a> ·
+    <a href="legal/privacy/index.html">Privacy (0 PII)</a> ·
     <a href="mailto:roland@isfyou.com">roland@isfyou.com</a> ·
     <a href="https://www.linkedin.com/in/roland-civet/" target="_blank" rel="noopener noreferrer" data-external="true">LinkedIn</a>
   </div>
@@ -183,5 +199,6 @@
 
   </div>
   <script src="assets/js/site.js" defer></script>
+  
 </body>
 </html>

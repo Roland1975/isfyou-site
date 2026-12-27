@@ -8,7 +8,7 @@
 | Relative Path               | data/public/benelux_fr_de_corridor/PRO_FULL/pro_full_05_transit_travel_times_res12_part02.parquet |
 | Route / SKU / Category      | dr_corridor_public | PRO_FULL | public                                                            |
 | Territory                   | benelux_fr_de_corridor                                                                            |
-| Catalog / Release Mode      | v1.03.01 | COMMERCIAL                                                                             |
+| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                             |
 | Size                        | 151,099,068 bytes (144.099 MB)                                                                    |
 | Rows / Columns / Row Groups | 2,500,000 | 61 | 25                                                                               |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                            |
@@ -98,65 +98,65 @@
 +--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 | Column                               | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
 +--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
-| h3_res12                             | 630949066543736831 | 630949066543737855 | 630949066543741439 | 630949066543741951 | 630949066543752191 |
+| h3_res12                             | 630949089308129791 | 630949089308130303 | 630949089308152831 | 630949089308153855 | 630949089308154879 |
 | country_iso2                         | BE                 | BE                 | BE                 | BE                 | BE                 |
-| municipality_name                    | Middelkerke        | Middelkerke        | Middelkerke        | Middelkerke        | Middelkerke        |
-| street_name                          | Eglantierlaan      | Eglantierlaan      | Normandlaan        | Normandlaan        | Normandlaan        |
+| municipality_name                    | Dentergem          | Dentergem          | Dentergem          | Dentergem          | Dentergem          |
+| street_name                          | Wymarstraat        | Wymarstraat        | Brugstraat         | Brugstraat         | Brugstraat         |
 | local_transit_stop_cnt               | 0                  | 0                  | 0                  | 0                  | 0                  |
 | local_transit_route_cnt              | 0                  | 0                  | 0                  | 0                  | 0                  |
 | has_local_tram_route                 | false              | false              | false              | false              | false              |
 | has_local_bus_route                  | false              | false              | false              | false              | false              |
-| cat_public_transit_10m_ped_cnt       | 8                  | 8                  | 8                  | 11                 | 12                 |
-| cat_public_transit_30m_tc_cnt        | 53                 | 53                 | 55                 | 55                 | 52                 |
+| cat_public_transit_10m_ped_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_30m_tc_cnt        | 12                 | 12                 | 12                 | 12                 | 12                 |
 | gtfs_metro_stops_10m_ped_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
 | gtfs_tram_stops_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
 | gtfs_rail_stops_15m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
-| gtfs_rail_stops_30m_auto_cnt         | 47                 | 47                 | 47                 | 47                 | 47                 |
-| gtfs_bus_stops_10m_ped_cnt           | 8                  | 8                  | 8                  | 11                 | 12                 |
-| gtfs_distinct_operators_10m_walk_cnt | 1                  | 1                  | 1                  | 1                  | 1                  |
-| gtfs_distinct_countries_tc_cnt       | 1                  | 1                  | 1                  | 1                  | 1                  |
-| tt1_bus_stop_walk_s                  | 176                | 172                | 174                | 188                | 132                |
+| gtfs_rail_stops_30m_auto_cnt         | 143                | 143                | 143                | 143                | 143                |
+| gtfs_bus_stops_10m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_distinct_operators_10m_walk_cnt | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_distinct_countries_tc_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| tt1_bus_stop_walk_s                  | 1442               | 1451               | 1384               | 1396               | 1391               |
 | tt1_tram_stop_walk_s                 | NULL               | NULL               | NULL               | NULL               | NULL               |
 | tt1_metro_stop_walk_s                | NULL               | NULL               | NULL               | NULL               | NULL               |
-| tt1_rail_station_walk_s              | 6741               | 6738               | 6683               | 6697               | 6704               |
-| tt1_rail_station_bike_s              | 2051               | 2050               | 2049               | 2053               | 2035               |
-| tt1_rail_station_transit_s           | 2337               | 2332               | 2318               | 2335               | 2282               |
-| tt1_rail_station_auto_s              | 681                | 680                | 679                | 681                | 671                |
-| tt2_rail_station_auto_s              | 749                | 748                | 747                | 749                | 743                |
+| tt1_rail_station_walk_s              | 4290               | 4299               | 4232               | 4244               | 4239               |
+| tt1_rail_station_bike_s              | 1264               | 1267               | 1262               | 1266               | 1264               |
+| tt1_rail_station_transit_s           | 2886               | 2897               | 2811               | 2826               | 2820               |
+| tt1_rail_station_auto_s              | 490                | 491                | 489                | 491                | 490                |
+| tt2_rail_station_auto_s              | 490                | 491                | 489                | 491                | 490                |
 | tt1_park_and_ride_auto_s             | NULL               | NULL               | NULL               | NULL               | NULL               |
-| tt1_ev_charging_walk_s               | 1437               | 1433               | 1379               | 1393               | 1435               |
-| tt1_ev_charging_auto_s               | 172                | 171                | 161                | 163                | 174                |
-| tt1_gas_station_auto_s               | 145                | 144                | 139                | 141                | 127                |
-| tt1_motorway_onramp_auto_s           | 429                | 428                | 422                | 424                | 427                |
-| tt1_primary_road_auto_s              | 23                 | 22                 | 21                 | 23                 | 3                  |
-| tt1_secondary_road_auto_s            | 60                 | 60                 | 50                 | 51                 | 62                 |
-| quiet_tram_access_ratio              | 0.54               | 0.54               | 0.67               | 0.73               | 0.49               |
-| disp_ratio_rail_station_auto         | 1.1                | 1.1                | 1.1                | 1.1                | 1.11               |
-| modal_tc_vs_auto_rail_station        | 3.43               | 3.43               | 3.41               | 3.43               | 3.4                |
-| regional_tc_vs_car_ratio             | 5.16               | 5.16               | 5.16               | 5.16               | 5.16               |
-| tt1_park_walk_s                      | 303                | 299                | 246                | 259                | 263                |
-| tt2_park_walk_s                      | 690                | 686                | 631                | 645                | 656                |
-| delta_tt3_tt1_park_walk_s            | 966                | 966                | 965                | 966                | 1004               |
-| tt1_park_transit_s                   | 303                | 299                | 246                | 259                | 263                |
-| tt1_supermarket_walk_s               | 305                | 301                | 284                | 298                | 265                |
-| tt2_supermarket_walk_s               | 345                | 341                | 303                | 316                | 305                |
-| tt1_supermarket_auto_s               | 48                 | 47                 | 43                 | 45                 | 35                 |
-| tt1_pharmacy_walk_s                  | 269                | 265                | 266                | 280                | 229                |
-| tt2_pharmacy_walk_s                  | 281                | 277                | 279                | 293                | 242                |
-| delta_tt3_tt1_pharmacy_walk_s        | 2213               | 2213               | 2214               | 2214               | 2214               |
-| tt1_edu_creche_walk_s                | 4206               | 4202               | 4204               | 4218               | 4167               |
-| tt1_edu_primary_walk_s               | 438                | 434                | 376                | 390                | 398                |
-| tt2_edu_primary_walk_s               | 3265               | 3261               | 3263               | 3277               | 3226               |
-| tt1_edu_secondary_transit_s          | 438                | 434                | 380                | 393                | 398                |
-| tt1_edu_general_walk_s               | 438                | 434                | 376                | 390                | 398                |
-| tt1_edu_higher_transit_s             | 2086               | 2081               | 2067               | 2085               | 2029               |
-| tt1_town_hall_transit_s              | 2187               | 2182               | 2168               | 2185               | 2139               |
-| tt1_town_hall_auto_s                 | 612                | 611                | 610                | 612                | 602                |
-| tt1_hospital_transit_s               | 1444               | 1440               | 1444               | 1458               | 1384               |
-| tt1_hospital_auto_s                  | 311                | 310                | 308                | 310                | 300                |
-| tt2_hospital_auto_s                  | 365                | 364                | 359                | 361                | 348                |
-| disp_ratio_hospital_auto             | 1.17               | 1.17               | 1.17               | 1.16               | 1.16               |
-| disp_ratio_supermarket_walk          | 1.13               | 1.13               | 1.07               | 1.06               | 1.15               |
-| disp_ratio_edu_primary_walk          | 7.45               | 7.51               | 8.68               | 8.4                | 8.11               |
-| modal_tc_vs_auto_hospital            | 4.64               | 4.65               | 4.69               | 4.7                | 4.61               |
+| tt1_ev_charging_walk_s               | 1393               | 1402               | 1335               | 1348               | 1342               |
+| tt1_ev_charging_auto_s               | 169                | 170                | 157                | 158                | 158                |
+| tt1_gas_station_auto_s               | 194                | 196                | 183                | 185                | 184                |
+| tt1_motorway_onramp_auto_s           | 468                | 469                | 466                | 468                | 467                |
+| tt1_primary_road_auto_s              | 149                | 150                | 148                | 150                | 149                |
+| tt1_secondary_road_auto_s            | 161                | 162                | 159                | 161                | 160                |
+| quiet_tram_access_ratio              | 5                  | 5                  | 5                  | 5                  | 5                  |
+| disp_ratio_rail_station_auto         | 1                  | 1                  | 1                  | 1                  | 1                  |
+| modal_tc_vs_auto_rail_station        | 5.89               | 5.9                | 5.75               | 5.76               | 5.76               |
+| regional_tc_vs_car_ratio             | 7.08               | 7.08               | 7.08               | 7.08               | 7.08               |
+| tt1_park_walk_s                      | 2510               | 2519               | 2452               | 2465               | 2460               |
+| tt2_park_walk_s                      | 2651               | 2660               | 2499               | 2512               | 2506               |
+| delta_tt3_tt1_park_walk_s            | 158                | 157                | 142                | 142                | 141                |
+| tt1_park_transit_s                   | 2363               | 2372               | 2288               | 2302               | 2297               |
+| tt1_supermarket_walk_s               | 1509               | 1518               | 1451               | 1464               | 1458               |
+| tt2_supermarket_walk_s               | 1518               | 1527               | 1460               | 1472               | 1467               |
+| tt1_supermarket_auto_s               | 193                | 194                | 183                | 185                | 184                |
+| tt1_pharmacy_walk_s                  | 1417               | 1426               | 1359               | 1372               | 1366               |
+| tt2_pharmacy_walk_s                  | 1449               | 1458               | 1390               | 1403               | 1398               |
+| delta_tt3_tt1_pharmacy_walk_s        | 5656               | 5655               | 5545               | 5545               | 5545               |
+| tt1_edu_creche_walk_s                | 3537               | 3546               | 3479               | 3492               | 3487               |
+| tt1_edu_primary_walk_s               | 372                | 380                | 314                | 327                | 321                |
+| tt2_edu_primary_walk_s               | 1484               | 1493               | 1426               | 1439               | 1434               |
+| tt1_edu_secondary_transit_s          | 2852               | 2861               | 2744               | 2759               | 2754               |
+| tt1_edu_general_walk_s               | 291                | 299                | 233                | 246                | 240                |
+| tt1_edu_higher_transit_s             | 2810               | 2819               | 2735               | 2749               | 2744               |
+| tt1_town_hall_transit_s              | 2979               | 2991               | 2904               | 2920               | 2913               |
+| tt1_town_hall_auto_s                 | 456                | 457                | 455                | 457                | 456                |
+| tt1_hospital_transit_s               | 2804               | 2813               | 2730               | 2743               | 2738               |
+| tt1_hospital_auto_s                  | 392                | 393                | 389                | 391                | 390                |
+| tt2_hospital_auto_s                  | 392                | 393                | 389                | 391                | 390                |
+| disp_ratio_hospital_auto             | 1                  | 1                  | 1                  | 1                  | 1                  |
+| disp_ratio_supermarket_walk          | 1.01               | 1.01               | 1.01               | 1.01               | 1.01               |
+| disp_ratio_edu_primary_walk          | 3.99               | 3.93               | 4.54               | 4.4                | 4.47               |
+| modal_tc_vs_auto_hospital            | 7.15               | 7.16               | 7.02               | 7.02               | 7.02               |
 +--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
