@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_01_address_grid_res12.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                     |
 | Territory                   | sample_brussels_uccle                                                                   |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                   |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                   |
 | Size                        | 213,485 bytes (0.204 MB)                                                                |
 | Rows / Columns / Row Groups | 18,908 | 21 | 1                                                                         |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                  |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                       |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS                                 |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS                                 |
 +-----------------------------+-----------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY

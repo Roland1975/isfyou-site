@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_04_urban_poles_res12.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                    |
 | Territory                   | sample_brussels_uccle                                                                  |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                  |
-| Size                        | 615,815 bytes (0.587 MB)                                                               |
-| Rows / Columns / Row Groups | 18,908 | 38 | 1                                                                        |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                  |
+| Size                        | 1,004,407 bytes (0.958 MB)                                                             |
+| Rows / Columns / Row Groups | 18,908 | 93 | 1                                                                        |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                 |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                      |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                       |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                       |
 +-----------------------------+----------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY
@@ -47,11 +47,66 @@
 | modal_tc_vs_auto_n3_ratio       | FLOAT  | 0     | 0.0%  | 607      | 0.1                  | 3.01               | 7.81               |
 | modal_bike_vs_auto_n3_ratio     | FLOAT  | 0     | 0.0%  | 205      | 0.1                  | 1.74               | 3.02               |
 | has_cat_urban_core_30m_tc       | BOOL   | 0     | 0.0%  | 2        | false                | N/A                | true               |
+| cat_urban_core_4m_bike_cnt      | INT32  | 0     | 0.0%  | 138      | 0                    | 9                  | 139                |
+| cat_urban_core_5m_bike_cnt      | INT32  | 0     | 0.0%  | 198      | 0                    | 14                 | 221                |
+| cat_urban_core_10m_bike_cnt     | INT32  | 0     | 0.0%  | 607      | 0                    | 63                 | 618                |
+| cat_urban_core_15m_bike_cnt     | INT32  | 0     | 0.0%  | 774      | 6                    | 192                | 783                |
+| cat_urban_core_30m_bike_cnt     | INT32  | 0     | 0.0%  | 794      | 216                  | 888                | 1040               |
+| cat_urban_core_15m_tc_cnt       | INT32  | 0     | 0.0%  | 370      | 0                    | 17                 | 575                |
 | cat_urban_core_30m_tc_cnt       | INT32  | 0     | 0.0%  | 920      | 0                    | 179                | 974                |
+| cat_urban_core_45m_tc_cnt       | INT32  | 0     | 0.0%  | 1025     | 6                    | 845                | 1061               |
+| cat_urban_core_5m_auto_cnt      | INT32  | 0     | 0.0%  | 630      | 0                    | 51                 | 714                |
+| cat_urban_core_10m_auto_cnt     | INT32  | 0     | 0.0%  | 914      | 43                   | 449.5              | 974                |
 | cat_urban_core_15m_auto_cnt     | INT32  | 0     | 0.0%  | 790      | 291                  | 1053               | 1201               |
+| cat_urban_core_30m_auto_cnt     | INT32  | 0     | 0.0%  | 15       | 1661                 | 1900               | 2097               |
+| pole_n1_retail_4m_ped_cnt       | INT32  | 0     | 0.0%  | 8        | 0                    | 0                  | 20                 |
+| pole_n1_retail_5m_ped_cnt       | INT32  | 0     | 0.0%  | 8        | 0                    | 0                  | 20                 |
 | pole_n1_retail_10m_ped_cnt      | INT32  | 0     | 0.0%  | 21       | 0                    | 0                  | 56                 |
+| pole_n1_retail_15m_ped_cnt      | INT32  | 0     | 0.0%  | 34       | 0                    | 16                 | 90                 |
+| pole_n1_retail_5m_bike_cnt      | INT32  | 0     | 0.0%  | 36       | 0                    | 16                 | 91                 |
+| pole_n1_retail_10m_bike_cnt     | INT32  | 0     | 0.0%  | 89       | 0                    | 52                 | 254                |
+| pole_n1_transit_4m_ped_cnt      | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 12                 |
+| pole_n1_transit_5m_ped_cnt      | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 12                 |
+| pole_n1_transit_10m_ped_cnt     | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 12                 |
+| pole_n1_transit_15m_ped_cnt     | INT32  | 0     | 0.0%  | 4        | 0                    | 0                  | 12                 |
+| pole_n1_transit_5m_bike_cnt     | INT32  | 0     | 0.0%  | 5        | 0                    | 0                  | 12                 |
+| pole_n1_transit_10m_bike_cnt    | INT32  | 0     | 0.0%  | 15       | 0                    | 12                 | 35                 |
+| pole_n2_health_4m_ped_cnt       | INT32  | 0     | 0.0%  | 21       | 0                    | 0                  | 118                |
+| pole_n2_health_5m_ped_cnt       | INT32  | 0     | 0.0%  | 25       | 0                    | 0                  | 212                |
+| pole_n2_health_10m_ped_cnt      | INT32  | 0     | 0.0%  | 65       | 0                    | 50                 | 267                |
+| pole_n2_health_15m_ped_cnt      | INT32  | 0     | 0.0%  | 149      | 0                    | 110                | 488                |
+| pole_n2_health_5m_bike_cnt      | INT32  | 0     | 0.0%  | 176      | 0                    | 126                | 517                |
+| pole_n2_health_10m_bike_cnt     | INT32  | 0     | 0.0%  | 438      | 0                    | 529                | 1063               |
+| pole_n2_health_15m_tc_cnt       | INT32  | 0     | 0.0%  | 260      | 0                    | 153                | 611                |
+| pole_n2_health_5m_auto_cnt      | INT32  | 0     | 0.0%  | 526      | 0                    | 462                | 1278               |
+| pole_n2_health_10m_auto_cnt     | INT32  | 0     | 0.0%  | 995      | 263                  | 1492               | 2638               |
+| pole_n2_leisure_4m_ped_cnt      | INT32  | 0     | 0.0%  | 10       | 0                    | 0                  | 75                 |
+| pole_n2_leisure_5m_ped_cnt      | INT32  | 0     | 0.0%  | 12       | 0                    | 0                  | 85                 |
+| pole_n2_leisure_10m_ped_cnt     | INT32  | 0     | 0.0%  | 37       | 0                    | 0                  | 185                |
+| pole_n2_leisure_15m_ped_cnt     | INT32  | 0     | 0.0%  | 57       | 0                    | 0                  | 313                |
+| pole_n2_leisure_5m_bike_cnt     | INT32  | 0     | 0.0%  | 69       | 0                    | 0                  | 323                |
+| pole_n2_leisure_10m_bike_cnt    | INT32  | 0     | 0.0%  | 140      | 0                    | 65                 | 821                |
+| pole_n2_leisure_15m_tc_cnt      | INT32  | 0     | 0.0%  | 141      | 0                    | 21                 | 777                |
+| pole_n2_leisure_5m_auto_cnt     | INT32  | 0     | 0.0%  | 210      | 0                    | 65                 | 1020               |
+| pole_n2_leisure_10m_auto_cnt    | INT32  | 0     | 0.0%  | 530      | 38                   | 597                | 1426               |
+| pole_n2_commercial_4m_ped_cnt   | INT32  | 0     | 0.0%  | 23       | 0                    | 0                  | 801                |
+| pole_n2_commercial_5m_ped_cnt   | INT32  | 0     | 0.0%  | 25       | 0                    | 0                  | 801                |
+| pole_n2_commercial_10m_ped_cnt  | INT32  | 0     | 0.0%  | 66       | 0                    | 74                 | 1258               |
+| pole_n2_commercial_15m_ped_cnt  | INT32  | 0     | 0.0%  | 116      | 0                    | 169                | 1551               |
+| pole_n2_commercial_5m_bike_cnt  | INT32  | 0     | 0.0%  | 126      | 0                    | 169                | 1552               |
 | pole_n2_commercial_10m_bike_cnt | INT32  | 0     | 0.0%  | 378      | 0                    | 604                | 3543               |
+| pole_n2_commercial_15m_tc_cnt   | INT32  | 0     | 0.0%  | 222      | 0                    | 187                | 2968               |
+| pole_n2_commercial_5m_auto_cnt  | INT32  | 0     | 0.0%  | 499      | 0                    | 604                | 3993               |
+| pole_n2_commercial_10m_auto_cnt | INT32  | 0     | 0.0%  | 1214     | 373                  | 3177               | 6360               |
+| pole_n3_urban_core_10m_bike_cnt | INT32  | 0     | 0.0%  | 9        | 0                    | 848                | 4986               |
+| pole_n3_urban_core_20m_bike_cnt | INT32  | 0     | 0.0%  | 22       | 483                  | 1908               | 7651               |
+| pole_n3_urban_core_30m_bike_cnt | INT32  | 0     | 0.0%  | 100      | 1651                 | 7883               | 10076              |
+| pole_n3_urban_core_15m_tc_cnt   | INT32  | 0     | 0.0%  | 6        | 0                    | 0                  | 3671               |
 | pole_n3_urban_core_30m_tc_cnt   | INT32  | 0     | 0.0%  | 67       | 0                    | 1331               | 9625               |
+| pole_n3_urban_core_45m_tc_cnt   | INT32  | 0     | 0.0%  | 94       | 0                    | 7080               | 10717              |
+| pole_n3_urban_core_10m_auto_cnt | INT32  | 0     | 0.0%  | 104      | 1165                 | 3223               | 9555               |
+| pole_n3_urban_core_15m_auto_cnt | INT32  | 0     | 0.0%  | 1323     | 2947                 | 1.091e+04          | 14544              |
+| pole_n3_urban_core_30m_auto_cnt | INT32  | 0     | 0.0%  | 15       | 25840                | 2.934e+04          | 33622              |
 | score_n1_retail_raw             | FLOAT  | 0     | 0.0%  | 94       | 0                    | 0                  | 11.3               |
 | score_n1_retail_aff             | FLOAT  | 0     | 0.0%  | 433      | 0                    | 0                  | 13.25              |
 | score_n2_commercial_raw         | FLOAT  | 0     | 0.0%  | 551      | 0                    | 11.3               | 194.2              |
@@ -102,11 +157,66 @@
 | modal_tc_vs_auto_n3_ratio       | 2.29                     | 3                  | 2.99               | 3.02                  | 1.85               |
 | modal_bike_vs_auto_n3_ratio     | 1.58                     | 1.57               | 1.58               | 1.59                  | 1.52               |
 | has_cat_urban_core_30m_tc       | true                     | true               | true               | true                  | true               |
+| cat_urban_core_4m_bike_cnt      | 60                       | 114                | 111                | 112                   | 132                |
+| cat_urban_core_5m_bike_cnt      | 109                      | 180                | 171                | 169                   | 220                |
+| cat_urban_core_10m_bike_cnt     | 515                      | 516                | 513                | 513                   | 606                |
+| cat_urban_core_15m_bike_cnt     | 761                      | 760                | 762                | 763                   | 774                |
+| cat_urban_core_30m_bike_cnt     | 1028                     | 1024               | 1023               | 1023                  | 1036               |
+| cat_urban_core_15m_tc_cnt       | 292                      | 296                | 279                | 283                   | 444                |
 | cat_urban_core_30m_tc_cnt       | 881                      | 890                | 886                | 886                   | 964                |
+| cat_urban_core_45m_tc_cnt       | 1036                     | 1038               | 1037               | 1037                  | 1058               |
+| cat_urban_core_5m_auto_cnt      | 586                      | 581                | 572                | 572                   | 712                |
+| cat_urban_core_10m_auto_cnt     | 888                      | 879                | 873                | 874                   | 907                |
 | cat_urban_core_15m_auto_cnt     | 1104                     | 1093               | 1091               | 1091                  | 1109               |
+| cat_urban_core_30m_auto_cnt     | 2016                     | 2016               | 2016               | 2016                  | 2016               |
+| pole_n1_retail_4m_ped_cnt       | 0                        | 0                  | 0                  | 0                     | 11                 |
+| pole_n1_retail_5m_ped_cnt       | 0                        | 0                  | 15                 | 15                    | 11                 |
 | pole_n1_retail_10m_ped_cnt      | 26                       | 26                 | 26                 | 26                    | 26                 |
+| pole_n1_retail_15m_ped_cnt      | 46                       | 46                 | 70                 | 70                    | 46                 |
+| pole_n1_retail_5m_bike_cnt      | 46                       | 46                 | 70                 | 70                    | 66                 |
+| pole_n1_retail_10m_bike_cnt     | 182                      | 196                | 196                | 196                   | 200                |
+| pole_n1_transit_4m_ped_cnt      | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n1_transit_5m_ped_cnt      | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n1_transit_10m_ped_cnt     | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n1_transit_15m_ped_cnt     | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n1_transit_5m_bike_cnt     | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n1_transit_10m_bike_cnt    | 24                       | 24                 | 14                 | 14                    | 35                 |
+| pole_n2_health_4m_ped_cnt       | 0                        | 55                 | 55                 | 55                    | 0                  |
+| pole_n2_health_5m_ped_cnt       | 55                       | 55                 | 55                 | 55                    | 0                  |
+| pole_n2_health_10m_ped_cnt      | 55                       | 55                 | 55                 | 55                    | 55                 |
+| pole_n2_health_15m_ped_cnt      | 123                      | 123                | 123                | 123                   | 96                 |
+| pole_n2_health_5m_bike_cnt      | 123                      | 206                | 206                | 206                   | 96                 |
+| pole_n2_health_10m_bike_cnt     | 655                      | 710                | 654                | 654                   | 705                |
+| pole_n2_health_15m_tc_cnt       | 332                      | 332                | 294                | 294                   | 390                |
+| pole_n2_health_5m_auto_cnt      | 698                      | 661                | 661                | 661                   | 1223               |
+| pole_n2_health_10m_auto_cnt     | 2325                     | 2283               | 2216               | 2216                  | 2374               |
+| pole_n2_leisure_4m_ped_cnt      | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n2_leisure_5m_ped_cnt      | 0                        | 0                  | 0                  | 0                     | 0                  |
+| pole_n2_leisure_10m_ped_cnt     | 147                      | 147                | 116                | 116                   | 185                |
+| pole_n2_leisure_15m_ped_cnt     | 185                      | 185                | 230                | 230                   | 185                |
+| pole_n2_leisure_5m_bike_cnt     | 154                      | 230                | 279                | 279                   | 185                |
+| pole_n2_leisure_10m_bike_cnt    | 725                      | 725                | 725                | 725                   | 749                |
+| pole_n2_leisure_15m_tc_cnt      | 536                      | 538                | 474                | 474                   | 422                |
+| pole_n2_leisure_5m_auto_cnt     | 771                      | 771                | 771                | 771                   | 967                |
+| pole_n2_leisure_10m_auto_cnt    | 1326                     | 1294               | 1272               | 1272                  | 1333               |
+| pole_n2_commercial_4m_ped_cnt   | 0                        | 801                | 409                | 409                   | 392                |
+| pole_n2_commercial_5m_ped_cnt   | 0                        | 801                | 801                | 801                   | 392                |
+| pole_n2_commercial_10m_ped_cnt  | 801                      | 801                | 801                | 801                   | 801                |
+| pole_n2_commercial_15m_ped_cnt  | 801                      | 801                | 979                | 979                   | 995                |
+| pole_n2_commercial_5m_bike_cnt  | 801                      | 1101               | 1279               | 1279                  | 1152               |
 | pole_n2_commercial_10m_bike_cnt | 3223                     | 3223               | 3223               | 3223                  | 3291               |
+| pole_n2_commercial_15m_tc_cnt   | 2173                     | 2351               | 2226               | 2226                  | 1581               |
+| pole_n2_commercial_5m_auto_cnt  | 3303                     | 3189               | 3189               | 3189                  | 3928               |
+| pole_n2_commercial_10m_auto_cnt | 5544                     | 5422               | 5345               | 5345                  | 5671               |
+| pole_n3_urban_core_10m_bike_cnt | 3671                     | 3671               | 3671               | 3671                  | 3671               |
+| pole_n3_urban_core_20m_bike_cnt | 7074                     | 7074               | 7074               | 7074                  | 7074               |
+| pole_n3_urban_core_30m_bike_cnt | 10076                    | 9615               | 9615               | 9615                  | 9625               |
+| pole_n3_urban_core_15m_tc_cnt   | 3671                     | 3671               | 3671               | 3671                  | 0                  |
 | pole_n3_urban_core_30m_tc_cnt   | 8521                     | 8521               | 8521               | 8521                  | 9142               |
+| pole_n3_urban_core_45m_tc_cnt   | 9959                     | 9959               | 9959               | 9959                  | 10717              |
+| pole_n3_urban_core_10m_auto_cnt | 7651                     | 7651               | 7074               | 7074                  | 7944               |
+| pole_n3_urban_core_15m_auto_cnt | 11882                    | 11487              | 11487              | 11487                 | 11890              |
+| pole_n3_urban_core_30m_auto_cnt | 33519                    | 33519              | 33519              | 33519                 | 33519              |
 | score_n1_retail_raw             | 5                        | 2                  | 0.4                | 0.4                   | 4.1                |
 | score_n1_retail_aff             | 5.7                      | 2.28               | 0.4                | 0.4                   | 4.98               |
 | score_n2_commercial_raw         | 153.7                    | 169.7              | 169.7              | 169.7                 | 154.8              |

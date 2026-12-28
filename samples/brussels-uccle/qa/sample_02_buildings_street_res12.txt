@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_02_buildings_street_res12.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                         |
 | Territory                   | sample_brussels_uccle                                                                       |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                       |
-| Size                        | 595,649 bytes (0.568 MB)                                                                    |
-| Rows / Columns / Row Groups | 18,908 | 43 | 1                                                                             |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                       |
+| Size                        | 597,075 bytes (0.569 MB)                                                                    |
+| Rows / Columns / Row Groups | 18,908 | 47 | 1                                                                             |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                      |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                           |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                            |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                            |
 +-----------------------------+---------------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY
@@ -46,6 +46,10 @@
 | local_house_cnt             | INT32  | 0     | 0.0%  | 16       | 0                    | 0                  | 15                 |
 | local_apartments_cnt        | INT32  | 0     | 0.0%  | 10       | 0                    | 0                  | 16                 |
 | local_industrial_cnt        | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 2                  |
+| local_detached_cnt          | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 2                  |
+| local_garage_cnt            | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 2                  |
+| local_commercial_bld_cnt    | INT32  | 0     | 0.0%  | 3        | 0                    | 0                  | 2                  |
+| local_retail_bld_cnt        | INT32  | 0     | 0.0%  | 2        | 0                    | 0                  | 1                  |
 | road_flow_direction         | STRING | 0     | 0.0%  | 4        | ONEWAY_FWD           | N/A                | TWOWAY             |
 | routing_anchor_offset_m     | INT32  | 0     | 0.0%  | 51       | 0                    | 15                 | 51                 |
 | dist_motorway_track_m       | INT32  | 0     | 0.0%  | 2437     | 24                   | 1714               | 2500               |
@@ -106,6 +110,10 @@
 | local_house_cnt             | 0                        | 0                  | 0                  | 0                     | 0                  |
 | local_apartments_cnt        | 0                        | 0                  | 0                  | 1                     | 0                  |
 | local_industrial_cnt        | 0                        | 0                  | 0                  | 0                     | 0                  |
+| local_detached_cnt          | 0                        | 0                  | 0                  | 0                     | 0                  |
+| local_garage_cnt            | 0                        | 0                  | 0                  | 0                     | 0                  |
+| local_commercial_bld_cnt    | 0                        | 0                  | 0                  | 0                     | 0                  |
+| local_retail_bld_cnt        | 0                        | 0                  | 0                  | 0                     | 0                  |
 | road_flow_direction         | PEDESTRIAN_ONLY          | ONEWAY_FWD         | ONEWAY_FWD         | ONEWAY_FWD            | PEDESTRIAN_ONLY    |
 | routing_anchor_offset_m     | 21                       | 16                 | 26                 | 32                    | 0                  |
 | dist_motorway_track_m       | 25                       | 36                 | 38                 | 44                    | 31                 |

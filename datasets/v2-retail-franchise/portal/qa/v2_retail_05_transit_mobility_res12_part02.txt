@@ -1,0 +1,234 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (V2_RETAIL_FRANCHISE | benelux_fr_de_corridor) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+-----------------------------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                                     |
++-----------------------------+-----------------------------------------------------------------------------------------------------------+
+| File                        | v2_retail_05_transit_mobility_res12_part02.parquet                                                        |
+| Relative Path               | data/public/benelux_fr_de_corridor/V2_RETAIL_FRANCHISE/v2_retail_05_transit_mobility_res12_part02.parquet |
+| Route / SKU / Category      | dr_corridor_v2_retail | V2_RETAIL_FRANCHISE | public                                                      |
+| Territory                   | benelux_fr_de_corridor                                                                                    |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                                     |
+| Size                        | 98,209,745 bytes (93.660 MB)                                                                              |
+| Rows / Columns / Row Groups | 2,500,000 | 97 | 25                                                                                       |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                                    |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                                         |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                                          |
++-----------------------------+-----------------------------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++--------------------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+| Column                               | Type   | Nulls   | Null% | Distinct | Min                | P50                | Max                |
++--------------------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+| h3_res12                             | INT64  | 0       | 0.0%  | 2966169  | 630949061208318975 | 630949097054304256 | 631060320827485695 |
+| country_iso2                         | STRING | 0       | 0.0%  | 5        | BE                 | N/A                | UNKNOWN            |
+| municipality_name                    | STRING | 775     | 0.0%  | 651      | 's Gravenmoer      | N/A                | Érezée             |
+| street_name                          | STRING | 79232   | 3.2%  | 32676    | 's Gravendreef     | N/A                | Ägidiusweg         |
+| local_transit_stop_cnt               | INT32  | 0       | 0.0%  | 13       | 0                  | 0                  | 12                 |
+| local_transit_route_cnt              | INT32  | 0       | 0.0%  | 94       | 0                  | 0                  | 120                |
+| has_local_tram_route                 | BOOL   | 0       | 0.0%  | 2        | false              | N/A                | true               |
+| has_local_bus_route                  | BOOL   | 0       | 0.0%  | 2        | false              | N/A                | true               |
+| cat_public_transit_4m_ped_cnt        | INT32  | 0       | 0.0%  | 34       | 0                  | 0                  | 36                 |
+| cat_public_transit_5m_ped_cnt        | INT32  | 0       | 0.0%  | 39       | 0                  | 0                  | 42                 |
+| cat_public_transit_10m_ped_cnt       | INT32  | 0       | 0.0%  | 102      | 0                  | 3                  | 103                |
+| cat_public_transit_15m_ped_cnt       | INT32  | 0       | 0.0%  | 254      | 0                  | 7                  | 245                |
+| cat_public_transit_20m_ped_cnt       | INT32  | 0       | 0.0%  | 304      | 0                  | 12                 | 334                |
+| cat_public_transit_4m_bike_cnt       | INT32  | 0       | 0.0%  | 134      | 0                  | 6                  | 128                |
+| cat_public_transit_5m_bike_cnt       | INT32  | 0       | 0.0%  | 215      | 0                  | 9                  | 185                |
+| cat_public_transit_10m_bike_cnt      | INT32  | 0       | 0.0%  | 725      | 0                  | 31                 | 597                |
+| cat_public_transit_15m_bike_cnt      | INT32  | 0       | 0.0%  | 1249     | 0                  | 64                 | 1022               |
+| cat_public_transit_30m_bike_cnt      | INT32  | 0       | 0.0%  | 2558     | 0                  | 247                | 2472               |
+| cat_public_transit_15m_tc_cnt        | INT32  | 0       | 0.0%  | 328      | 0                  | 7                  | 283                |
+| cat_public_transit_30m_tc_cnt        | INT32  | 0       | 0.0%  | 1278     | 0                  | 27                 | 1192               |
+| cat_public_transit_45m_tc_cnt        | INT32  | 0       | 0.0%  | 2396     | 0                  | 46                 | 2300               |
+| cat_public_transit_5m_auto_cnt       | INT32  | 0       | 0.0%  | 1194     | 0                  | 65                 | 1037               |
+| cat_public_transit_10m_auto_cnt      | INT32  | 0       | 0.0%  | 2966     | 0                  | 312                | 2912               |
+| cat_public_transit_15m_auto_cnt      | INT32  | 0       | 0.0%  | 5875     | 0                  | 847                | 5990               |
+| cat_public_transit_30m_auto_cnt      | INT32  | 0       | 0.0%  | 3285     | 0                  | 3782               | 17092              |
+| gtfs_bus_stops_4m_ped_cnt            | INT32  | 0       | 0.0%  | 34       | 0                  | 0                  | 36                 |
+| gtfs_bus_stops_5m_ped_cnt            | INT32  | 0       | 0.0%  | 39       | 0                  | 0                  | 40                 |
+| gtfs_bus_stops_10m_ped_cnt           | INT32  | 0       | 0.0%  | 98       | 0                  | 3                  | 100                |
+| gtfs_tram_stops_4m_ped_cnt           | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_5m_ped_cnt           | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_10m_ped_cnt          | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_15m_ped_cnt          | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_5m_bike_cnt          | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_10m_bike_cnt         | INT32  | 0       | 0.0%  | 1        | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_4m_ped_cnt          | INT32  | 0       | 0.0%  | 3        | 0                  | 0                  | 4                  |
+| gtfs_metro_stops_5m_ped_cnt          | INT32  | 0       | 0.0%  | 3        | 0                  | 0                  | 4                  |
+| gtfs_metro_stops_10m_ped_cnt         | INT32  | 0       | 0.0%  | 5        | 0                  | 0                  | 8                  |
+| gtfs_metro_stops_15m_ped_cnt         | INT32  | 0       | 0.0%  | 6        | 0                  | 0                  | 10                 |
+| gtfs_metro_stops_5m_bike_cnt         | INT32  | 0       | 0.0%  | 9        | 0                  | 0                  | 12                 |
+| gtfs_metro_stops_10m_bike_cnt        | INT32  | 0       | 0.0%  | 23       | 0                  | 0                  | 30                 |
+| gtfs_rail_stops_4m_ped_cnt           | INT32  | 0       | 0.0%  | 12       | 0                  | 0                  | 10                 |
+| gtfs_rail_stops_5m_ped_cnt           | INT32  | 0       | 0.0%  | 12       | 0                  | 0                  | 10                 |
+| gtfs_rail_stops_10m_ped_cnt          | INT32  | 0       | 0.0%  | 13       | 0                  | 0                  | 12                 |
+| gtfs_rail_stops_15m_ped_cnt          | INT32  | 0       | 0.0%  | 14       | 0                  | 0                  | 13                 |
+| gtfs_rail_stops_20m_ped_cnt          | INT32  | 0       | 0.0%  | 16       | 0                  | 0                  | 13                 |
+| gtfs_rail_stops_5m_bike_cnt          | INT32  | 0       | 0.0%  | 16       | 0                  | 0                  | 13                 |
+| gtfs_rail_stops_10m_bike_cnt         | INT32  | 0       | 0.0%  | 21       | 0                  | 0                  | 21                 |
+| gtfs_rail_stops_15m_bike_cnt         | INT32  | 0       | 0.0%  | 29       | 0                  | 0                  | 29                 |
+| gtfs_rail_stops_30m_bike_cnt         | INT32  | 0       | 0.0%  | 59       | 0                  | 2                  | 63                 |
+| gtfs_rail_stops_15m_tc_cnt           | INT32  | 0       | 0.0%  | 17       | 0                  | 0                  | 16                 |
+| gtfs_rail_stops_30m_tc_cnt           | INT32  | 0       | 0.0%  | 39       | 0                  | 0                  | 39                 |
+| gtfs_rail_stops_45m_tc_cnt           | INT32  | 0       | 0.0%  | 67       | 0                  | 0                  | 74                 |
+| gtfs_rail_stops_5m_auto_cnt          | INT32  | 0       | 0.0%  | 32       | 0                  | 0                  | 32                 |
+| gtfs_rail_stops_10m_auto_cnt         | INT32  | 0       | 0.0%  | 67       | 0                  | 3                  | 71                 |
+| gtfs_rail_stops_15m_auto_cnt         | INT32  | 0       | 0.0%  | 146      | 0                  | 11                 | 150                |
+| gtfs_rail_stops_30m_auto_cnt         | INT32  | 0       | 0.0%  | 306      | 0                  | 55                 | 429                |
+| gtfs_distinct_operators_10m_walk_cnt | INT32  | 0       | 0.0%  | 5        | 0                  | 1                  | 4                  |
+| gtfs_distinct_countries_tc_cnt       | INT32  | 0       | 0.0%  | 4        | 0                  | 1                  | 3                  |
+| tt1_bus_stop_walk_s                  | INT32  | 34469   | 1.4%  | 12861    | 0                  | 572                | 28609              |
+| tt1_tram_stop_walk_s                 | INT32  | 2458338 | 98.3% | 7148     | 2731               | 7699               | 11183              |
+| tt1_metro_stop_walk_s                | INT32  | 2399172 | 96.0% | 8978     | 0                  | 6334               | 11461              |
+| tt1_rail_station_walk_s              | INT32  | 570502  | 22.8% | 14705    | 0                  | 3524               | 32000              |
+| tt1_rail_station_bike_s              | INT32  | 525756  | 21.0% | 7123     | 0                  | 1085               | 16001              |
+| tt1_rail_station_transit_s           | INT32  | 570502  | 22.8% | 9141     | 0                  | 1907               | 22978              |
+| tt1_rail_station_auto_s              | INT32  | 160389  | 6.4%  | 4772     | 0                  | 449                | 8855               |
+| tt2_rail_station_auto_s              | INT32  | 160389  | 6.4%  | 4550     | 0                  | 497                | 8855               |
+| tt1_park_and_ride_auto_s             | INT32  | 2311925 | 92.5% | 1936     | 0                  | 653                | 3016               |
+| tt1_ev_charging_walk_s               | INT32  | 99419   | 4.0%  | 17667    | 0                  | 2386               | 32000              |
+| tt1_ev_charging_auto_s               | INT32  | 81181   | 3.2%  | 4574     | 0                  | 276                | 10064              |
+| tt1_gas_station_auto_s               | INT32  | 5492    | 0.2%  | 3155     | 0                  | 175                | 5373               |
+| tt1_motorway_onramp_auto_s           | INT32  | 3058    | 0.1%  | 3053     | 0                  | 311                | 5689               |
+| tt1_primary_road_auto_s              | INT32  | 3241    | 0.1%  | 3212     | 0                  | 201                | 5979               |
+| tt1_secondary_road_auto_s            | INT32  | 3170    | 0.1%  | 2114     | 0                  | 112                | 5471               |
+| cat_highway_access_5m_auto_cnt       | INT32  | 0       | 0.0%  | 827      | 0                  | 77                 | 696                |
+| cat_highway_access_10m_auto_cnt      | INT32  | 0       | 0.0%  | 2411     | 0                  | 380                | 2246               |
+| cat_highway_access_15m_auto_cnt      | INT32  | 0       | 0.0%  | 5703     | 0                  | 975                | 5549               |
+| cat_highway_access_30m_auto_cnt      | INT32  | 0       | 0.0%  | 4255     | 0                  | 4568               | 13656              |
+| highway_motorway_axis_5m_auto_cnt    | INT32  | 0       | 0.0%  | 98       | 0                  | 0                  | 96                 |
+| highway_motorway_axis_10m_auto_cnt   | INT32  | 0       | 0.0%  | 196      | 0                  | 11                 | 179                |
+| highway_motorway_axis_15m_auto_cnt   | INT32  | 0       | 0.0%  | 290      | 0                  | 38                 | 273                |
+| highway_motorway_axis_30m_auto_cnt   | INT32  | 0       | 0.0%  | 635      | 0                  | 223                | 721                |
+| highway_motorway_onramp_5m_auto_cnt  | INT32  | 0       | 0.0%  | 170      | 0                  | 1                  | 161                |
+| highway_motorway_onramp_10m_auto_cnt | INT32  | 0       | 0.0%  | 299      | 0                  | 23                 | 268                |
+| highway_motorway_onramp_15m_auto_cnt | INT32  | 0       | 0.0%  | 502      | 0                  | 62                 | 467                |
+| highway_motorway_onramp_30m_auto_cnt | INT32  | 0       | 0.0%  | 871      | 0                  | 378                | 1102               |
+| highway_primary_road_5m_auto_cnt     | INT32  | 0       | 0.0%  | 299      | 0                  | 19                 | 270                |
+| highway_primary_road_10m_auto_cnt    | INT32  | 0       | 0.0%  | 931      | 0                  | 92                 | 767                |
+| highway_primary_road_15m_auto_cnt    | INT32  | 0       | 0.0%  | 2054     | 0                  | 245                | 1813               |
+| highway_primary_road_30m_auto_cnt    | INT32  | 0       | 0.0%  | 2163     | 0                  | 1190               | 4199               |
+| highway_secondary_road_5m_auto_cnt   | INT32  | 0       | 0.0%  | 347      | 0                  | 38                 | 316                |
+| highway_secondary_road_10m_auto_cnt  | INT32  | 0       | 0.0%  | 1249     | 0                  | 177                | 1066               |
+| highway_secondary_road_15m_auto_cnt  | INT32  | 0       | 0.0%  | 2966     | 0                  | 465                | 2943               |
+| highway_secondary_road_30m_auto_cnt  | INT32  | 0       | 0.0%  | 2659     | 0                  | 2164               | 6986               |
+| quiet_tram_access_ratio              | FLOAT  | 0       | 0.0%  | 530      | 0                  | 5                  | 5                  |
+| disp_ratio_rail_station_auto         | FLOAT  | 0       | 0.0%  | 1874     | 1                  | 1                  | 42.73              |
+| modal_tc_vs_auto_rail_station        | FLOAT  | 0       | 0.0%  | 3496     | 0.1                | 4.31               | 92.03              |
+| regional_tc_vs_car_ratio             | FLOAT  | 0       | 0.0%  | 1849     | 0.45               | 4.76               | 36.26              |
++--------------------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                               | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res12                             | 630949072930500095 | 630949072930507263 | 630949072930507775 | 630949072930508287 | 630949072930509311 |
+| country_iso2                         | FR                 | FR                 | FR                 | FR                 | FR                 |
+| municipality_name                    | Lestrem            | Lestrem            | Lestrem            | Lestrem            | Lestrem            |
+| street_name                          | Rue Adam Grunewald | Rue Adam Grunewald | Rue Adam Grunewald | Rue Adam Grunewald | Rue Adam Grunewald |
+| local_transit_stop_cnt               | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_transit_route_cnt              | 0                  | 0                  | 0                  | 0                  | 0                  |
+| has_local_tram_route                 | false              | false              | false              | false              | false              |
+| has_local_bus_route                  | false              | false              | false              | false              | false              |
+| cat_public_transit_4m_ped_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_5m_ped_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_10m_ped_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_15m_ped_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_20m_ped_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_4m_bike_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_5m_bike_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_10m_bike_cnt      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_15m_bike_cnt      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_30m_bike_cnt      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_15m_tc_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_30m_tc_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_45m_tc_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_5m_auto_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_10m_auto_cnt      | 0                  | 0                  | 0                  | 0                  | 0                  |
+| cat_public_transit_15m_auto_cnt      | 42                 | 129                | 129                | 129                | 135                |
+| cat_public_transit_30m_auto_cnt      | 2064               | 2064               | 2064               | 2064               | 2064               |
+| gtfs_bus_stops_4m_ped_cnt            | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_bus_stops_5m_ped_cnt            | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_bus_stops_10m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_4m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_5m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_15m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_5m_bike_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_tram_stops_10m_bike_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_4m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_5m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_10m_ped_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_15m_ped_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_5m_bike_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_metro_stops_10m_bike_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_4m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_5m_ped_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_10m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_15m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_20m_ped_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_5m_bike_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_10m_bike_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_15m_bike_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_30m_bike_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_15m_tc_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_30m_tc_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_45m_tc_cnt           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_5m_auto_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_10m_auto_cnt         | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_rail_stops_15m_auto_cnt         | 12                 | 14                 | 14                 | 14                 | 16                 |
+| gtfs_rail_stops_30m_auto_cnt         | 106                | 106                | 106                | 106                | 106                |
+| gtfs_distinct_operators_10m_walk_cnt | 0                  | 0                  | 0                  | 0                  | 0                  |
+| gtfs_distinct_countries_tc_cnt       | 0                  | 0                  | 0                  | 0                  | 0                  |
+| tt1_bus_stop_walk_s                  | 8764               | 8869               | 8883               | 8879               | 8908               |
+| tt1_tram_stop_walk_s                 | NULL               | NULL               | NULL               | NULL               | NULL               |
+| tt1_metro_stop_walk_s                | NULL               | NULL               | NULL               | NULL               | NULL               |
+| tt1_rail_station_walk_s              | 8998               | 8864               | 8878               | 8873               | 8825               |
+| tt1_rail_station_bike_s              | 3027               | 2949               | 2953               | 2952               | 2938               |
+| tt1_rail_station_transit_s           | 8998               | 8864               | 8878               | 8873               | 8825               |
+| tt1_rail_station_auto_s              | 851                | 849                | 851                | 850                | 849                |
+| tt2_rail_station_auto_s              | 851                | 849                | 851                | 850                | 849                |
+| tt1_park_and_ride_auto_s             | NULL               | NULL               | NULL               | NULL               | NULL               |
+| tt1_ev_charging_walk_s               | 2700               | 2848               | 2862               | 2857               | 2887               |
+| tt1_ev_charging_auto_s               | 339                | 348                | 350                | 349                | 352                |
+| tt1_gas_station_auto_s               | 174                | 138                | 140                | 140                | 134                |
+| tt1_motorway_onramp_auto_s           | 851                | 849                | 851                | 850                | 849                |
+| tt1_primary_road_auto_s              | 5                  | 3                  | 5                  | 4                  | 3                  |
+| tt1_secondary_road_auto_s            | 132                | 107                | 109                | 108                | 103                |
+| cat_highway_access_5m_auto_cnt       | 190                | 191                | 191                | 191                | 191                |
+| cat_highway_access_10m_auto_cnt      | 335                | 366                | 381                | 347                | 393                |
+| cat_highway_access_15m_auto_cnt      | 877                | 930                | 905                | 921                | 927                |
+| cat_highway_access_30m_auto_cnt      | 5999               | 5999               | 5999               | 5999               | 5999               |
+| highway_motorway_axis_5m_auto_cnt    | 0                  | 0                  | 0                  | 0                  | 0                  |
+| highway_motorway_axis_10m_auto_cnt   | 0                  | 0                  | 0                  | 0                  | 0                  |
+| highway_motorway_axis_15m_auto_cnt   | 5                  | 12                 | 14                 | 12                 | 14                 |
+| highway_motorway_axis_30m_auto_cnt   | 235                | 235                | 235                | 235                | 235                |
+| highway_motorway_onramp_5m_auto_cnt  | 0                  | 0                  | 0                  | 0                  | 0                  |
+| highway_motorway_onramp_10m_auto_cnt | 0                  | 0                  | 0                  | 0                  | 0                  |
+| highway_motorway_onramp_15m_auto_cnt | 18                 | 19                 | 13                 | 19                 | 13                 |
+| highway_motorway_onramp_30m_auto_cnt | 373                | 373                | 373                | 373                | 373                |
+| highway_primary_road_5m_auto_cnt     | 90                 | 90                 | 90                 | 90                 | 90                 |
+| highway_primary_road_10m_auto_cnt    | 142                | 143                | 145                | 141                | 156                |
+| highway_primary_road_15m_auto_cnt    | 370                | 391                | 391                | 389                | 417                |
+| highway_primary_road_30m_auto_cnt    | 2034               | 2034               | 2034               | 2034               | 2034               |
+| highway_secondary_road_5m_auto_cnt   | 94                 | 95                 | 95                 | 95                 | 95                 |
+| highway_secondary_road_10m_auto_cnt  | 187                | 216                | 229                | 200                | 230                |
+| highway_secondary_road_15m_auto_cnt  | 458                | 474                | 453                | 472                | 449                |
+| highway_secondary_road_30m_auto_cnt  | 3100               | 3100               | 3100               | 3100               | 3100               |
+| quiet_tram_access_ratio              | 5                  | 5                  | 5                  | 5                  | 5                  |
+| disp_ratio_rail_station_auto         | 1                  | 1                  | 1                  | 1                  | 1                  |
+| modal_tc_vs_auto_rail_station        | 10.57              | 10.44              | 10.43              | 10.44              | 10.39              |
+| regional_tc_vs_car_ratio             | 4.12               | 4.12               | 4.12               | 4.12               | 4.12               |
++--------------------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

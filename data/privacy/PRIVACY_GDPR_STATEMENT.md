@@ -1,7 +1,7 @@
-# Privacy & GDPR Compliance Statement — Release v1.03.02
+# Privacy & GDPR Compliance Statement — Release v1.03.03
 
 ## 1. 0 PII (no mobile tracking, GDPR-safe)
-This dataset (`v1.03.02`) contains **0 PII**, zero mobile device IDs (MAIDs),
+This dataset (`v1.03.03`) contains **0 PII**, zero mobile device IDs (MAIDs),
 zero SDK/bidstream traces, and zero behavioral tracking across all 10
 territories (5 countries).
 

@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_03_commerce_poi_res12.parquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                     |
 | Territory                   | sample_brussels_uccle                                                                   |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                   |
-| Size                        | 426,457 bytes (0.407 MB)                                                                |
-| Rows / Columns / Row Groups | 18,908 | 26 | 1                                                                         |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                   |
+| Size                        | 2,401,425 bytes (2.290 MB)                                                              |
+| Rows / Columns / Row Groups | 18,908 | 108 | 1                                                                        |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                  |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                       |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                        |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                        |
 +-----------------------------+-----------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY
@@ -32,20 +32,102 @@
 | medical_specialist_ratio            | FLOAT  | 0     | 0.0%  | 490      | 0                    | 0.5614             | 1                  |
 | affluence_gradient_k3               | FLOAT  | 0     | 0.0%  | 194      | -3.7                 | -0.14              | 5.81               |
 | food_walk_gravity_index             | FLOAT  | 0     | 0.0%  | 8703     | 0                    | 3.563              | 25.15              |
+| cat_education_4m_ped_cnt            | INT32  | 0     | 0.0%  | 49       | 0                    | 4                  | 52                 |
+| cat_education_5m_ped_cnt            | INT32  | 0     | 0.0%  | 58       | 0                    | 6                  | 63                 |
 | cat_education_10m_ped_cnt           | INT32  | 0     | 0.0%  | 130      | 0                    | 25                 | 135                |
+| cat_education_15m_ped_cnt           | INT32  | 0     | 0.0%  | 220      | 0                    | 55                 | 228                |
+| cat_education_20m_ped_cnt           | INT32  | 0     | 0.0%  | 323      | 0                    | 98                 | 332                |
+| cat_education_4m_bike_cnt           | INT32  | 0     | 0.0%  | 161      | 0                    | 37                 | 161                |
+| cat_education_5m_bike_cnt           | INT32  | 0     | 0.0%  | 223      | 0                    | 58                 | 225                |
+| cat_education_10m_bike_cnt          | INT32  | 0     | 0.0%  | 682      | 9                    | 256                | 696                |
+| cat_education_15m_bike_cnt          | INT32  | 0     | 0.0%  | 1166     | 46                   | 571.5              | 1233               |
+| cat_education_30m_bike_cnt          | INT32  | 0     | 0.0%  | 1745     | 753                  | 1810               | 2628               |
 | cat_education_15m_tc_cnt            | INT32  | 0     | 0.0%  | 383      | 0                    | 71                 | 533                |
+| cat_education_30m_tc_cnt            | INT32  | 0     | 0.0%  | 1793     | 9                    | 486                | 2244               |
+| cat_education_45m_tc_cnt            | INT32  | 0     | 0.0%  | 2310     | 22                   | 1596               | 2720               |
+| cat_education_5m_auto_cnt           | INT32  | 0     | 0.0%  | 809      | 11                   | 215                | 959                |
+| cat_education_10m_auto_cnt          | INT32  | 0     | 0.0%  | 1834     | 196                  | 1092               | 2155               |
+| cat_education_15m_auto_cnt          | INT32  | 0     | 0.0%  | 1799     | 1137                 | 2581               | 3229               |
+| cat_education_30m_auto_cnt          | INT32  | 0     | 0.0%  | 15       | 5418                 | 6085               | 7088               |
+| cat_grocery_4m_ped_cnt              | INT32  | 0     | 0.0%  | 26       | 0                    | 2                  | 25                 |
+| cat_grocery_5m_ped_cnt              | INT32  | 0     | 0.0%  | 32       | 0                    | 3                  | 33                 |
 | cat_grocery_10m_ped_cnt             | INT32  | 0     | 0.0%  | 83       | 0                    | 15                 | 83                 |
+| cat_grocery_15m_ped_cnt             | INT32  | 0     | 0.0%  | 143      | 0                    | 29                 | 143                |
+| cat_grocery_20m_ped_cnt             | INT32  | 0     | 0.0%  | 252      | 0                    | 44                 | 276                |
+| cat_grocery_4m_bike_cnt             | INT32  | 0     | 0.0%  | 106      | 0                    | 21                 | 105                |
+| cat_grocery_5m_bike_cnt             | INT32  | 0     | 0.0%  | 155      | 0                    | 31                 | 158                |
+| cat_grocery_10m_bike_cnt            | INT32  | 0     | 0.0%  | 446      | 7                    | 131                | 467                |
+| cat_grocery_15m_bike_cnt            | INT32  | 0     | 0.0%  | 688      | 35                   | 311                | 728                |
+| cat_grocery_30m_bike_cnt            | INT32  | 0     | 0.0%  | 864      | 370                  | 968                | 1286               |
 | cat_grocery_15m_tc_cnt              | INT32  | 0     | 0.0%  | 281      | 0                    | 35                 | 396                |
+| cat_grocery_30m_tc_cnt              | INT32  | 0     | 0.0%  | 1004     | 6                    | 285                | 1135               |
+| cat_grocery_45m_tc_cnt              | INT32  | 0     | 0.0%  | 1206     | 19                   | 895                | 1337               |
+| cat_grocery_5m_auto_cnt             | INT32  | 0     | 0.0%  | 536      | 0                    | 119                | 610                |
+| cat_grocery_10m_auto_cnt            | INT32  | 0     | 0.0%  | 1008     | 107                  | 578                | 1137               |
+| cat_grocery_15m_auto_cnt            | INT32  | 0     | 0.0%  | 974      | 530                  | 1343               | 1664               |
+| cat_grocery_30m_auto_cnt            | INT32  | 0     | 0.0%  | 15       | 2719                 | 2992               | 3491               |
+| cat_healthcare_4m_ped_cnt           | INT32  | 0     | 0.0%  | 109      | 0                    | 17                 | 110                |
+| cat_healthcare_5m_ped_cnt           | INT32  | 0     | 0.0%  | 136      | 0                    | 25                 | 142                |
 | cat_healthcare_10m_ped_cnt          | INT32  | 0     | 0.0%  | 373      | 0                    | 103                | 386                |
+| cat_healthcare_15m_ped_cnt          | INT32  | 0     | 0.0%  | 663      | 0                    | 219                | 677                |
+| cat_healthcare_20m_ped_cnt          | INT32  | 0     | 0.0%  | 990      | 0                    | 380                | 1028               |
+| cat_healthcare_4m_bike_cnt          | INT32  | 0     | 0.0%  | 520      | 0                    | 146                | 545                |
+| cat_healthcare_5m_bike_cnt          | INT32  | 0     | 0.0%  | 742      | 0                    | 231                | 830                |
+| cat_healthcare_10m_bike_cnt         | INT32  | 0     | 0.0%  | 1731     | 20                   | 1050               | 1832               |
+| cat_healthcare_15m_bike_cnt         | INT32  | 0     | 0.0%  | 2888     | 203                  | 1975               | 3261               |
+| cat_healthcare_30m_bike_cnt         | INT32  | 0     | 0.0%  | 3216     | 2483                 | 4678               | 6132               |
 | cat_healthcare_15m_tc_cnt           | INT32  | 0     | 0.0%  | 929      | 0                    | 272                | 1077               |
+| cat_healthcare_30m_tc_cnt           | INT32  | 0     | 0.0%  | 3988     | 10                   | 1748               | 5285               |
+| cat_healthcare_45m_tc_cnt           | INT32  | 0     | 0.0%  | 4542     | 77                   | 4343               | 6373               |
+| cat_healthcare_5m_auto_cnt          | INT32  | 0     | 0.0%  | 1980     | 29                   | 903                | 2248               |
+| cat_healthcare_10m_auto_cnt         | INT32  | 0     | 0.0%  | 3861     | 600                  | 3063               | 5347               |
+| cat_healthcare_15m_auto_cnt         | INT32  | 0     | 0.0%  | 3299     | 3009                 | 6263               | 7498               |
+| cat_healthcare_30m_auto_cnt         | INT32  | 0     | 0.0%  | 15       | 11283                | 1.23e+04           | 13816              |
+| cat_park_4m_ped_cnt                 | INT32  | 0     | 0.0%  | 44       | 0                    | 5                  | 44                 |
+| cat_park_5m_ped_cnt                 | INT32  | 0     | 0.0%  | 57       | 0                    | 7                  | 56                 |
 | cat_park_10m_ped_cnt                | INT32  | 0     | 0.0%  | 188      | 0                    | 24                 | 210                |
+| cat_park_15m_ped_cnt                | INT32  | 0     | 0.0%  | 394      | 0                    | 55                 | 451                |
+| cat_park_20m_ped_cnt                | INT32  | 0     | 0.0%  | 662      | 0                    | 96                 | 747                |
+| cat_park_4m_bike_cnt                | INT32  | 0     | 0.0%  | 253      | 0                    | 34                 | 263                |
+| cat_park_5m_bike_cnt                | INT32  | 0     | 0.0%  | 392      | 0                    | 59                 | 407                |
+| cat_park_10m_bike_cnt               | INT32  | 0     | 0.0%  | 1268     | 10                   | 283                | 1350               |
+| cat_park_15m_bike_cnt               | INT32  | 0     | 0.0%  | 1933     | 48                   | 704                | 2020               |
+| cat_park_30m_bike_cnt               | INT32  | 0     | 0.0%  | 2377     | 884                  | 2601               | 3539               |
 | cat_park_15m_tc_cnt                 | INT32  | 0     | 0.0%  | 684      | 0                    | 73                 | 1217               |
+| cat_park_30m_tc_cnt                 | INT32  | 0     | 0.0%  | 2609     | 10                   | 637                | 3147               |
+| cat_park_45m_tc_cnt                 | INT32  | 0     | 0.0%  | 3007     | 31                   | 2406               | 3626               |
+| cat_park_5m_auto_cnt                | INT32  | 0     | 0.0%  | 1319     | 7                    | 254                | 1712               |
+| cat_park_10m_auto_cnt               | INT32  | 0     | 0.0%  | 2745     | 227                  | 1461               | 3176               |
+| cat_park_15m_auto_cnt               | INT32  | 0     | 0.0%  | 2439     | 1249                 | 3545               | 4307               |
+| cat_park_30m_auto_cnt               | INT32  | 0     | 0.0%  | 15       | 6683                 | 7691               | 8710               |
+| cat_quarter_commercial_4m_ped_cnt   | INT32  | 0     | 0.0%  | 260      | 0                    | 12                 | 297                |
+| cat_quarter_commercial_5m_ped_cnt   | INT32  | 0     | 0.0%  | 334      | 0                    | 18                 | 420                |
 | cat_quarter_commercial_10m_ped_cnt  | INT32  | 0     | 0.0%  | 658      | 0                    | 78                 | 802                |
+| cat_quarter_commercial_15m_ped_cnt  | INT32  | 0     | 0.0%  | 1108     | 0                    | 184                | 1283               |
+| cat_quarter_commercial_20m_ped_cnt  | INT32  | 0     | 0.0%  | 1558     | 0                    | 300                | 2052               |
+| cat_quarter_commercial_4m_bike_cnt  | INT32  | 0     | 0.0%  | 927      | 0                    | 119                | 994                |
+| cat_quarter_commercial_5m_bike_cnt  | INT32  | 0     | 0.0%  | 1239     | 0                    | 198                | 1348               |
 | cat_quarter_commercial_10m_bike_cnt | INT32  | 0     | 0.0%  | 3005     | 21                   | 814                | 3497               |
+| cat_quarter_commercial_15m_bike_cnt | INT32  | 0     | 0.0%  | 4214     | 187                  | 2034               | 4849               |
+| cat_quarter_commercial_30m_bike_cnt | INT32  | 0     | 0.0%  | 4221     | 2529                 | 6283               | 8014               |
+| cat_quarter_commercial_5m_auto_cnt  | INT32  | 0     | 0.0%  | 2948     | 13                   | 751                | 4255               |
+| cat_quarter_commercial_10m_auto_cnt | INT32  | 0     | 0.0%  | 5345     | 623                  | 3912               | 7303               |
+| cat_quarter_commercial_15m_auto_cnt | INT32  | 0     | 0.0%  | 4356     | 3487                 | 8593               | 10671              |
+| cat_quarter_commercial_30m_auto_cnt | INT32  | 0     | 0.0%  | 15       | 17260                | 1.915e+04          | 22853              |
+| cat_restaurant_4m_ped_cnt           | INT32  | 0     | 0.0%  | 144      | 0                    | 6                  | 146                |
+| cat_restaurant_5m_ped_cnt           | INT32  | 0     | 0.0%  | 185      | 0                    | 9                  | 188                |
 | cat_restaurant_10m_ped_cnt          | INT32  | 0     | 0.0%  | 442      | 0                    | 37.5               | 484                |
+| cat_restaurant_15m_ped_cnt          | INT32  | 0     | 0.0%  | 797      | 0                    | 75                 | 977                |
+| cat_restaurant_20m_ped_cnt          | INT32  | 0     | 0.0%  | 1221     | 0                    | 128                | 1965               |
+| cat_restaurant_4m_bike_cnt          | INT32  | 0     | 0.0%  | 572      | 0                    | 59                 | 596                |
+| cat_restaurant_5m_bike_cnt          | INT32  | 0     | 0.0%  | 856      | 0                    | 82                 | 951                |
 | cat_restaurant_10m_bike_cnt         | INT32  | 0     | 0.0%  | 2461     | 7                    | 371                | 3038               |
-| cat_highway_access_10m_auto_cnt     | INT32  | 0     | 0.0%  | 1760     | 324                  | 1182               | 2395               |
-| cat_highway_access_30m_auto_cnt     | INT32  | 0     | 0.0%  | 15       | 8543                 | 9605               | 10952              |
+| cat_restaurant_15m_bike_cnt         | INT32  | 0     | 0.0%  | 3403     | 74                   | 1187               | 3903               |
+| cat_restaurant_30m_bike_cnt         | INT32  | 0     | 0.0%  | 3168     | 1311                 | 4483               | 5511               |
+| cat_restaurant_5m_auto_cnt          | INT32  | 0     | 0.0%  | 2332     | 4                    | 346                | 3570               |
+| cat_restaurant_10m_auto_cnt         | INT32  | 0     | 0.0%  | 4071     | 252                  | 2445               | 5126               |
+| cat_restaurant_15m_auto_cnt         | INT32  | 0     | 0.0%  | 3159     | 1742                 | 5639               | 6563               |
+| cat_restaurant_30m_auto_cnt         | INT32  | 0     | 0.0%  | 14       | 9355                 | 1.032e+04          | 11680              |
 +-------------------------------------+--------+-------+-------+----------+----------------------+--------------------+--------------------+
 
 [3] INTEGRITY & COMPLIANCE CHECKS
@@ -75,18 +157,100 @@
 | medical_specialist_ratio            | 0.5135                   | 0.6364             | 0.6364             | 0.6364                | 0.5758             |
 | affluence_gradient_k3               | 0.56                     | 0.56               | 0.56               | 0.56                  | -0.21              |
 | food_walk_gravity_index             | 8.449                    | 8.388              | 8.339              | 8.243                 | 11.08              |
+| cat_education_4m_ped_cnt            | 3                        | 3                  | 3                  | 3                     | 8                  |
+| cat_education_5m_ped_cnt            | 9                        | 8                  | 12                 | 10                    | 12                 |
 | cat_education_10m_ped_cnt           | 44                       | 46                 | 48                 | 52                    | 81                 |
+| cat_education_15m_ped_cnt           | 152                      | 148                | 156                | 165                   | 155                |
+| cat_education_20m_ped_cnt           | 254                      | 259                | 269                | 267                   | 284                |
+| cat_education_4m_bike_cnt           | 49                       | 94                 | 95                 | 97                    | 102                |
+| cat_education_5m_bike_cnt           | 94                       | 129                | 138                | 136                   | 150                |
+| cat_education_10m_bike_cnt          | 538                      | 540                | 547                | 547                   | 600                |
+| cat_education_15m_bike_cnt          | 1106                     | 1089               | 1091               | 1095                  | 1195               |
+| cat_education_30m_bike_cnt          | 2587                     | 2566               | 2549               | 2549                  | 2612               |
 | cat_education_15m_tc_cnt            | 251                      | 264                | 256                | 262                   | 395                |
+| cat_education_30m_tc_cnt            | 1826                     | 1843               | 1838               | 1838                  | 2235               |
+| cat_education_45m_tc_cnt            | 2624                     | 2616               | 2617               | 2616                  | 2717               |
+| cat_education_5m_auto_cnt           | 688                      | 661                | 656                | 658                   | 937                |
+| cat_education_10m_auto_cnt          | 1718                     | 1662               | 1649               | 1650                  | 1806               |
+| cat_education_15m_auto_cnt          | 2808                     | 2774               | 2762               | 2767                  | 2830               |
+| cat_education_30m_auto_cnt          | 6686                     | 6686               | 6686               | 6686                  | 6686               |
+| cat_grocery_4m_ped_cnt              | 1                        | 6                  | 6                  | 6                     | 11                 |
+| cat_grocery_5m_ped_cnt              | 3                        | 13                 | 12                 | 12                    | 13                 |
 | cat_grocery_10m_ped_cnt             | 35                       | 38                 | 39                 | 44                    | 59                 |
+| cat_grocery_15m_ped_cnt             | 104                      | 100                | 107                | 109                   | 128                |
+| cat_grocery_20m_ped_cnt             | 204                      | 214                | 213                | 212                   | 247                |
+| cat_grocery_4m_bike_cnt             | 40                       | 69                 | 66                 | 67                    | 77                 |
+| cat_grocery_5m_bike_cnt             | 66                       | 103                | 107                | 106                   | 117                |
+| cat_grocery_10m_bike_cnt            | 405                      | 411                | 412                | 412                   | 444                |
+| cat_grocery_15m_bike_cnt            | 655                      | 653                | 653                | 665                   | 715                |
+| cat_grocery_30m_bike_cnt            | 1282                     | 1268               | 1258               | 1258                  | 1280               |
 | cat_grocery_15m_tc_cnt              | 192                      | 208                | 195                | 199                   | 280                |
+| cat_grocery_30m_tc_cnt              | 988                      | 992                | 990                | 993                   | 1103               |
+| cat_grocery_45m_tc_cnt              | 1297                     | 1300               | 1302               | 1299                  | 1330               |
+| cat_grocery_5m_auto_cnt             | 445                      | 435                | 425                | 424                   | 599                |
+| cat_grocery_10m_auto_cnt            | 979                      | 961                | 950                | 951                   | 1002               |
+| cat_grocery_15m_auto_cnt            | 1441                     | 1416               | 1415               | 1416                  | 1457               |
+| cat_grocery_30m_auto_cnt            | 3276                     | 3276               | 3276               | 3276                  | 3276               |
+| cat_healthcare_4m_ped_cnt           | 9                        | 33                 | 26                 | 26                    | 28                 |
+| cat_healthcare_5m_ped_cnt           | 21                       | 43                 | 41                 | 41                    | 32                 |
 | cat_healthcare_10m_ped_cnt          | 81                       | 98                 | 98                 | 104                   | 137                |
+| cat_healthcare_15m_ped_cnt          | 313                      | 300                | 307                | 312                   | 305                |
+| cat_healthcare_20m_ped_cnt          | 536                      | 550                | 545                | 541                   | 671                |
+| cat_healthcare_4m_bike_cnt          | 108                      | 197                | 233                | 237                   | 173                |
+| cat_healthcare_5m_bike_cnt          | 223                      | 342                | 349                | 345                   | 300                |
+| cat_healthcare_10m_bike_cnt         | 1378                     | 1425               | 1450               | 1450                  | 1478               |
+| cat_healthcare_15m_bike_cnt         | 2887                     | 2810               | 2777               | 2809                  | 3059               |
+| cat_healthcare_30m_bike_cnt         | 6063                     | 6032               | 6029               | 6029                  | 6102               |
 | cat_healthcare_15m_tc_cnt           | 649                      | 687                | 660                | 661                   | 800                |
+| cat_healthcare_30m_tc_cnt           | 4656                     | 4768               | 4698               | 4700                  | 5113               |
+| cat_healthcare_45m_tc_cnt           | 6224                     | 6225               | 6226               | 6226                  | 6340               |
+| cat_healthcare_5m_auto_cnt          | 1604                     | 1554               | 1553               | 1557                  | 2239               |
+| cat_healthcare_10m_auto_cnt         | 4587                     | 4463               | 4414               | 4416                  | 4720               |
+| cat_healthcare_15m_auto_cnt         | 6680                     | 6620               | 6595               | 6595                  | 6725               |
+| cat_healthcare_30m_auto_cnt         | 12937                    | 12937              | 12937              | 12937                 | 12937              |
+| cat_park_4m_ped_cnt                 | 18                       | 35                 | 29                 | 29                    | 22                 |
+| cat_park_5m_ped_cnt                 | 37                       | 43                 | 44                 | 44                    | 36                 |
 | cat_park_10m_ped_cnt                | 161                      | 166                | 167                | 183                   | 192                |
+| cat_park_15m_ped_cnt                | 380                      | 366                | 396                | 404                   | 417                |
+| cat_park_20m_ped_cnt                | 610                      | 614                | 618                | 613                   | 727                |
+| cat_park_4m_bike_cnt                | 138                      | 222                | 228                | 230                   | 247                |
+| cat_park_5m_bike_cnt                | 242                      | 359                | 365                | 362                   | 389                |
+| cat_park_10m_bike_cnt               | 1158                     | 1165               | 1172               | 1172                  | 1311               |
+| cat_park_15m_bike_cnt               | 1835                     | 1824               | 1813               | 1824                  | 1997               |
+| cat_park_30m_bike_cnt               | 3400                     | 3392               | 3384               | 3382                  | 3536               |
 | cat_park_15m_tc_cnt                 | 651                      | 672                | 633                | 636                   | 844                |
+| cat_park_30m_tc_cnt                 | 2705                     | 2726               | 2709               | 2712                  | 3134               |
+| cat_park_45m_tc_cnt                 | 3544                     | 3549               | 3549               | 3549                  | 3625               |
+| cat_park_5m_auto_cnt                | 1333                     | 1324               | 1309               | 1312                  | 1708               |
+| cat_park_10m_auto_cnt               | 2707                     | 2634               | 2604               | 2611                  | 2834               |
+| cat_park_15m_auto_cnt               | 3896                     | 3820               | 3803               | 3804                  | 3927               |
+| cat_park_30m_auto_cnt               | 8228                     | 8228               | 8228               | 8228                  | 8228               |
+| cat_quarter_commercial_4m_ped_cnt   | 142                      | 293                | 248                | 249                   | 223                |
+| cat_quarter_commercial_5m_ped_cnt   | 213                      | 366                | 389                | 370                   | 284                |
 | cat_quarter_commercial_10m_ped_cnt  | 664                      | 676                | 664                | 679                   | 767                |
+| cat_quarter_commercial_15m_ped_cnt  | 1129                     | 1083               | 1114               | 1126                  | 1283               |
+| cat_quarter_commercial_20m_ped_cnt  | 1694                     | 1693               | 1686               | 1674                  | 1968               |
+| cat_quarter_commercial_4m_bike_cnt  | 652                      | 869                | 857                | 858                   | 916                |
+| cat_quarter_commercial_5m_bike_cnt  | 859                      | 1138               | 1178               | 1151                  | 1215               |
 | cat_quarter_commercial_10m_bike_cnt | 3043                     | 3141               | 3151               | 3151                  | 3331               |
+| cat_quarter_commercial_15m_bike_cnt | 4533                     | 4498               | 4499               | 4568                  | 4751               |
+| cat_quarter_commercial_30m_bike_cnt | 7998                     | 7929               | 7909               | 7907                  | 7977               |
+| cat_quarter_commercial_5m_auto_cnt  | 3390                     | 3354               | 3333               | 3327                  | 4255               |
+| cat_quarter_commercial_10m_auto_cnt | 6339                     | 6182               | 6100               | 6113                  | 6527               |
+| cat_quarter_commercial_15m_auto_cnt | 9052                     | 8937               | 8897               | 8898                  | 9104               |
+| cat_quarter_commercial_30m_auto_cnt | 21709                    | 21709              | 21709              | 21709                 | 21709              |
+| cat_restaurant_4m_ped_cnt           | 47                       | 87                 | 85                 | 86                    | 109                |
+| cat_restaurant_5m_ped_cnt           | 76                       | 122                | 128                | 121                   | 160                |
 | cat_restaurant_10m_ped_cnt          | 302                      | 298                | 307                | 335                   | 426                |
+| cat_restaurant_15m_ped_cnt          | 780                      | 767                | 818                | 828                   | 977                |
+| cat_restaurant_20m_ped_cnt          | 1498                     | 1471               | 1480               | 1476                  | 1793               |
+| cat_restaurant_4m_bike_cnt          | 300                      | 488                | 495                | 501                   | 527                |
+| cat_restaurant_5m_bike_cnt          | 486                      | 757                | 789                | 776                   | 881                |
 | cat_restaurant_10m_bike_cnt         | 2681                     | 2704               | 2710               | 2710                  | 2962               |
-| cat_highway_access_10m_auto_cnt     | 1674                     | 1628               | 1577               | 1574                  | 1847               |
-| cat_highway_access_30m_auto_cnt     | 9989                     | 9989               | 9989               | 9989                  | 9989               |
+| cat_restaurant_15m_bike_cnt         | 3708                     | 3668               | 3664               | 3685                  | 3854               |
+| cat_restaurant_30m_bike_cnt         | 5506                     | 5482               | 5469               | 5469                  | 5493               |
+| cat_restaurant_5m_auto_cnt          | 2913                     | 2857               | 2820               | 2820                  | 3570               |
+| cat_restaurant_10m_auto_cnt         | 4634                     | 4532               | 4485               | 4492                  | 4693               |
+| cat_restaurant_15m_auto_cnt         | 5974                     | 5904               | 5881               | 5881                  | 6007               |
+| cat_restaurant_30m_auto_cnt         | 11229                    | 11229              | 11229              | 11229                 | 11229              |
 +-------------------------------------+--------------------------+--------------------+--------------------+-----------------------+--------------------+

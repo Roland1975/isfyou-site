@@ -1,0 +1,134 @@
+=== DATARADE DELIVERABLE QA COMPANION AUDIT (V1_PROPTECH_RESIDENTIAL | benelux_fr_de_corridor) ===
+
+[1] PHYSICAL METADATA & GOVERNANCE
++-----------------------------+----------------------------------------------------------------------------------------------------------+
+| Property                    | Value                                                                                                    |
++-----------------------------+----------------------------------------------------------------------------------------------------------+
+| File                        | v1_proptech_02_buildings_street_res12.parquet                                                            |
+| Relative Path               | data/public/benelux_fr_de_corridor/V1_PROPTECH_RESIDENTIAL/v1_proptech_02_buildings_street_res12.parquet |
+| Route / SKU / Category      | dr_corridor_v1_proptech | V1_PROPTECH_RESIDENTIAL | public                                               |
+| Territory                   | benelux_fr_de_corridor                                                                                   |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                                    |
+| Size                        | 270,962,680 bytes (258.410 MB)                                                                           |
+| Rows / Columns / Row Groups | 14,968,592 | 47 | 150                                                                                    |
+| Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                                   |
+| CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                                        |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                                         |
++-----------------------------+----------------------------------------------------------------------------------------------------------+
+
+[2] COLUMN HEALTH SUMMARY
++-----------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+| Column                      | Type   | Nulls   | Null% | Distinct | Min                | P50                | Max                |
++-----------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+| h3_res12                    | INT64  | 0       | 0.0%  | 14170121 | 630948705788232191 | 631060492957595392 | 631061794136169471 |
+| country_iso2                | STRING | 0       | 0.0%  | 6        | BE                 | N/A                | UNKNOWN            |
+| municipality_name           | STRING | 3916    | 0.0%  | 5091     | 's Gravenmoer      | N/A                | Œuf-en-Ternois     |
+| street_name                 | STRING | 1098276 | 7.3%  | 212991   | 'T Hasselt         | N/A                | ’t Kintstraat      |
+| road_class                  | STRING | 0       | 0.0%  | 7        | living_street      | N/A                | unclassified       |
+| road_subclass               | STRING | 0       | 0.0%  | 9        | link               | N/A                | unclassified       |
+| max_speed_kmh               | INT32  | 0       | 0.0%  | 24       | 5                  | 50                 | 120                |
+| crossroad_segments_cnt      | INT32  | 0       | 0.0%  | 20       | 1                  | 1                  | 19                 |
+| is_cobblestone_seg          | BOOL   | 0       | 0.0%  | 2        | false              | N/A                | true               |
+| n_buildings                 | INT32  | 0       | 0.0%  | 72       | 0                  | 1                  | 89                 |
+| n_addresses                 | INT32  | 0       | 0.0%  | 423      | 0                  | 0                  | 961                |
+| n_bosa_units                | INT32  | 0       | 0.0%  | 347      | 0                  | 0                  | 956                |
+| verticality_ratio           | FLOAT  | 0       | 0.0%  | 1287     | 1                  | 1                  | 625                |
+| n_land_uses                 | INT32  | 0       | 0.0%  | 18       | 0                  | 0                  | 17                 |
+| built_coverage_2d           | FLOAT  | 0       | 0.0%  | 6641     | 0                  | 0.0529             | 1                  |
+| floor_area_ratio_3d         | FLOAT  | 0       | 0.0%  | 12628    | 0                  | 0.0914             | 10.87              |
+| height_harmony_cv           | FLOAT  | 0       | 0.0%  | 9321     | 0                  | 0.1759             | 2.485              |
+| residential_purity_3d       | FLOAT  | 0       | 0.0%  | 9796     | 0                  | 0.5879             | 1                  |
+| calm_street_ratio           | FLOAT  | 0       | 0.0%  | 8774     | 0.0013             | 0.5432             | 1                  |
+| traffic_stress_index        | FLOAT  | 0       | 0.0%  | 2847     | 1                  | 2                  | 4                  |
+| dead_end_node_ratio         | FLOAT  | 0       | 0.0%  | 2638     | 0                  | 0.4231             | 1                  |
+| cobblestone_ratio           | FLOAT  | 0       | 0.0%  | 6457     | 0                  | 0                  | 1                  |
+| true_canopy_ratio           | FLOAT  | 0       | 0.0%  | 8245     | 0                  | 0                  | 1                  |
+| local_house_cnt             | INT32  | 0       | 0.0%  | 52       | 0                  | 0                  | 75                 |
+| local_apartments_cnt        | INT32  | 0       | 0.0%  | 27       | 0                  | 0                  | 33                 |
+| local_industrial_cnt        | INT32  | 0       | 0.0%  | 41       | 0                  | 0                  | 82                 |
+| local_detached_cnt          | INT32  | 0       | 0.0%  | 16       | 0                  | 0                  | 30                 |
+| local_garage_cnt            | INT32  | 0       | 0.0%  | 49       | 0                  | 0                  | 77                 |
+| local_commercial_bld_cnt    | INT32  | 0       | 0.0%  | 20       | 0                  | 0                  | 19                 |
+| local_retail_bld_cnt        | INT32  | 0       | 0.0%  | 20       | 0                  | 0                  | 21                 |
+| road_flow_direction         | STRING | 0       | 0.0%  | 4        | ONEWAY_FWD         | N/A                | TWOWAY             |
+| routing_anchor_offset_m     | INT32  | 0       | 0.0%  | 52       | 0                  | 14                 | 56                 |
+| dist_motorway_track_m       | INT32  | 0       | 0.0%  | 2575     | 0                  | 2500               | 2500               |
+| dist_primary_track_m        | INT32  | 0       | 0.0%  | 1837     | 0                  | 1500               | 1500               |
+| dist_rail_track_m           | INT32  | 0       | 0.0%  | 2322     | 0                  | 2000               | 2000               |
+| dist_tram_track_m           | INT32  | 0       | 0.0%  | 1837     | 0                  | 1500               | 1500               |
+| dist_bus_route_m            | INT32  | 0       | 0.0%  | 1249     | 0                  | 284                | 1000               |
+| dist_industrial_m           | INT32  | 0       | 0.0%  | 2322     | 0                  | 606                | 2000               |
+| dist_nightlife_m            | INT32  | 0       | 0.0%  | 1837     | 0                  | 1230               | 1500               |
+| dist_park_perim_m           | INT32  | 0       | 0.0%  | 1837     | 0                  | 266                | 1500               |
+| dist_campus_perim_m         | INT32  | 0       | 0.0%  | 2575     | 0                  | 2500               | 2500               |
+| dist_aerodrome_perim_m      | INT32  | 0       | 0.0%  | 4335     | 0                  | 5000               | 5000               |
+| walk_circuity_ratio         | FLOAT  | 0       | 0.0%  | 2929     | 1                  | 1.25               | 4                  |
+| barrier_park_walk_ratio     | FLOAT  | 0       | 0.0%  | 2163     | 1                  | 1.26               | 74.31              |
+| barrier_campus_walk_ratio   | FLOAT  | 0       | 0.0%  | 3482     | 1                  | 1.8                | 190.8              |
+| quiet_motorway_access_ratio | FLOAT  | 0       | 0.0%  | 3814     | 0                  | 5.71               | 33.06              |
+| quiet_primary_access_ratio  | FLOAT  | 0       | 0.0%  | 5231     | 0                  | 5.56               | 87.15              |
++-----------------------------+--------+---------+-------+----------+--------------------+--------------------+--------------------+
+
+[3] INTEGRITY & COMPLIANCE CHECKS
++----------------------------+--------------------------------+
+| Check                      | Status                         |
++----------------------------+--------------------------------+
+| Arrow Types (INT32/INT64)  | PASS (INT32/INT64 strict)      |
+| Primary Key Non-Null       | PASS (h3_res12: 0 nulls)       |
+| Z-Order Monotonicity       | PASS (h3_res12: monotonic ASC) |
+| Forbidden Internal Columns | PASS (0 internal columns)      |
+| CRS & Privacy Compliance   | PASS (OGC:CRS84 | 0 PII)       |
++----------------------------+--------------------------------+
+
+[4] REAL DATA SAMPLE (5 ROWS)
++-----------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| Column                      | Row_1              | Row_2              | Row_3              | Row_4              | Row_5              |
++-----------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
+| h3_res12                    | 630948744125863423 | 630948744125863935 | 630948744125864959 | 630948744125875711 | 630948744125876735 |
+| country_iso2                | FR                 | FR                 | FR                 | FR                 | FR                 |
+| municipality_name           | Bourbourg          | Bourbourg          | Bourbourg          | Bourbourg          | Bourbourg          |
+| street_name                 | Brabant Straete    | Brabant Straete    | Brabant Straete    | Route de Craywick  | Route de Craywick  |
+| road_class                  | unclassified       | unclassified       | unclassified       | tertiary           | tertiary           |
+| road_subclass               | unclassified       | unclassified       | unclassified       | tertiary           | tertiary           |
+| max_speed_kmh               | 50                 | 50                 | 50                 | 80                 | 80                 |
+| crossroad_segments_cnt      | 1                  | 1                  | 1                  | 1                  | 1                  |
+| is_cobblestone_seg          | false              | false              | false              | false              | false              |
+| n_buildings                 | 0                  | 0                  | 0                  | 2                  | 2                  |
+| n_addresses                 | 0                  | 0                  | 0                  | 1                  | 0                  |
+| n_bosa_units                | 0                  | 0                  | 0                  | 0                  | 0                  |
+| verticality_ratio           | 1                  | 1                  | 1                  | 1                  | 1                  |
+| n_land_uses                 | 0                  | 0                  | 0                  | 0                  | 0                  |
+| built_coverage_2d           | 0.0145             | 0.0145             | 0.0145             | 0.0145             | 0.0145             |
+| floor_area_ratio_3d         | 0.0229             | 0.0229             | 0.0229             | 0.0229             | 0.0229             |
+| height_harmony_cv           | 0.1762             | 0.1762             | 0.1762             | 0.1762             | 0.1762             |
+| residential_purity_3d       | 0.3276             | 0.3276             | 0.3276             | 0.3276             | 0.3276             |
+| calm_street_ratio           | 0.5                | 0.5                | 0.5                | 0.5                | 0.5                |
+| traffic_stress_index        | 2                  | 2                  | 2                  | 2                  | 2                  |
+| dead_end_node_ratio         | 0.6667             | 0.6667             | 0.6667             | 0.6667             | 0.6667             |
+| cobblestone_ratio           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| true_canopy_ratio           | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_house_cnt             | 0                  | 0                  | 0                  | 1                  | 0                  |
+| local_apartments_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_industrial_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_detached_cnt          | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_garage_cnt            | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_commercial_bld_cnt    | 0                  | 0                  | 0                  | 0                  | 0                  |
+| local_retail_bld_cnt        | 0                  | 0                  | 0                  | 0                  | 0                  |
+| road_flow_direction         | TWOWAY             | TWOWAY             | TWOWAY             | TWOWAY             | TWOWAY             |
+| routing_anchor_offset_m     | 18                 | 8                  | 18                 | 14                 | 15                 |
+| dist_motorway_track_m       | 752                | 757                | 771                | 619                | 624                |
+| dist_primary_track_m        | 1122               | 1112               | 1087               | 1042               | 1014               |
+| dist_rail_track_m           | 529                | 536                | 554                | 435                | 444                |
+| dist_tram_track_m           | 1500               | 1500               | 1500               | 1500               | 1500               |
+| dist_bus_route_m            | 148                | 155                | 168                | 0                  | 0                  |
+| dist_industrial_m           | 391                | 400                | 423                | 568                | 596                |
+| dist_nightlife_m            | 1462               | 1468               | 1484               | 1500               | 1500               |
+| dist_park_perim_m           | 266                | 276                | 301                | 347                | 375                |
+| dist_campus_perim_m         | 2500               | 2500               | 2500               | 2500               | 2500               |
+| dist_aerodrome_perim_m      | 5000               | 5000               | 5000               | 5000               | 5000               |
+| walk_circuity_ratio         | 1.184              | 1.148              | 1.119              | 1.25               | 1.25               |
+| barrier_park_walk_ratio     | 1.29               | 1.27               | 1.27               | 1.83               | 1.82               |
+| barrier_campus_walk_ratio   | 1.49               | 1.48               | 1.48               | 1.34               | 1.32               |
+| quiet_motorway_access_ratio | 6.84               | 6.94               | 7.01               | 6.19               | 6.18               |
+| quiet_primary_access_ratio  | 8.69               | 8.69               | 8.42               | 8.83               | 8.52               |
++-----------------------------+--------------------+--------------------+--------------------+--------------------+--------------------+

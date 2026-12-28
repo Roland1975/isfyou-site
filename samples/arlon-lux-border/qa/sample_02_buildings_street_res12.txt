@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_arlon_lux_border/FREE_SAMPLE/sample_02_buildings_street_res12.parquet |
 | Route / SKU / Category      | dr_sample_arlon_lux_border | FREE_SAMPLE | free_sample                                        |
 | Territory                   | sample_arlon_lux_border                                                                       |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                         |
-| Size                        | 649,290 bytes (0.619 MB)                                                                      |
-| Rows / Columns / Row Groups | 25,903 | 43 | 1                                                                               |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                         |
+| Size                        | 651,733 bytes (0.622 MB)                                                                      |
+| Rows / Columns / Row Groups | 25,903 | 47 | 1                                                                               |
 | Compression / GeoParquet    | ZSTD | Tabular Parquet                                                                        |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                             |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                              |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                              |
 +-----------------------------+-----------------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY
@@ -46,6 +46,10 @@
 | local_house_cnt             | INT32  | 0     | 0.0%  | 12       | 0                  | 0                  | 13                 |
 | local_apartments_cnt        | INT32  | 0     | 0.0%  | 7        | 0                  | 0                  | 6                  |
 | local_industrial_cnt        | INT32  | 0     | 0.0%  | 3        | 0                  | 0                  | 2                  |
+| local_detached_cnt          | INT32  | 0     | 0.0%  | 5        | 0                  | 0                  | 4                  |
+| local_garage_cnt            | INT32  | 0     | 0.0%  | 7        | 0                  | 0                  | 10                 |
+| local_commercial_bld_cnt    | INT32  | 0     | 0.0%  | 6        | 0                  | 0                  | 5                  |
+| local_retail_bld_cnt        | INT32  | 0     | 0.0%  | 3        | 0                  | 0                  | 2                  |
 | road_flow_direction         | STRING | 0     | 0.0%  | 3        | ONEWAY_FWD         | N/A                | TWOWAY             |
 | routing_anchor_offset_m     | INT32  | 0     | 0.0%  | 52       | 0                  | 14                 | 53                 |
 | dist_motorway_track_m       | INT32  | 0     | 0.0%  | 2498     | 0                  | 1201               | 2500               |
@@ -106,6 +110,10 @@
 | local_house_cnt             | 0                  | 0                  | 0                  | 0                   | 0                   |
 | local_apartments_cnt        | 0                  | 0                  | 0                  | 0                   | 0                   |
 | local_industrial_cnt        | 0                  | 0                  | 0                  | 0                   | 0                   |
+| local_detached_cnt          | 0                  | 0                  | 0                  | 0                   | 0                   |
+| local_garage_cnt            | 0                  | 0                  | 0                  | 0                   | 0                   |
+| local_commercial_bld_cnt    | 0                  | 0                  | 0                  | 0                   | 0                   |
+| local_retail_bld_cnt        | 0                  | 0                  | 0                  | 0                   | 0                   |
 | road_flow_direction         | TWOWAY             | TWOWAY             | TWOWAY             | TWOWAY              | TWOWAY              |
 | routing_anchor_offset_m     | 0                  | 15                 | 16                 | 19                  | 0                   |
 | dist_motorway_track_m       | 2500               | 2500               | 2500               | 2500                | 2500                |

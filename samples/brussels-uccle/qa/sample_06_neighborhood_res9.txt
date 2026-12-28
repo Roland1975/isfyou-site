@@ -8,12 +8,12 @@
 | Relative Path               | data/free_sample/sample_brussels_uccle/FREE_SAMPLE/sample_06_neighborhood_res9.geoparquet |
 | Route / SKU / Category      | dr_sample_brussels_free | FREE_SAMPLE | free_sample                                       |
 | Territory                   | sample_brussels_uccle                                                                     |
-| Catalog / Release Mode      | v1.03.02 | COMMERCIAL                                                                     |
+| Catalog / Release Mode      | v1.03.03 | COMMERCIAL                                                                     |
 | Size                        | 65,645 bytes (0.063 MB)                                                                   |
 | Rows / Columns / Row Groups | 344 | 32 | 1                                                                              |
 | Compression / GeoParquet    | ZSTD | GeoParquet 1.1                                                                     |
 | CRS & Privacy               | OGC:CRS84 | 0 PII (no mobile tracking, GDPR-safe)                                         |
-| KV Metadata                 | schema=1.0.0 | catalog=v1.03.01 | license=CDLA_2_0+GTFS+ODBL_1_0                          |
+| KV Metadata                 | schema=1.0.0 | catalog=v1.03.03 | license=CDLA_2_0+GTFS+ODBL_1_0                          |
 +-----------------------------+-------------------------------------------------------------------------------------------+
 
 [2] COLUMN HEALTH SUMMARY
