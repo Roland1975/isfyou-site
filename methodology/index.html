@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0B1120">
   <title>Methodology &amp; Quickstart — iSolutions For You!</title>
-  <meta name="description" content="Technical architecture of H3 Res 12 and Res 9 4m multimodal routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
+  <meta name="description" content="Technical architecture of H3 Res 12 and Res 9 four-mode real-network routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
   <link rel="canonical" href="https://isfyou.com/methodology/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="iSolutions For You! SRL">
   <meta property="og:title" content="Methodology &amp; Quickstart — iSolutions For You!">
-  <meta property="og:description" content="Technical architecture of H3 Res 12 and Res 9 4m multimodal routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
+  <meta property="og:description" content="Technical architecture of H3 Res 12 and Res 9 four-mode real-network routing, GTFS integration, boundary transparency, 0 PII compliance, and DuckDB/QGIS quickstart.">
   <meta property="og:url" content="https://isfyou.com/methodology/">
   <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="../assets/css/site.css">
@@ -51,7 +51,7 @@
 <div class="page-hero">
   <div class="badge">Spatial Engineering · H3 Res 12 &amp; Res 9</div>
   <h1>Methodology, H3 Architecture &amp; Quickstart</h1>
-  <p class="lead">Deterministic open-infrastructure processing built on Uber H3 spatial indexing, 4m real-network multimodal routing, and strict OGC:CRS84 tabular and vector schemas.</p>
+  <p class="lead">Deterministic open-infrastructure processing built on Uber H3 spatial indexing, four-mode real-network routing, and strict OGC:CRS84 tabular and vector schemas.</p>
 </div>
 
 <div class="kpis">
@@ -81,23 +81,23 @@
       <div>
         <div class="layer-code">01</div>
         <h3>Address &amp; Administrative Grid</h3>
-        <p>Street-level H3 Res 12 cells (~10 m) normalized across trilingual municipalities (FR / NL / DE) with stable spatial join keys.</p>
+        <p>Street-level H3 Res 12 cells (~10 m) in 01_address_grid_res12 normalized across trilingual municipalities (FR / NL / DE) with stable spatial join keys.</p>
       </div>
     </article>
     
     <article class="card">
       <div>
         <div class="layer-code">02</div>
-        <h3>Building Morphology &amp; Urban Fabric</h3>
-        <p>Footprint density, housing typology mix, built-up ratios, and urban form indicators derived from Overture Maps (CDLA-2.0).</p>
+        <h3>Building Morphology, Canopy &amp; Calm Streets</h3>
+        <p>Footprint density, housing typology mix, green canopy proxies, quiet-street ratios, and traffic stress in 02_buildings_street_res12 derived from Overture Maps (CDLA-2.0) and OpenStreetMap.</p>
       </div>
     </article>
     
     <article class="card">
       <div>
         <div class="layer-code">03</div>
-        <h3>Multimodal Accessibility &amp; Transit</h3>
-        <p>4m real-network travel times across walk (4-20 min), bicycle (4-30 min), peak GTFS transit (15-45 min), and car (5-30 min) over OpenStreetMap road networks.</p>
+        <h3>Retail POIs &amp; Local Amenities</h3>
+        <p>Storefront mix, independent vs. chain balance, brand affluence indicators, and daily amenity density in 03_commerce_poi_res12 ready for PropTech and retail modeling.</p>
       </div>
     </article>
     
@@ -105,15 +105,15 @@
       <div>
         <div class="layer-code">04</div>
         <h3>Urban Poles &amp; Cross-Border Gravity</h3>
-        <p>Continuous attraction scores, 11.3K ranked commercial/urban hubs, and cross-border reach indicators linking local centers, rail hubs, and employment basins.</p>
+        <p>Continuous attraction scores, 11.3K ranked commercial/urban hubs (04_urban_poles_res12 and 04_urban_poles_ref), and cross-border reach indicators linking local centers, rail hubs, and employment basins.</p>
       </div>
     </article>
     
     <article class="card">
       <div>
         <div class="layer-code">05</div>
-        <h3>Livability, Canopy &amp; Retail POIs</h3>
-        <p>Green canopy proxies, quiet-street ratios, storefront mix, and brand affluence indicators ready for PropTech, retail, and mobility modeling.</p>
+        <h3>Multimodal Accessibility &amp; Official GTFS</h3>
+        <p>Four-mode real-network travel times across walk (4-20 min), bike (4-30 min), peak GTFS public transit (15-45 min), and car (5-30 min) in 05_transit_mobility_res12 and 05_transit_travel_times_res12.</p>
       </div>
     </article>
     
@@ -194,11 +194,11 @@
     <article class="card">
       <div>
         <h3>DuckDB SQL (H3 Res 12 Tabular Join)</h3>
-        <p>Query street-level Option B Parquet partitions directly without loading a heavy GIS stack:</p>
-        <pre class="code-block"><code>SELECT h3_res12, walk_min_nearest_rail, gtfs_peak_reach_30m
+        <p>Query street-level Option B Parquet partitions directly without loading a heavy GIS stack (travel times are in seconds: 900 s = 15 min walk):</p>
+        <pre class="code-block"><code>SELECT h3_res12, municipality_name, street_name, tt1_rail_station_walk_s, cat_public_transit_30m_tc_cnt
 FROM read_parquet(&#39;v1_proptech_05_transit_travel_times_res12_part*.parquet&#39;)
-WHERE walk_min_nearest_rail &lt;= 15
-ORDER BY gtfs_peak_reach_30m DESC
+WHERE tt1_rail_station_walk_s BETWEEN 1 AND 900
+ORDER BY cat_public_transit_30m_tc_cnt DESC
 LIMIT 20;
 </code></pre>
       </div>
